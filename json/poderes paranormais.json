@@ -14,11 +14,11 @@
     "prereq": "Conhecimento 1",
     "custo": null,
     "alcance": null,
-    "efeito": "O Conhecimento sussurra detalhes imperceptíveis e símbolos ocultos diretamente em sua mente. Em cenas de investigação ou exploração, sempre que realizar um teste de perícia para procurar ou analisar pistas (Investigação, Percepção ou Ocultismo), o dado do atributo utilizado para a rolagem avança 1 etapa na escala de dados (por exemplo, de d12 para d20). Além disso, você pode rolar novamente 1 dado da sua reserva que tenha resultado menor que 10, devendo aceitar a segunda rolagem.",
-    "afinidade": "O fluxo de sussurros se torna constante e cristalino. Em testes de investigação ou exploração, você passa a rolar novamente até 2 dados da sua reserva com resultado menor que 10."
+    "efeito": "O Conhecimento sussurra detalhes imperceptíveis e símbolos ocultos diretamente em sua mente. Em cenas de investigação ou exploração, sempre que realizar um teste de perícia para procurar ou analisar pistas, o dado do atributo utilizado para a rolagem avança 1 etapa na escala de dados (por exemplo, de d12 para d20). Além disso, você pode rolar novamente 1 dado da sua reserva que tenha resultado menor que 5, devendo aceitar a segunda rolagem.",
+    "afinidade": "O fluxo de sussurros se torna constante e cristalino. Em testes de investigação ou exploração, você passa a rolar novamente até 2 dados da sua reserva com resultado menor que 5."
   },
   {
-    "nome": "Precognição (Refatorado)",
+    "nome": "Precognição",
     "elemento": "Conhecimento",
     "prereq": "Conhecimento 1",
     "custo": null,
@@ -68,7 +68,7 @@
     "prereq": "Energia 1",
     "custo": null,
     "alcance": null,
-    "efeito": "A Energia guia seus passos através de um labirinto de coincidências caóticas, conduzindo-o diretamente rumo a descobertas. Em cenas de investigação, o dado do atributo utilizado em testes de Procurar ou Investigação para encontrar pistas avança 1 etapa na escala de dados (por exemplo, de d12 para d20) até que você encontre a sua primeira pista na cena.",
+    "efeito": "A Energia guia seus passos através de um labirinto de coincidências caóticas, conduzindo-o diretamente rumo a descobertas. Em cenas de investigação, o dado do atributo utilizado em testes de Procurar para encontrar pistas avança 2 etapas na escala de dados (por exemplo, de d10 para d20) até que você encontre a sua primeira pista na cena.",
     "afinidade": "A corrente da probabilidade trabalha constantemente a seu favor. Em todas as cenas de investigação, o dado do atributo utilizado em testes de Procurar ou Investigação para procurar pistas avança permanentemente 1 etapa na escala de dados (por exemplo, de d12 para d20) durante toda a duração da cena."
   },
   {
@@ -275,8 +275,8 @@
     "prereq": "Sangue 1",
     "custo": null,
     "alcance": null,
-    "efeito": "A sua conexão com o Sangue permite que você resista à dor apenas para que consiga saboreá-la por mais tempo. Enquanto estiver com a condição Machucado (com menos da metade dos seus PV máximos), o seu corpo adormece para o trauma letal e você recebe Resistência a Dano (RD) 5 (reduzindo todo dano sofrido em 5 pontos).",
-    "afinidade": "O êxtase da carnificina atinge o seu ápice, forçando o seu corpo a continuar lutando muito além dos limites biológicos. A primeira vez na cena em que você entrar na condição Machucado, o pico de endorfina e brutalidade lhe concede instantaneamente 20 Pontos de Vida (PV) temporários. (Esses pontos são consumidos antes dos seus PV reais e desaparecem ao final da cena)."
+    "efeito": "A sua conexão com o Sangue permite que você resista à dor apenas para que consiga saboreá-la por mais tempo. Enquanto estiver com a condição Machucado, o seu corpo adormece para o trauma letal e você recebe Resistência a Dano (RD) 2.",
+    "afinidade": "O êxtase da carnificina atinge o seu ápice, forçando o seu corpo a continuar lutando muito além dos limites biológicos. A primeira vez na cena em que você entrar na condição Machucado, o pico de endorfina e brutalidade lhe concede instantaneamente 10 Pontos de Vida (PV) temporários. (Esses pontos são consumidos antes dos seus PV reais e desaparecem ao final da cena)."
   },
   {
     "nome": "Predador de Sangue",
@@ -320,8 +320,8 @@
     "prereq": "Sangue 1",
     "custo": "1d4 SAN",
     "alcance": null,
-    "efeito": "Sua conexão visceral com o Sangue abriu o apetite para atos de canibalismo macabro. Você pode gastar uma ação completa para consumir uma porção de carne humana (equivalente a 1 espaço, como um membro ou tecido coletado), recuperando 2d8+2 Pontos de Vida (PV) instantaneamente. No entanto, o peso psicológico e a repulsa de tal ato cobram o seu preço: você perde 1d4 pontos de Sanidade (SAN) ao fazê-lo.",
-    "afinidade": "A sua biologia se alimenta da carne e da alma dos caídos com uma eficiência grotesca, transformando o horror em combustível bruto. A quantidade de PV recuperados ao consumir uma porção dobra, passando para 4d8+4 Pontos de Vida, mantendo o custo de perda mental em 1d4 de SAN."
+    "efeito": "Sua conexão visceral com o Sangue abriu o apetite para atos de canibalismo macabro. Você pode gastar uma ação completa para consumir uma porção de carne humana (equivalente a 1 espaço, como um membro ou tecido coletado), recuperando 1d8+2 Pontos de Vida (PV) instantaneamente. No entanto, o peso psicológico e a repulsa de tal ato cobram o seu preço: você perde 1d4 pontos de Sanidade (SAN) ao fazê-lo.",
+    "afinidade": "A sua biologia se alimenta da carne e da alma dos caídos com uma eficiência grotesca, transformando o horror em combustível bruto. A quantidade de PV recuperados ao consumir uma porção dobra, passando para 2d8+4 Pontos de Vida, mantendo o custo de perda mental em 1d4 de SAN."
   },
   {
     "nome": "Conhecimento de Direção Precognitiva",
@@ -356,8 +356,8 @@
     "prereq": "Energia 1",
     "custo": "2 SAN",
     "alcance": null,
-    "efeito": "Os seus movimentos tornam-se erráticos, vibrando com uma instabilidade entrópica que desafia qualquer lógica de combate. Se você não sabe exatamente o seu próximo passo, o inimigo muito menos. Uma vez por rodada, no exato início da sua rodada (ou como uma Reação rápida de reajuste tático), você pode gastar 2 SAN para canalizar o caos e rolar um d20. Se o resultado for par, você soma esse valor ao seu valor atual de iniciativa; se for ímpar, você subtrai. A sua posição na ordem de iniciativa é alterada instantaneamente de acordo com o novo valor recalculado, saltando na frente ou sendo jogado para o final do turno conforme o capricho da Energia.",
-    "afinidade": "O fluxo do caos obedece aos seus caprichos com muito mais precisão. Ao invés de rolar um único dado, você passa a rolar 2d20, podendo escolher o resultado numérico que preferir entre os dois dados (garantindo que você decida se prefere somar um bônus estrondoso ou evitar uma penalidade severa na sua posição de iniciativa)."
+    "efeito": "Os seus movimentos tornam-se erráticos, vibrando com uma instabilidade entrópica que desafia qualquer lógica de combate. Se você não sabe exatamente o seu próximo passo, o inimigo muito menos. Uma vez por rodada, no exato início da sua rodada, você pode gastar 2 SAN para canalizar o caos e rolar um 1d8. Se o resultado for par, você soma esse valor ao seu valor atual de iniciativa; se for ímpar, você subtrai. A sua posição na ordem de iniciativa é alterada instantaneamente de acordo com o novo valor recalculado, saltando na frente ou sendo jogado para o final do turno conforme o capricho da Energia.",
+    "afinidade": "O fluxo do caos obedece aos seus caprichos com muito mais precisão. Ao invés de rolar um único dado, você passa a rolar 2d8, podendo escolher o resultado numérico que preferir entre os dois dados (garantindo que você decida se prefere somar um bônus estrondoso ou evitar uma penalidade severa na sua posição de iniciativa)."
   },
   {
     "nome": "Traço de Inconsistência",
@@ -401,8 +401,8 @@
     "prereq": "Morte 2",
     "custo": "2 SAN",
     "alcance": null,
-    "efeito": "A sua conexão com a Morte distorce o fluxo temporal ao seu redor, fazendo com que o tempo acelere violentamente sobre qualquer objeto utilizado para agredi-lo, provocando um envelhecimento e desgaste instantâneo. Uma vez por rodada, você pode gastar 2 SAN como uma Reação para erguer essa distorção e afetar uma arma ou munição que esteja prestes a lhe causar dano: Contra Munições: Se o ataque for à distância, o projétil sofre séculos de erosão em frações de segundo. Você recebe Resistência a Dano (RD) 20 contra esse dano, e a munição desfaz-se em cinzas logo após o impacto. Contra Armas Corpo a Corpo: Se o ataque for físico corpo a corpo, a lâmina ou estrutura sofre oxidação e fragilização imediata. Você recebe Resistência a Dano (RD) 10 contra esse dano, e a arma sofre 10 pontos de dano químico (representando o apodrecimento e a corrosão do material). Exceção Temporal: A RD concedida por esta habilidade não funciona contra danos do elemento Energia (cuja instabilidade quântica e caótica resiste ao envelhecimento linear da Morte).",
-    "afinidade": "O seu domínio sobre a putrefação do tempo torna-se amplo o suficiente para interceptar múltiplas ameaças simultâneas. Você passa a poder usar esta habilidade mais de uma vez por rodada (desde que gaste a Reação correspondente para cada uso). Além disso, a virulência do tempo esmaga a durabilidade alheia: o dano químico aplicado às armas corpo a corpo inimigas dobra, passando a ser de 20 pontos."
+    "efeito": "A sua conexão com a Morte distorce o fluxo temporal ao seu redor, fazendo com que o tempo acelere violentamente sobre qualquer objeto utilizado para agredi-lo, provocando um envelhecimento e desgaste instantâneo. Uma vez por rodada, você pode gastar 2 SAN como uma Reação para erguer essa distorção e afetar uma arma ou munição que esteja prestes a lhe causar dano: Contra Munições: Se o ataque for à distância, o projétil sofre séculos de erosão em frações de segundo. Você recebe Resistência a Dano (RD) 20 contra esse dano, e a munição desfaz-se em cinzas logo após o impacto. Contra Armas Corpo a Corpo: Se o ataque for físico corpo a corpo, a lâmina ou estrutura sofre oxidação e fragilização imediata. Você recebe Resistência a Dano (RD) 10 contra esse dano. Exceção Temporal: A RD concedida por esta habilidade não funciona contra danos do elemento Energia (cuja instabilidade quântica e caótica resiste ao envelhecimento linear da Morte).",
+    "afinidade": "O seu domínio sobre a putrefação do tempo torna-se amplo o suficiente para interceptar múltiplas ameaças simultâneas. Você passa a poder usar esta habilidade mais de uma vez por rodada."
   },
   {
     "nome": "Grilhões de Lodo",
@@ -410,8 +410,8 @@
     "prereq": "Morte 1",
     "custo": "2 SAN",
     "alcance": "9m de raio",
-    "efeito": "Você rasga a finita barreira com o Outro Lado para manifestar correntes viscosas, vinhas putrefatas e grilhões de lodo negro que brotam diretamente do chão. Você pode gastar uma ação padrão e 2 SAN para corromper o terreno, criando uma área afetada com 9m de raio centrada em você. A área apodrecida e pegajosa dura até o fim da cena. No momento da ativação, todos os seres hostiles ou desprevenidos na área (exceto você e criaturas nativas do elemento Morte) sofrem 3d6 pontos de dano de Morte e ficam com a condição lento. Um teste de Fortitude (com DT baseada no seu atributo mais alto) reduz o dano à metade e evita completamente a condição de lentidão por 1 rodada.",
-    "afinidade": "A lama entrópica ganha vontade própria, estendendo garras e laços sufocantes que prendem os alvos ao solo. O dano de Morte provocado pela expansão dobra, passando para 6d6 pontos, e a severidade do terreno aumenta: a condição aplicada aos alvos que falham no teste de resistência muda de lento para enredado (impedindo qualquer movimento e imponendo penalidades severas de combate)."
+    "efeito": "Você rasga a finita barreira com o Outro Lado para manifestar correntes viscosas, vinhas putrefatas e grilhões de lodo negro que brotam diretamente do chão. Você pode gastar uma ação padrão e 2 SAN para corromper o terreno, criando uma área afetada com 9m de raio centrada em você. A área apodrecida e pegajosa dura até o fim da cena. No momento da ativação, todos os seres hostis ou desprevenidos na área (exceto você e criaturas nativas do elemento Morte) sofrem 2d8 pontos de dano de Morte e ficam com a condição lento. Um teste de Fortitude reduz o dano à metade e evita completamente a condição de lentidão por 1 rodada.",
+    "afinidade": "A lama entrópica ganha vontade própria, estendendo garras e laços sufocantes que prendem os alvos ao solo. O dano de Morte provocado pela expansão dobra, passando para 4d8 pontos, e a severidade do terreno aumenta: a condição aplicada aos alvos que falham no teste de resistência muda de lento para enredado."
   },
   {
     "nome": "Salto de Dados",

@@ -365,7 +365,7 @@
     "prereq": "Intelecto 2 ou Percepção 2",
     "custo": "1 SAN (ou +1 SAN por nível de encadeamento)",
     "alcance": "Pessoal",
-    "efeito": "Ao obter sucesso em um teste para procurar, analisar ou deduções de pistas durante uma cena de Investigação, você pode gastar 1 SAN para engatar uma linha de raciocínio fluida. Efeito em Cadeia: Você (ou um aliado que continue a examinar a mesma pista) recebe +2 no próximo teste de Investigação na mesma cena. Inércia Investigativa: Se esse segundo teste for bem-sucedido, você pode gastar +1 SAN adicional (total 2 SAN) para aumentar o bônus para +4 no próximo teste (teto máximo de +4) ou revelar 1 detalhe/pista secundária."
+    "efeito": "Ao obter sucesso em um teste para procurar, analisar ou deduções de pistas durante uma cena de Investigação, você pode gastar 1 SAN para engatar uma linha de raciocínio fluida. Efeito em Cadeia: Você (ou um aliado que continue a examinar a mesma pista) recebe +2 no próximo teste de Procurar na mesma cena. Inércia Investigativa: Se esse segundo teste for bem-sucedido, você pode gastar +1 SAN adicional (total 2 SAN) para aumentar o bônus para +4 no próximo teste (teto máximo de +4) ou revelar 1 detalhe/pista secundária."
   },
   {
     "nome": "Nerd",
@@ -377,16 +377,16 @@
   },
   {
     "nome": "Ninja Urbano",
-    "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Força 2 e proficiência com Armas táticas corpo a corpo e de disparo",
+    "classificacao": "Tier II",
+    "prereq": "Agilidade 3 ou Força 3 e Veterano em Luta",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Armas táticas corpo a corpo e de disparo (exceto armas de fogo) ocupam -1 Espaço no seu inventário (mínimo de 1 Espaço) e você recebe +2 na rolagem de dano em todos os seus ataques realizados."
+    "efeito": "Armas táticas corpo a corpo e de disparo (exceto armas de fogo) ocupam -1 Espaço no seu inventário (mínimo de 1 Espaço) e você recebe +2 na rolagem de dano em todos os seus ataques realizados com essas armas."
   },
   {
     "nome": "Pensamento Ágil",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2 ou Percepção 2",
+    "prereq": "Intelecto 2, Treinado em Procurar",
     "custo": "1 SAN",
     "alcance": "Pessoal",
     "efeito": "Uma vez por rodada durante uma cena de Investigação ou Exploração, você pode gastar 1 SAN para realizar uma ação adicional dedicada exclusivamente a procurar pistas, examinar o ambiente ou analisar um objeto."
@@ -394,7 +394,7 @@
   {
     "nome": "Perito em Explosivos",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2 e proficiência com Utilitários",
+    "prereq": "Intelecto 2, Treinado em Ciências ou Tecnologia",
     "custo": "1 SAN",
     "alcance": "Conforme o explosivo",
     "efeito": "Ao arremessar ou plantar uma bomba, granada ou explosivo, você pode gastar 1 SAN para moldar a onda de choque e otimizar a detonação: Carga Otimizada: A DT do teste de resistência para esquivar ou reduzir o dano do seu explosivo aumenta em +2 na DT. Detonação Seletiva: Você calcula os ângulos de impacto para excluir um número de alvos dentro da área de efeito do explosivo até o limite do seu atributo Intelecto (esses alvos não sofrem qualquer dano ou efeito)."
@@ -565,16 +565,15 @@
     "prereq": "Treinado em Ocultismo",
     "custo": "Nenhum (Exige uma ação completa e a execução diária de um experimento cruel com o próprio corpo)",
     "alcance": "Pessoal",
-    "efeito": "Você submete sua própria carne a processos drásticos e dolorosos de hibridização paranormal, tornando-se uma verdadeira cobaia do Outro Lado. Você recebe um bônus de +2 em Ocultismo, mas a degradação social e o comportamento errático impõem uma penalidade permanente de -2 dados de desvantagem em testes de Diplomacia, Enganação e Intuição. Uma vez por dia, você precisa gastar uma ação completa para realizar experimentos cruéis com o seu corpo (injetar sangue humano para Sangue, inalar cinzas de mortos para Morte, ingerir ouro puro para Conhecimento, ou se eletrocutar para Energia). Se realizar o experimento diário, você recupera 1d8+1 PV e, até o fim do dia, recebe os efeitos descritos a seguir, conforme o elemento escolhido. Caso contrário, você sofre no dia efeitos similares às condições de fome e sede (OPRPG, p. 292). Só é possível fazer um experimento por dia. Por fim, se adquirir afinidade com um elemento no decorrer da campanha, deverá obrigatoriamente escolher o mesmo elemento selecionado aqui. SANGUE: Você consome carne e sangue maculado. Seus músculos crescem com velocidade sobrenatural e a adrenalina consome suas veias: você passa a ser considerado de tamanho Grande (+2 em manobras de combate e -2 em testes de Furtividade), soma sua Força em testes baseados nesse atributo e passa a usar Força, em vez de Presença, para calcular sua Sanidade máxima (SAN). MORTE: Você inala as cinzas de um passado esquecido, fazendo sua pele acinzentar e seus olhos escurecerem. Você recebe 2d6 PV temporários, ganha uma ação padrão adicional por cena, soma seu Vigor em testes baseados nesse atributo e passa a usar Vigor, em vez de Presença, para calcular sua Sanidade máxima (SAN). CONHECIMENTO: Você absorve textos incompreensíveis, forçando sua mente a assimilar saberes proibidos através de um esforço torturante. Escolha duas perícias: você é considerado treinado nelas, soma seu Intelecto em testes baseados nesse atributo e passa a usar Intelecto, em vez de Presença, para calcular sua Sanidade máxima (SAN). ENERGIA: Você injeta reagentes químicos letais e recebe choques para se manter consciente, acelerando a química do seu corpo. Você pode, uma vez por rodada, sacar um item como ação livre (efeito cumulativo com bandoleiras), todos os seus deslocamentos aumentam em 6m, soma sua Agilidade em testes baseados nesse atributo e passa a usar Agilidade, em vez de Presença, para calcular sua Sanidade máxima (SAN)."
+    "efeito": "Você submete sua própria carne a processos drásticos e dolorosos de hibridização paranormal, tornando-se uma verdadeira cobaia do Outro Lado. Você recebe um bônus de +2 em Ocultismo, mas a degradação social e o comportamento errático impõem uma penalidade permanente de -2 dados de desvantagem em testes de Diplomacia, Enganação e Intuição. Uma vez por dia, você precisa gastar uma ação completa para realizar experimentos cruéis com o seu corpo (injetar sangue humano para Sangue, inalar cinzas de mortos para Morte, ingerir ouro puro para Conhecimento, ou se eletrocutar para Energia). Se realizar o experimento diário, você recupera 1d8+1 PV e, até o fim do dia, recebe os efeitos descritos a seguir, conforme o elemento escolhido. Caso contrário, você sofre no dia efeitos similares às condições de fome e sede. Só é possível fazer um experimento por dia. Por fim, se adquirir afinidade com um elemento no decorrer da campanha, deverá obrigatoriamente escolher o mesmo elemento selecionado aqui. SANGUE: Você consome carne e sangue maculado. Seus músculos crescem com velocidade sobrenatural e a adrenalina consome suas veias: você passa a ser considerado de tamanho Grande (+2 em manobras de combate e -2 em testes de Furtividade), soma sua Força em testes baseados nesse atributo e passa a usar Força, em vez de Presença, para calcular sua Sanidade máxima (SAN). MORTE: Você inala as cinzas de um passado esquecido, fazendo sua pele acinzentar e seus olhos escurecerem. Você recebe 2d6 PV temporários, ganha uma ação padrão adicional por cena, soma seu Vigor em testes baseados nesse atributo e passa a usar Vigor, em vez de Presença, para calcular sua Sanidade máxima (SAN). CONHECIMENTO: Você absorve textos incompreensíveis, forçando sua mente a assimilar saberes proibidos através de um esforço torturante. Escolha duas perícias: você é considerado treinado nelas, soma seu Intelecto em testes baseados nesse atributo e passa a usar Intelecto, em vez de Presença, para calcular sua Sanidade máxima (SAN). ENERGIA: Você injeta reagentes químicos letais e recebe choques para se manter consciente, acelerando a química do seu corpo. Você pode, uma vez por rodada, sacar um item como ação livre (efeito cumulativo com bandoleiras), todos os seus deslocamentos aumentam em 6m, soma sua Agilidade em testes baseados nesse atributo e passa a usar Agilidade, em vez de Presença, para calcular sua Sanidade máxima (SAN)."
   },
   {
     "nome": "Escolhido pelo Outro Lado",
     "classificacao": "Tier I",
-    "prereq": "Nenhum",
+    "prereq": "Treinado em Ocultismo",
     "custo": null,
     "alcance": "Pessoal",
-    "efeito": "Você teve uma experiência paranormal e foi marcado pelo Outro Lado, absorvendo o conhecimento e poder necessários para realizar rituais. Você pode lançar rituais de 1º círculo. À medida que aumenta seu NEX, pode lançar rituais de círculos maiores (2º círculo em NEX 25%, 3º círculo em NEX 55% e 4º círculo em NEX 85%). Você começa com três rituais de 1º círculo. Sempre que avança de NEX, aprende um ritual de qualquer círculo que possa lançar. Esses rituais não contam no seu limite de rituais conhecidos."
-  },
+    "efeito": "Você teve uma experiência traumática de contato direto e foi marcado pelo Outro Lado, absorvendo os fundamentos para dobrar a realidade. Despertar Arcano: Você aprende imediatamente 2 Rituais de 1º Círculo à sua escolha.Receptáculo Expansivo: Seu Limite de Rituais Conhecidos aumenta em +2 acima do seu valor de Intelecto." },
   {
     "nome": "Criar Selo",
     "classificacao": "Tier I",
@@ -690,10 +689,10 @@
   {
     "nome": "Lâmina Maldita",
     "classificacao": "Tier I",
-    "prereq": "Ocultismo, Luta ou Pontaria, ritual Amaldiçoar Arma",
-    "custo": "Passivo (+1 SAN opcional)",
+    "prereq": "Treinado em Ocultismo e Treinado em Luta ou Treinado em Pontaria",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você canaliza a energia paranormal através da sua arma, unindo a prática de combate à teoria mística. Ataque Canalizado: Ao realizar testes de ataque com uma arma sob efeito do ritual Amaldiçoar Arma (independentemente de quem o tenha conjurado), você pode utilizar a perícia Ocultismo no lugar de Luta ou Pontaria. O atributo testado permanece sendo Força (para ataques corpo a corpo) ou Agilidade (para ataques à distância). Invocação Veloz: Ao conjurar Amaldiçoar Arma, você pode pagar +1 SAN adicional para reduzir em 1 turno o tempo total de conjuração. Esta redução acumula apenas com Afinidade, não acumulando com nenhuma outra fonte de aceleração."
+    "efeito": "Você canaliza a energia paranormal através da sua arma, unindo a prática de combate à teoria mística. Ataque Canalizado: Ao realizar testes de ataque com uma arma sob efeito do ritual Amaldiçoar Arma (independentemente de quem o tenha conjurado), você pode utilizar a perícia Ocultismo no lugar de Luta ou Pontaria. O atributo testado permanece sendo Força (para ataques corpo a corpo) ou Agilidade (para ataques à distância). Invocação Veloz: Ao conjurar Amaldiçoar Arma, você pode pagar +1 SAN adicional para reduzir em 1 turno o tempo total de conjuração."
   },
   {
     "nome": "Deixe os Sussurros Guiarem",
@@ -773,7 +772,7 @@
     "prereq": "Treinado na perícia Ocultismo",
     "custo": "Nenhum (Exige uma ação completa e a execução diária de escarificações ritualísticas na pele)",
     "alcance": "Pessoal",
-    "efeito": "Talvez seja a solidão, quem sabe a curiosidade ou o insuportável medo do silêncio. Comunicar-se com a Realidade parece muito mais complexo do que conversar com o incompreensível, levando você a se envolver com o Outro Lado em busca de uma conexão constante entre o seu corpo e uma entidade. Você recebe +2 em Ocultismo e sofre as consequências da corrupção, acumulando uma penalidade permanente de -2 dados de desvantagem em testes de Diplomacia, Enganação e Intuição. Uma vez por dia, você precisa eternizar símbolos em seu corpo através de escarificação ritualística (rasgar a pele com ossos humanos para Sangue, corroer com Lodo para Morte, inserir ouro com Sigilos para Conhecimento, ou queimar com eletricidade para Energia). Esse processo exige tempo, cuidado e deve ser repetido diariamente com uma ação completa. Se fizer isso, você recupera 1d4 pontos de Sanidade e, até o fim do dia, recebe os efeitos descritos a seguir, conforme o elemento escolhido. Caso contrário, você sofre no dia efeitos similares às condições de fome e sede (OPRPG, p. 292). Só é possível fazer uma escarificação por dia. Por fim, se adquirir afinidade com um elemento, deverá obrigatoriamente escolher o mesmo elemento selecionado aqui. SANGUE: Então está decidido. Sua pele será a fundação da porta que você está construindo para o Sangue. Você rasga sua carne com formas agressivas e fluídas, aceitando a dor como preço pelo poder. Você passa a usar Força, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Força. MORTE: Então está decidido. Sua pele será a fundação da porta que você está construindo para a Morte. Você eterniza os símbolos com formas e movimentos inconscientemente invertidos, usando uma tinta que mistura cinzas, vinho apodrecido e o lodo. Você passa a usar Vigor, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Vigor. CONHECIMENTO: Então está decidido. Sua pele será a fundação da porta que você está construindo para o Conhecimento. Cada Sigilo de Eloquência é posicionado com precisão milimétrica e formas matematicamente perfeitas. Você passa a usar Intelecto, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Intelecto. ENERGIA: Então está decidido. Sua pele será a fundação da porta que você está construindo para a Energia. Você marca sua pele de maneira desorganizada com mudanças bruscas e repentinas, usando queimaduras químicas, de ferro quente ou frio extremo. Você passa a usar Agilidade, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Agilidade."
+    "efeito": "Talvez seja a solidão, quem sabe a curiosidade ou o insuportável medo do silêncio. Comunicar-se com a Realidade parece muito mais complexo do que conversar com o incompreensível, levando você a se envolver com o Outro Lado em busca de uma conexão constante entre o seu corpo e uma entidade. Você recebe +2 em Ocultismo e sofre as consequências da corrupção, acumulando uma penalidade permanente de -2 dados de desvantagem em testes de Diplomacia, Enganação e Intuição. Uma vez por dia, você precisa eternizar símbolos em seu corpo através de escarificação ritualística (rasgar a pele com ossos humanos para Sangue, corroer com Lodo para Morte, inserir ouro com Sigilos para Conhecimento, ou queimar com eletricidade para Energia). Esse processo exige tempo, cuidado e deve ser repetido diariamente com uma ação completa. Se fizer isso, você recupera 1d4 pontos de Sanidade e, até o fim do dia, recebe os efeitos descritos a seguir, conforme o elemento escolhido. Caso contrário, você sofre no dia efeitos similares às condições de fome e sede. Só é possível fazer uma escarificação por dia. Por fim, se adquirir afinidade com um elemento, deverá obrigatoriamente escolher o mesmo elemento selecionado aqui. SANGUE: Então está decidido. Sua pele será a fundação da porta que você está construindo para o Sangue. Você rasga sua carne com formas agressivas e fluídas, aceitando a dor como preço pelo poder. Você passa a usar Força, em vez de Presença, para determinar a DT dos seus rituais. MORTE: Então está decidido. Sua pele será a fundação da porta que você está construindo para a Morte. Você eterniza os símbolos com formas e movimentos inconscientemente invertidos, usando uma tinta que mistura cinzas, vinho apodrecido e o lodo. Você passa a usar Vigor, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Vigor. CONHECIMENTO: Então está decidido. Sua pele será a fundação da porta que você está construindo para o Conhecimento. Cada Sigilo de Eloquência é posicionado com precisão milimétrica e formas matematicamente perfeitas. Você passa a usar Intelecto, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Intelecto. ENERGIA: Então está decidido. Sua pele será a fundação da porta que você está construindo para a Energia. Você marca sua pele de maneira desorganizada com mudanças bruscas e repentinas, usando queimaduras químicas, de ferro quente ou frio extremo. Você passa a usar Agilidade, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Agilidade."
   },
   {
     "nome": "Acrobático",
@@ -1034,11 +1033,10 @@
   {
     "nome": "Cicatrizes Expostas",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2 ou Presença 2, possuir histórico de trauma ou cicatrizes graves (físicas ou psicológicas)",
-    "custo": "Passivo / 1 Ação de Movimento (Ativação voluntária)",
+    "prereq": "Vigor 2 ou Presença 2",
+    "custo": "1 Ação de Movimento",
     "alcance": "Pessoal",
-    "efeito": "Suas marcas do passado, sejam marcas físicas no corpo ou traumas psicológicos profundos, alimentam uma raiva incontida quando trazidas à tona. Ira Despertada: Você pode gastar 1 Ação de Movimento para expor voluntariamente suas cicatrizes (ou se outro ser expor o seu trauma/cicatriz verbal ou fisicamente durante a cena). Ao fazê-lo, você entra em um estado de ira até o fim da cena. Fúria Agressiva: Sempre que você causar dano com um ataque ou habilidade ofensiva, você causa +1d8 de dano adicional do mesmo tipo do ataque original. Perda de Autocontrole: Enquanto a ira estiver ativa, a sua mente fica focada exclusivamente na agressão, fazendo com que você sofra Desvantagem (-1d) em testes de Vontade e em qualquer teste de perícia que exija calma, paciência ou concentração (como Furtividade, Tecnologia, Medicina, Crime ou Investigação)."
-  },
+    "efeito": "Suas marcas do passado, sejam marcas físicas no corpo ou traumas psicológicos profundos, alimentam uma raiva incontida quando trazidas à tona.Ira Despertada: Você pode gastar 1 Ação de Movimento para expor voluntariamente suas cicatrizes. Ao fazê-lo, você entra em um estado de ira até o fim da cena.Fúria Agressiva: Sempre que você causar dano com um ataque ou habilidade ofensiva, você causa +1d4 de dano adicional do mesmo tipo do ataque original.Perda de Autocontrole: Enquanto a ira estiver ativa, a sua mente fica focada exclusivamente na agressão, fazendo com que você sofra Desvantagem em testes de Vontade e em qualquer teste de perícia que exija calma, paciência ou concentração (como Furtividade, Tecnologia, Medicina, Crime ou Procurar)."  },
   {
     "nome": "Curiosidade Oculta",
     "classificacao": "Tier I",
@@ -1082,10 +1080,10 @@
   {
     "nome": "Prática com Materiais Ritualísticos",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Treinado em Ocultismo, capacidade de conjurar rituais",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu conhecimento prático e manuseio cirúrgico de focos, componentes arcanos e reagentes esotéricos permitem manipular materiais ritualísticos complexos sem hesitação ou falhas de canalização. Manipulação Fluida: Ao executar uma Conjuração de Ritual, você não sofre Desvantagem (-1d) ao empregar materiais ou reagentes específicos de uma Entidade durante a 1ª etapa (fase de preparação, desenho de sigilos e alinhamento dos componentes)."
+    "efeito": "Seu conhecimento prático e manuseio cirúrgico de focos, componentes arcanos e reagentes esotéricos permitem manipular materiais ritualísticos complexos sem hesitação ou falhas de canalização. Ancoragem Acelerada: Uma vez por rodada, você pode traçar ou ativar um símbolo ritualístico como uma Ação Livre, em vez de gastar uma Ação de Movimento. "
   },
   {
     "nome": "Estágio Terminal",
@@ -1099,14 +1097,14 @@
     "nome": "Tratamento de Emergência",
     "classificacao": "Tier I",
     "prereq": "Intelecto 2, Treinado em Medicina",
-    "custo": "2 SAN (Ação Padrão)",
+    "custo": "2 SAN",
     "alcance": "Toque",
-    "efeito": "Você domina procedimentos invasivos e injeções de adrenalina de campo, capazes de manter um aliado combatendo à custa de uma sobrecarga física posterior. Estabilização Adrenalínica: Gastando 1 Ação Padrão e 2 SAN, você aplica um tratamento emergencial em um ser em alcance de toque, concedendo a ele 2d10+10 Pontos de Vida (PV) temporários. Reação Biológica: Quando todos os PVs temporários concedidos por esta habilidade forem consumidos por dano (ou ao fim da cena, quando expiram), estresse celular deixa o alvo na condição Fraco até o fim da cena. Trava de Tolerância: Um mesmo indivíduo só pode ser beneficiado por esta habilidade uma única vez por cena."
+    "efeito": "Você domina procedimentos invasivos e injeções de adrenalina de campo, capazes de manter um aliado combatendo à custa de uma sobrecarga física posterior. Estabilização Adrenalínica: Gastando 1 Ação Padrão e 2 SAN, você aplica um tratamento emergencial em um ser em alcance de toque, concedendo a ele 1d8+Intelecto Pontos de Vida (PV) temporários. Reação Biológica: Quando todos os PVs temporários concedidos por esta habilidade forem consumidos por dano (ou ao fim da cena, quando expiram), estresse celular deixa o alvo na condição Fraco até o fim da cena. Trava de Tolerância: Um mesmo indivíduo só pode ser beneficiado por esta habilidade uma única vez por cena."
   },
   {
     "nome": "Arte da Música Macabra",
     "classificacao": "Tier I",
-    "prereq": "Presença 2, Treinado em Artes e Ocultismo, capacidade de conjurar rituais",
+    "prereq": "Presença 2, Treinado em Artes e Ocultismo",
     "custo": "2 SAN (Ação Padrão)",
     "alcance": "Curto (9m)",
     "efeito": "Você utiliza sua arte performática como veículo para distorcer a Realidade, canalizando ressonâncias esotéricas através do som. Ao gastar 1 Ação Padrão e 2 SAN, você toca ou canta uma melodia perturbadora, concedendo um dos seguintes benefícios à próxima ação de 1 ser em alcance curto que possa ouvi-lo: Ressonância de Impacto: O próximo dano causado pelo alvo recebe +2 de bônus. Nota Harmonizada: O próximo teste de ataque do alvo recebe +2 de bônus. Sintonia Arcana: A Dificuldade de Resistência (DT) do próximo ritual ou habilidade usada pelo alvo aumenta em +2. Eco Distorcido: O alcance do próximo ataque, ritual ou habilidade ativada pelo alvo aumenta em +3m."
@@ -1114,21 +1112,21 @@
   {
     "nome": "Sintonização Mental com Arma",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2 ou Presença 2, Treinado em Ocultismo, capacidade de conjurar rituais",
-    "custo": "3 SAN (Ação de Interlúdio)",
+    "prereq": "Intelecto 2 ou Presença 2, Treinado em Ocultismo",
+    "custo": "3 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você canaliza o Paranormal para vincular sua consciência à essência de uma arma, permitindo guiá-la através da sua percepção psíquica em vez de relying exclusivamente na força física ou coordenação motora. Vínculo Paranormal: Durante uma cena de Interlúdio, você pode gastar 1 Ação de Interlúdio e 3 SAN para se sintonizar com uma arma específica que esteja empunhando. Substituição de Atributo: Até o início da próxima cena de Interlúdio (ou até você sintonizar uma nova arma), enquanto estiver empunhando a arma sintonizada, você pode utilizar um Atributo à sua escolha (como Intelecto ou Presença) para realizar os testes de ataque e rolagens de dano com ela, em vez do atributo padrão da arma (Força ou Agilidade). Exclusividade: A sintonização é estritamente pessoal e se desfaz temporariamente caso a arma saia das suas mãos ou seja empunhada por outro ser."
+    "efeito": "Você canaliza o Paranormal para vincular sua consciência à essência de uma arma, permitindo guiá-la através da sua percepção psíquica em vez de exclusivamente na força física ou coordenação motora. Vínculo Paranormal: Durante uma cena de Interlúdio, você pode gastar 1 Ação de Interlúdio e 3 SAN para se sintonizar com uma arma específica que esteja empunhando. Substituição de Atributo: Até o início da próxima cena de Interlúdio (ou até você sintonizar uma nova arma), enquanto estiver empunhando a arma sintonizada, você pode utilizar um Atributo à sua escolha (como Intelecto ou Presença) para realizar os testes de ataque, em vez do atributo padrão da arma (Força ou Agilidade). Exclusividade: A sintonização é estritamente pessoal e se desfaz temporariamente caso a arma saia das suas mãos ou seja empunhada por outro ser."
   },
   {
     "nome": "Sintonização Mental com Proteção",
-    "classificacao": "Tier I",
-    "prereq": "Intelecto 2 ou Presença 2, Treinado em Ocultismo, capacidade de conjurar rituais",
-    "custo": "3 SAN (Ação de Interlúdio)",
+    "classificacao": "Tier II",
+    "prereq": "Intelecto 2 ou Presença 2, Veterano em Ocultismo",
+    "custo": "3 SAN",
     "alcance": "Pessoal",
     "efeito": "Você canaliza o Paranormal para harmonizar o fluxo místico do Outro Lado com a estrutura de sua proteção, permitindo que sua percepção psíquica antecipe trajetórias e guie sua defesa sem restringir suas conjurações. Vínculo Protetor: Durante uma cena de Interlúdio, você pode gastar 1 Ação de Interlúdio e 3 SAN para se sintonizar com uma proteção que esteja vestindo. Substituição de Atributo na Defesa: Até o início da próxima cena de Interlúdio (ou até você sintonizar uma nova proteção), enquanto estiver vestindo a proteção sintonizada, você pode utilizar um Atributo à sua escolha (como Intelecto ou Presença) para o cálculo da sua Defesa Passiva, em vez da Agilidade. Fluidez Arcana: A proteção sintonizada deixa de travar seus movimentos ritualísticos: você não sofre penalidades ou agravantes para conjurar rituais por estar vestindo essa proteção (ignora a condição ruim ou terrível para conjurar). Exclusividade: A sintonização é estritamente pessoal e seus efeitos funcionam apenas enquanto a proteção estiver sendo vestida por você."
   },
   {
-    "nome": "Movimentação Tática",
+    "nome": "Investida Tática",
     "classificacao": "Tier I",
     "prereq": "Força 2, Treinado em Atletismo e Tática",
     "custo": "2 SAN (Ao se deslocar)",
@@ -1138,9 +1136,9 @@
   {
     "nome": "Instintos Táticos",
     "classificacao": "Tier I",
-    "prereq": "Presença 2, Treinado em Percepção e Tática",
-    "custo": "Passivo / 2 SAN (Gatilho ao causar dano)",
-    "alcance": "Pessoal / Válido para o alvo atingido",
+    "prereq": "Presença 2, Treinado em Percepção",
+    "custo": "2 SAN",
+    "alcance": "Pessoal",
     "efeito": "Seu treinamento militar e leitura de campo mantêm seus sentidos em alerta constante, permitindo antecipar emboscadas e rastrear alvos marcados em combate. Alerta Permanente: Você se torna imune à condição Desprevenido (impede que inimigos se aproveitem de sua guarda baixa em emboscadas ou rodadas de surpresa). Marcação de Combate: Sempre que causar dano a um alvo, você pode gastar 2 SAN para fixar sua atenção nele. Até o início do seu próximo turno (1 rodada), o alvo não pode utilizar a perícia Furtividade para se esconder de você, falhando automaticamente em qualquer tentativa de ocultação contra a sua Percepção."
   },
   {
@@ -1170,8 +1168,8 @@
   {
     "nome": "Gororoba",
     "classificacao": "Tier I",
-    "prereq": "Constituição 2 ou Treinado em Sobrevivência",
-    "custo": "Passivo (Ação Livre de Interlúdio)",
+    "prereq": "Vigor2, Treinado em Sobrevivência",
+    "custo": "Passivo",
     "alcance": "Pessoal",
     "efeito": "Seu paladar exótico e estômago de ferro permitem extrair sustento das combinações mais bizarras ou de restos improvisados no ambiente. Nutrição Improvisada: Durante uma cena de Interlúdio, você pode realizar a atividade de Alimentar-se uma vez como uma Ação Livre (sem consumir uma de suas ações padrão de Interlúdio) e sem a necessidade de possuir rações de viagem ou refeições em seu inventário, improvisando a refeição com os insumos que encontrar ao seu redor."
   },
@@ -1314,8 +1312,8 @@
   {
     "nome": "Ser Macabro",
     "classificacao": "Tier II",
-    "prereq": "Habilidade Ser Amaldiçoado (mesmo elemento escolhido) e NEX 30% (ou patamar avançado de corrupção)",
-    "custo": "Nenhum (Exige a execução contínua da etapa ritualística diária do elemento)",
+    "prereq": "Habilidade Ser Amaldiçoado e NEX 30%",
+    "custo": "Exige a execução contínua da etapa ritualística diária do elemento",
     "alcance": "Pessoal",
     "efeito": "Conforme a sua humanidade é gradativamente substituída pela Entidade, as mutações físicas e mentais se aprofundam de forma irreversível. A Resistência a Dano (RD) concedida pela execução da etapa ritualística do seu elemento aumenta de 5 para 10. No entanto, a alienação mental também se agrava, elevando a penalidade em perícias para -2 dados de desvantagem (você rola 2 dados adicionais ruins e descarta os melhores em testes dessas perícias). Ao executar a sua etapa ritualística diária, além dos bônus anteriores, você passa a receber os efeitos adicionais específicos do seu elemento escolhido: SANGUE: Você veste poucas roupas, expondo o máximo de sua pele sensível ao ambiente. Seu corpo é repleto de cicatrizes e feridas, muitas causadas por você mesmo para saborear a dor, e devorar qualquer coisa que não seja carne ou sangue deixa de ser capaz de conter a sua fome. Você passa a poder usar sua Força para calcular sua Sanidade máxima (SAN) em vez de Presença. Além disso, você pode gastar uma ação de movimento e 1 ou mais pontos de Sanidade (limitado pelo seu valor de Força) para recuperar 1d8 PV por ponto gasto. MORTE: Roupas modernas e complexas perdem o sentido; seus trajes tornam-se anacrônicos e simples, adornados com cristais, esqueletos de pequenas criaturas, pedras e raízes secas. Você recebe um avanço de 1 etapa no dado em Intimidação e passa a poder usar seu Vigor para calcular sua Sanidade máxima (SAN) em vez de Presença. Além disso, o seu metabolismo cadavérico altera as leis da morte: você só morre se iniciar quatro turnos morrendo na mesma cena (em vez de três), e você não precisa mais comer ou beber para sobreviver (embora ainda sofra da fome paranormal da maldição). CONHECIMENTO: Você está sempre vestindo joias de ouro puro ou trajes com linhas douradas, e seu corpo está quase inteiramente coberto por palavras que evocam pavor (como últimas frases de falecidos ou pedidos de socorro), pois você já compreendeu a sua superioridade. O seu Intelecto aumenta permanentemente em +1. Além disso, você pode usar Intelecto como atributo-chave para a perícia Enganação e para calcular sua Sanidade máxima (SAN) em vez de Presença. ENERGIA: Você veste roupas complexas e futuristas, repletas de luzes brilhantes e dispositivos conectados a baterias e à sua própria pele para descarregar choques estimulantes constantes. Você passa a poder usar sua Agilidade para calcular sua Sanidade máxima (SAN) em vez de Presença. Além disso, quando acerta um ataque corpo a corpo, você pode gastar 1 ou mais pontos de Sanidade (limitado pelo seu valor de Agilidade): para cada ponto gasto, o seu ataque descarrega eletricidade e causa +1 etapa adicional na escala de dados de dano de Energia."
   },
@@ -1338,10 +1336,10 @@
   {
     "nome": "Discurso Motivador",
     "classificacao": "Tier II",
-    "prereq": "Presença 2",
-    "custo": "2 SAN (escalonável)",
-    "alcance": "Curto (9m)",
-    "efeito": "Com uma Ação Padrão, você profere palavras de incentivo, liderança e determinação para inflar o moral da equipe. Você e todos os seus aliados em alcance curto recebem +2 em todos os testes de perícia até o final da cena. Evolução por Nível: A partir do Nível 11, você pode gastar +1 SAN adicional (total 3 SAN) ao ativar esta habilidade para aumentar o bônus para +4 em testes de perícia."
+    "prereq": "Presença 3, Veterano em Diplomacia",
+    "custo": "2 SAN",
+    "alcance": "Curto",
+    "efeito": "Com uma Ação Padrão, você profere palavras de incentivo, liderança e determinação para inflar o moral da equipe. Você e todos os seus aliados em alcance curto recebem +2 em todos os testes de perícia até o final da cena. Se você for Expert em Diplomacia, você pode gastar +1 SAN adicional (total 3 SAN) ao ativar esta habilidade para aumentar o bônus para +4 em testes de perícia."
   },
   {
     "nome": "Eu Conheço um Cara",
@@ -1442,10 +1440,10 @@
   {
     "nome": "Quase Novo",
     "classificacao": "Tier II",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 3, Veterano em Mecânica ou Tecnologia",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Seu cuidado técnico durante o alinhamento e reparo de equipamentos vai além do conserto simples, deixando o item em estado impecável e otimizado para o campo. Reforço Estrutural: Ao realizar uma Ação de Manutenção durante o Interlúdio, o item reparado passa por um reforço na sua estrutura, recebendo +5 Pontos de Vida de Item (PV/Durabilidade) adicionais além do seu limite normal. Calibragem Temporária: Nessa mesma ação, você pode aplicar 1 Modificação Temporária ao equipamento (arma, proteção ou utilitário). Essa melhoria não consome espaço extra de inventário e permanece ativa até a realização da próxima Cena de Interlúdio."
+    "efeito": "Seu cuidado técnico durante o alinhamento e reparo de equipamentos vai além do conserto simples, deixando o item em estado impecável e otimizado para o campo. Reforço Estrutural: Ao realizar uma Ação de Manutenção durante o Interlúdio, o item reparado passa por um reforço na sua estrutura, recebendo +5 no Limiar de Impacto adicionais além do seu limite normal. Calibragem Temporária: Nessa mesma ação, você pode aplicar 1 Modificação Temporária ao equipamento (arma, proteção ou utilitário). Essa melhoria não consome espaço extra de inventário e permanece ativa até a realização da próxima Cena de Interlúdio."
   },
   {
     "nome": "Farmacêutico de Campo",
@@ -1474,7 +1472,7 @@
   {
     "nome": "Ser Testado",
     "classificacao": "Tier II",
-    "prereq": "Habilidade Ser Experimentado (mesmo elemento escolhido) e NEX 40%",
+    "prereq": "Habilidade Ser Experimentado e NEX 40%",
     "custo": "Nenhum (Exige a execução diária e dolorosa do experimento com o próprio corpo)",
     "alcance": "Pessoal",
     "efeito": "Seu corpo demonstra total costume com os estímulos frequentes ao organismo, exigindo métodos alternativos e ainda mais extremos para resultados surpreendentes. Você submete sua mente a sacrifícios brutais, elevando a penalidade nas perícias sociais de -2 para -3 de desvantagem em Diplomacia, Enganação e Intuição. Ao realizar o experimento diário, você recupera 2d8+2 PV e, até o fim do dia, recebe os efeitos passivos e as mecânicas de sacrifício de atributos descritas a seguir, conforme o seu elemento escolhido: SANGUE: Você fica ainda mais bestial. Ao fazer o experimento, seus ataques causam +1d6 pontos de dano de Sangue e você recebe RD 2. Além disso, você pode devorar seus pontos de Intelecto (até o limite de Intelecto 0). Para cada ponto devorado temporariamente, seus ataques causam +1d6 pontos de dano de Sangue adicionais e sua RD aumenta em +2. Essa alteração de atributo não afeta PV, Sanidade ou número de perícias treinadas, e você não pode sacrificar pontos provenientes de itens ou rituais. MORTE: Sua natureza torna-se fria e cadavérica. Ao fazer o experimento, o número de turnos em que pode permanecer na condição morrendo antes de falecer aumenta em +1 e você recebe 2d8 PV temporários no início de cada cena. Além disso, você pode necrosar seus pontos de Força (até o limite de Força 0). Para cada ponto necrosado temporariamente, o número de turnos em que pode ficar morrendo aumenta em +1 e você recebe +2d8 PV temporários extras no início de cada cena. Essa alteração de atributo não afeta PV, Sanidade ou perícias, aplicando-se apenas aos seus atributos base. CONHECIMENTO: A verdade sobre tudo reflete em seu ser, tornando-o estático. Ao fazer o experimento, você recebe +1d6 em testes baseados em Intelecto. Além disso, você pode inexistir seus pontos de Agilidade (até o limite de Agilidade 0). Para cada ponto inexistido temporariamente, você recebe +2 em testes baseados em Intelecto. Essa alteração de atributo não afeta PV, Sanidade ou perícias, e você não pode alterar pontos que não sejam seus. ENERGIA: O caos acelera sua mente e corpo, gastando ambos como combustível. Ao fazer o experimento, você recebe +1d6 em testes de ataque e +2 na Defesa. Além disso, você pode queimar seus pontos de Vigor (até o limite de Vigor 0). Para cada ponto queimado temporariamente, você recebe +1d4 em testes de ataque e +2 na Defesa. Essa alteração de atributo não afeta PV, Sanidade ou perícias, e restringe-se aos seus atributos nativos."
@@ -1525,8 +1523,7 @@
     "prereq": "Luta ou Pontaria, Ocultismo",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você entrelaça a execução de golpes físicos com a canalização mística, utilizando a trajetória da sua arma para traçar os sigilos do ritual no ar. Ataque Catalisador: Ao realizar uma Ação Padrão para Atacar, você pode gastar 1 SAN para que o próprio golpe substitua e cumpra o 1º Turno (traçar o símbolo) de um ritual que pretenda conjurar. Progressão do Ritual: Com Redução de Turnos (Acelerar Ritual, Lâmina Maldita ou Afinidade): O 2º Turno (gestos/ingredientes) é ignorado. No seu turno seguinte ao ataque, você pode usar sua Ação (Movimento, Padrão ou Completa, depende do tempo do ritual) para executar o 3º Turno e manifestar o ritual diretamente. Sem Redução de Turnos: O ritual segue a cadência normal. No turno seguinte ao ataque, você realiza o 2º Turno (gestos/ingredientes) e, no terceiro turno, usa sua Ação para executar o 3º Turno (manifestação)."
-  },
+    "efeito": "Você entrelaça a execução de golpes físicos com a canalização mística, utilizando a trajetória da sua arma para traçar os sigilos do ritual no ar. Ataque Catalisador: Ao realizar uma Ação Padrão para Atacar, você pode gastar 1 SAN para que o próprio golpe substitua e cumpra o 1º Turno de um ritual que pretenda conjurar." },
   {
     "nome": "Domínio Esotérico",
     "classificacao": "Tier II",
@@ -1562,7 +1559,7 @@
   {
     "nome": "Traçado Conjuratório",
     "classificacao": "Tier II",
-    "prereq": "Intelecto 2 ou Presença 2, Ocultismo",
+    "prereq": "Intelecto 3 ou Presença 3, Veterano em Ocultismo",
     "custo": "1 SAN",
     "alcance": "Pessoal (sob seus pés)",
     "efeito": "Você desenha no chão marcas e sigilos de ancoragem mística que reforçam sua proteção e potencializam suas conjurações. Ancoragem Ritualística: Ao gastar uma Ação Padrão e 1 SAN, você traça um símbolo paranormal no chão ocupando o seu espaço (1,5m). O símbolo permanece ativo até o final da cena. Bônus de Permanência: Enquanto estiver posicionado dentro do seu símbolo, você recebe +2 em testes de Ocultismo, +2 em testes de resistência e a DT para resistir aos seus rituais aumenta em +2. Catalisador do 1º Turno: A própria ação de desenhar este símbolo conta automaticamente como o 1º Turno (traçar o símbolo) do próximo ritual que você for conjurar."
@@ -1730,7 +1727,7 @@
   {
     "nome": "Ser Perfurado",
     "classificacao": "Tier II",
-    "prereq": "Habilidade Ser Escarificado (mesmo elemento escolhido) e NEX 40%",
+    "prereq": "Habilidade Ser Escarificado e NEX 40%",
     "custo": "Nenhum (Exige a execução diária e dolorosa da escarificação ritualística)",
     "alcance": "Pessoal",
     "efeito": "Parte intrínseca da sua formação física, os símbolos ritualísticos comunicam-se diretamente com as necessidades do seu corpo, exigindo permanecerem permanentemente expostos. Essa mutação aprofundada agrava a desumanização: a penalidade em testes sociais de Diplomacia, Enganação e Intuição muda de -2 para -5 dados de desvantagem. Agora, ao realizar a escarificação diária, você recupera 1d6 pontos de Sanidade (SAN) e, até o fim do dia, também recebe os efeitos passivos e reativos descritos a seguir, conforme o seu elemento escolhido: CONHECIMENTO: Você veste ornamentos de ouro e prata marcados com símbolos para formar linhas invisíveis de Sigilos de Eloquência. Através da verdade enlouquecedora, você forma o batente da porta para a entidade. Você recebe o poder Tatuagem Ritualística, que excepcionalmente se aplica a todos os rituais de Conhecimento marcados em sua pele (não apenas aos de alcance pessoal que têm você como alvo; caso já possua o poder, troque-o por outro de ocultista). Além disso, uma vez por cena, se estiver sob efeito de uma condição mental ou de medo, você pode conjurar um ritual marcado em sua pele como uma Reação. Finalmente, você recebe +5 em testes de concentração com rituais de Conhecimento marcados. ENERGIA: As queimaduras deixam sua pele em estado maleável, permitindo transformar os símbolos marcados com as próprias mãos. Através do caos fervente, você forma o batente da porta para a entidade. Você recebe o poder Tatuagem Ritualística, que excepcionalmente se aplica a todos os rituais de Energia marcados em sua pele (caso já o possua, troque-o por outro de ocultista). Além disso, uma vez por cena, se estiver sob efeito de uma condição de paralisia ou de sentidos, você pode conjurar um ritual marcado em sua pele como uma Reação. Finalmente, você recebe +5 em testes de concentração com rituais de Energia marcados. SANGUE: Você marca por cima de suas cicatrizes antigas, sentindo o sofrimento extremo acumulado de cada traço. Através da dor, você forma o batente da porta para a entidade. Você recebe o poder Tatuagem Ritualística, que excepcionalmente se aplica a todos os rituais de Sangue marcados em sua pele (caso já o possua, troque-o por outro de ocultista). Além disso, uma vez por cena, se estiver machucado ou sob efeito de fadiga, você pode conjurar um ritual marcado em sua pele como uma Reação. Finalmente, você recebe +5 em testes de concentração com rituais de Sangue marcados. MORTE: Suas tatuagens consomem a carne ao redor, exigindo inserir gravetos, ossos e lodo para expandir o espaço marchetado. Através do cadaverismo, você forma o batente da porta para a entidade. Você recebe o poder Tatuagem Ritualística, que excepcionalmente se aplica a todos os rituais de Morte marcados em sua pele (caso já o possua, troque-o por outro de ocultista). Além disso, uma vez por cena, se estiver morrendo ou sob efeito de uma condição de sentidos, você pode conjurar um ritual marcado em sua pele como uma Reação. Finalmente, você recebe +5 em testes de concentração com rituais de Morte marcados."
@@ -1794,8 +1791,8 @@
   {
     "nome": "Kian Vai Nos Salvar",
     "classificacao": "Tier II",
-    "prereq": "Presença 2, capacidade de conjurar rituais, devoção/lealdade à causa de Kian",
-    "custo": "Passivo (ativação por convicção em cena) / Custo padrão em SAN ao conjurar o ritual",
+    "prereq": "Presença 3, Veterano em Ocultismo",
+    "custo": "Passivo",
     "alcance": "Pessoal",
     "efeito": "Sua crença inabalável nas palavras e na visão de Kian guia sua mente, permitindo que o Conhecimento do Paranormal se revele a você no momento da necessidade. Iluminação do Conhecimento: Quando estiver enfrentando um desafio (combates, perigos complexos ou enigmas) em que a sua motivação e devoção estejam envolvidas, você pode manifestar temporariamente 1 ritual do elemento Conhecimento como se o conhecesse, sem que ele conte para o seu limite de rituais conhecidos. Progressão por Nível: Nível 1 a 4: Rituais de 1º Círculo. Nível 5 a 10: Rituais de até 2º Círculo. Nível 11 em diante: Rituais de até 3º Círculo. Trava de Cena: O ritual escolhido permanece disponível para conjuração até o fim da cena. Você só pode manifestar 1 ritual por cena através desta habilidade (não é possível trocar de ritual ou manifestar um segundo ritual na mesma cena, mesmo que o primeiro já tenha sido conjurado)."
   },
@@ -2052,7 +2049,7 @@
     "prereq": "Agilidade 2, Treinado em Furtividade",
     "custo": "1 SAN (escalonável)",
     "alcance": "Adjacente ou Curto",
-    "efeito": "Uma vez por rodada, ao acertar um ataque corpo a corpo ou em alcance curto com uma arma de disparo contra um alvo desprevenido ou que você esteja flanqueando, você pode gastar 1 SAN para causar +1d6 adicional do mesmo tipo da arma. Nível 1 ao 4: +1d6 de dano (Custo: 1 SAN). Nível 5 ao 10: +2d6 de dano (Custo: 2 SAN). Nível 11 ao 16: +3d6 de dano (Custo: 3 SAN). Nível 17+: +4d6 de dano (Custo: 4 SAN)."
+    "efeito": "Uma vez por rodada, ao acertar um ataque corpo a corpo ou em alcance curto com uma arma de disparo contra um alvo desprevenido ou que você esteja flanqueando, você pode gastar 1 SAN para causar +1d6 adicional do mesmo tipo da arma. Evolução por Treinamento: O limite de dano adicional aumenta conforme o seu treinamento, permitindo gastar +1 SAN adicional por dado de dano: Treinado em Furtividade: +1d6 de dano (Custo: 1 SAN). Veterano em Furtividade: Até +2d6 de dano (Custo máximo: 2 SAN). Expert em Furtividade: Até +3d6 de dano (Custo máximo: 3 SAN)."
   },
   {
     "nome": "Valentão",
@@ -2097,7 +2094,7 @@
   {
     "nome": "Revidar",
     "classificacao": "Tier II",
-    "prereq": "Agilidade 2 ou Vigor 2, Treinado em Fortitude ou Reflexo e Luta",
+    "prereq": "Agilidade 3 ou Força 3, Veterano em Luta.",
     "custo": "1 SAN",
     "alcance": "Pessoal",
     "efeito": "Quando você Bloquear ou Esquivar com sucesso um ataque corpo a corpo de um inimigo. Você recebe imediatamente 1 Reação Adicional para realizar uma ação de Contra-Ataque contra o inimigo que o atacou."
@@ -2113,7 +2110,7 @@
   {
     "nome": "Vitalidade Sofrida",
     "classificacao": "Tier II",
-    "prereq": "Vigor 2 ou Presença 2, Treinado em Fortitude ou Vontade",
+    "prereq": "Vigor 3 ou Presença 3, Treinado em Fortitude ou Vontade",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Escolha entre PV ou SAN. A pontuação máxima da estatística escolhida aumenta em um valor igual ao seu Nível de Personagem (até o limite de +20). Esta habilidade não acumula com outros bônus de escalonamento por nível."
@@ -2129,10 +2126,10 @@
   {
     "nome": "Gatuno",
     "classificacao": "Tier II",
-    "prereq": "Agilidade 2, Treinado Furtividade e Crime",
+    "prereq": "Agilidade 3, Veterano em Furtividade ou Crime",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você possui agilidade e técnica superiores para infiltração, acrobacias e ladroagem. ESPECIALIZAÇÃO PRÁTICA: Você recebe +2 em testes de Furtividade e Crime. MOVIMENTAÇÃO SILENCIOSA: Você pode mover-se utilizando o seu deslocamento normal enquanto se esconde ou se desloca furtivamente, sem sofrer penalidades no seu teste de Furtividade."
+    "efeito": "Você possui agilidade e técnica superiores para infiltração, acrobacias e ladroagem. ESPECIALIZAÇÃO PRÁTICA: Você recebe 2 Vantagens em testes de Furtividade e Crime usados em cenas de Furtividade.. MOVIMENTAÇÃO SILENCIOSA: Você pode mover-se utilizando o seu deslocamento normal enquanto se esconde ou se desloca furtivamente, sem sofrer penalidades no seu teste de Furtividade."
   },
   {
     "nome": "Eloquência",
@@ -2160,12 +2157,11 @@
   },
   {
     "nome": "Acelerar Ritual",
-    "classificacao": "Tier II",
-    "prereq": "Intelecto 2, Treinado em Ocultismo",
+    "classificacao": "Tier III",
+    "prereq": "Intelecto 4, Expert em Ocultismo",
     "custo": "2 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua velocidade e precisão ao traçar sigilos e manipular insumos reduzem drasticamente o tempo necessário para manifestar o Paranormal. ACELERAÇÃO MÍSTICA: Uma vez por ritual, ao conjurá-lo, você pode pagar +2 SAN adicionais para encurtar o seu tempo de execução, reduzindo a conjuração para 2 turnos. ACÚMULO LIMITADO: Este efeito acumula com a redução concedida por Afinidade, permitindo conjurar o ritual em apenas 1 turno. Esta habilidade não acumula com nenhuma outra fonte de redução de tempo de conjuração."
-  },
+    "efeito": "Sua velocidade e precisão ao traçar sigilos e manipular insumos reduzem drasticamente o tempo necessário para manifestar o paranormal. Aceleração Mística: Quando você pagar +2 de SAN para acelerar o tempo de um ritual, você acelera 2 turnos ao invés de 1."  },
   {
     "nome": "Grimório Ritualístico",
     "classificacao": "Tier II",
