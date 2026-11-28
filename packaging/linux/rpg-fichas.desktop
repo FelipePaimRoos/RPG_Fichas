@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=RPG Fichas
+GenericName=Fichas de Personagem
+Comment=Fichas de personagem para RPG de mesa
+Exec=rpg-fichas
+Icon=rpg-fichas
+Terminal=false
+Categories=Game;RolePlaying;
+Keywords=rpg;ficha;personagem;
+StartupWMClass=com.rpgfichas.app_flutter

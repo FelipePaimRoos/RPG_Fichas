@@ -1,0 +1,225 @@
+# Build: artefatos para Windows, Linux e Android (sem Apple).
+# Roda manualmente (workflow_dispatch) e em tags v*; em tags, publica uma release.
+name: Build
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  preflight:
+    name: Preflight
+    runs-on: ubuntu-latest
+    outputs:
+      app_exists: ${{ steps.check.outputs.app_exists }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - id: check
+        shell: bash
+        run: |
+          if [ -f pubspec.yaml ]; then
+            echo "app_exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "app_exists=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::pubspec.yaml ainda não existe; builds serão pulados."
+          fi
+
+      - name: Verificar se a tag aponta para um commit de branch remota
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        run: |
+          git fetch --no-tags origin '+refs/heads/*:refs/remotes/origin/*'
+
+          TAG_COMMIT="$(git rev-parse HEAD)"
+          BRANCHES="$(git branch -r --contains "$TAG_COMMIT" --format='%(refname:short)' \
+            | grep -vE '^origin(/HEAD)?$' || true)"
+
+          if [ -z "$BRANCHES" ]; then
+            echo "::error::A tag ${GITHUB_REF_NAME} aponta para o commit ${TAG_COMMIT}, que não pertence a nenhuma branch remota. Faça push da branch de origem antes de taguear."
+            exit 1
+          fi
+
+          echo "Tag ${GITHUB_REF_NAME} (${TAG_COMMIT}) encontrada em:"
+          echo "${BRANCHES}"
+
+          DEFAULT_BRANCH="${{ github.event.repository.default_branch }}"
+          if ! echo "${BRANCHES}" | grep -qx "origin/${DEFAULT_BRANCH}"; then
+            echo "::warning::A tag não está na branch padrão (${DEFAULT_BRANCH}); a release sairá de: $(echo "${BRANCHES}" | tr '\n' ' ')"
+          fi
+
+  linux:
+    name: Linux x64
+    needs: preflight
+    if: needs.preflight.outputs.app_exists == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Dependências do Linux desktop
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            build-essential clang cmake ninja-build pkg-config \
+            libgtk-3-dev liblzma-dev
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Dependências
+        run: flutter pub get
+
+      - name: Build
+        run: flutter build linux --release
+
+      - name: Empacotar
+        run: tar -czf rpg-fichas-linux-x64.tar.gz -C build/linux/x64/release/bundle .
+
+      - name: Definir versão dos pacotes
+        id: version
+        shell: bash
+        run: |
+          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+            VERSION="${GITHUB_REF_NAME#v}"
+          else
+            VERSION="$(sed -nE 's/^version:[[:space:]]*([^+[:space:]]+).*/\1/p' pubspec.yaml)"
+          fi
+          if [[ ! "$VERSION" =~ ^[0-9]([0-9A-Za-z.+~-]*[0-9A-Za-z+~])?$ ]]; then
+            echo "::error::Versão inválida para empacotamento: '$VERSION'"
+            exit 1
+          fi
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "Empacotando versão $VERSION"
+
+      - name: Instalar nfpm
+        run: |
+          curl -sSfL \
+            https://github.com/goreleaser/nfpm/releases/download/v2.49.0/nfpm_2.49.0_Linux_x86_64.tar.gz \
+            | tar -xz -C /tmp nfpm
+          sudo install -m 0755 /tmp/nfpm /usr/local/bin/nfpm
+
+      - name: Gerar .deb e .rpm
+        run: packaging/linux/build-packages.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rpg-fichas-linux-packages
+          path: dist/*
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rpg-fichas-linux-x64
+          path: rpg-fichas-linux-x64.tar.gz
+          if-no-files-found: error
+
+  windows:
+    name: Windows x64
+    needs: preflight
+    if: needs.preflight.outputs.app_exists == 'true'
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Dependências
+        run: flutter pub get
+
+      - name: Build
+        run: flutter build windows --release
+
+      - name: Empacotar
+        shell: pwsh
+        run: |
+          Compress-Archive `
+            -Path build/windows/x64/runner/Release/* `
+            -DestinationPath rpg-fichas-windows-x64.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rpg-fichas-windows-x64
+          path: rpg-fichas-windows-x64.zip
+          if-no-files-found: error
+
+  android:
+    name: Android
+    needs: preflight
+    if: needs.preflight.outputs.app_exists == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Cache do Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('android/**/*.gradle*', 'android/**/gradle-wrapper.properties', 'pubspec.lock') }}
+          restore-keys: |
+            gradle-${{ runner.os }}-
+
+      - name: Dependências
+        run: flutter pub get
+
+      - name: Build APK
+        run: flutter build apk --release
+
+      - name: Copiar APK
+        run: cp build/app/outputs/flutter-apk/app-release.apk rpg-fichas-android.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rpg-fichas-android
+          path: rpg-fichas-android.apk
+          if-no-files-found: error
+
+  release:
+    name: Release
+    if: startsWith(github.ref, 'refs/tags/v') && needs.preflight.outputs.app_exists == 'true'
+    needs: [preflight, linux, windows, android]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rpg-fichas-*
+          path: artifacts
+          merge-multiple: true
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: artifacts/*
+          generate_release_notes: true

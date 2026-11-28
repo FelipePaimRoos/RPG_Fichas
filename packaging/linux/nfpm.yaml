@@ -1,0 +1,29 @@
+name: rpg-fichas
+arch: amd64
+platform: linux
+version: ${VERSION}
+section: games
+priority: optional
+maintainer: Ed Ferreira <eduardoodferreiradev@gmail.com>
+description: |
+  Fichas de personagem para RPG de mesa.
+vendor: RPG Fichas
+homepage: https://github.com/FelipePaimRoos/RPG_Fichas
+contents:
+  - src: ./build/linux/x64/release/bundle/
+    dst: /opt/rpg-fichas
+  - src: /opt/rpg-fichas/rpg_fichas
+    dst: /usr/bin/rpg-fichas
+    type: symlink
+  - src: ./packaging/linux/rpg-fichas.desktop
+    dst: /usr/share/applications/rpg-fichas.desktop
+  - src: ./assets/icons/icon-512.png
+    dst: /usr/share/icons/hicolor/512x512/apps/rpg-fichas.png
+depends:
+  - libgtk-3-0t64 | libgtk-3-0
+  - liblzma5t64 | liblzma5
+overrides:
+  rpm:
+    depends:
+      - gtk3
+      - xz-libs
