@@ -1055,15 +1055,16 @@ Dispara manualmente (`workflow_dispatch`) e em tags `v*`. Cobre **Windows, Linux
 
 | Job | Runner | Artefato |
 |---|---|---|
-| `linux` | ubuntu | `rpg-fichas-linux-x64.tar.gz` |
+| `linux` | ubuntu | `rpg-fichas-linux-x64.tar.gz`, `rpg-fichas_<versao>_amd64.deb`, `rpg-fichas-<versao>-1.x86_64.rpm` |
 | `windows` | windows | `rpg-fichas-windows-x64.zip` |
 | `android` | ubuntu | `rpg-fichas-android.apk` |
-| `release` | ubuntu | Anexa os três artefatos à release da tag |
+| `release` | ubuntu | Anexa os artefatos das três plataformas à release da tag |
 
 Observações:
 
 - Build Windows exige Visual Studio com workload C++; o runner `windows-latest` já traz.
 - Build Linux instala `clang`, `cmake`, `ninja-build`, `pkg-config`, `libgtk-3-dev`, `liblzma-dev` e `build-essential`.
+- Os pacotes Linux são gerados com `nfpm` 2.49.0; o `.deb` declara `libgtk-3-0t64 | libgtk-3-0` e o `.rpm` declara `gtk3`/`xz-libs`.
 - Android usa JDK 17 e cache do Gradle. O APK de release usa a assinatura de debug até existir uma chave de release configurada em secrets.
 - Drift usa `build_runner`; os `*.g.dart` são versionados e o CI confere se estão atualizados.
 - O build também valida os catálogos antes de compilar, para não empacotar assets desatualizados.

@@ -32,6 +32,17 @@ flutter run -d <device>  # Android
 Plataformas geradas: `android`, `linux` e `windows`. iOS/macOS ficam fora desta
 entrega porque exigem toolchain Apple.
 
+## Instalar no Linux
+
+Baixe da release o `.deb` (Debian/Ubuntu) ou o `.rpm` (Fedora/RHEL):
+
+```bash
+sudo apt install ./rpg-fichas_<versao>_amd64.deb
+sudo dnf install ./rpg-fichas-<versao>-1.x86_64.rpm
+```
+
+O app fica em `/opt/rpg-fichas`, com o comando `rpg-fichas` e entrada no menu.
+
 ## Comandos
 
 ```bash
