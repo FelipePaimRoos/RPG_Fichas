@@ -11,7 +11,7 @@
     "nome": "Aprender Ritual",
     "classificacao": "Tier I",
     "prereq": "Treinado em Ocultismo",
-    "custo": "-Presença de Sanidade Máxima",
+    "custo": "Reduz a sanidade máxima em 1",
     "alcance": "Pessoal",
     "efeito": "Ao se conectar com as memórias esotéricas de ocultistas do passado e com a essência das entidades, você assimila a fórmula mística de um novo ritual.\nConhecimento Místico: Você aprende e pode conjurar 1 ritual escolhido. O círculo máximo do ritual aprendido é determinado pelo seu treinamento em Ocultismo:\nNível Treinado: Rituais de 1º Círculo.\nNível Veterano: Rituais de até 2º Círculo.\nNível Expert: Rituais de até 3º Círculo.\nLimite de Conhecimento: Rituais aprendidos por este poder contam normalmente para o seu Limite de Rituais Conhecidos.\nCumulativo: Este poder pode ser escolhido múltiplas vezes."
   },

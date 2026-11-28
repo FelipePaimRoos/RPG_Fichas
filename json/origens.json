@@ -329,7 +329,7 @@
       }
     },
     {
-      "nome": "Cobaia Sobrevivente (Reformulação Total)",
+      "nome": "Cobaia Sobrevivente",
       "pericias_treinadas": ["Fortitude", "Vontade"],
       "habilidade": {
         "nome": "Resistência Condicionada",

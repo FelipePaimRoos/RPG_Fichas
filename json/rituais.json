@@ -426,7 +426,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Seus sentidos biológicos são levados ao limite perceptivo. Você recebe +1 etapa de dado em testes de Investigação, Luta, Percepção e Pontaria.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos do ritual base, seus reflexos biológicos antecipam os movimentos adversários: inimigos sofrem -1 etapa de dado nos testes de ataque contra você. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Além do normal, seus sentidos alcançam um estado de presciência biológica total. Você se torna imune às condições Surpreendido e Desprevenido, além de receber +2 na Defesa Passiva e +2 etapas de dado em testes de Reflexos. Requer 3º Círculo e Afinidade."
+    "efeito": "Seus sentidos biológicos são levados ao limite perceptivo. Você recebe +1 etapa de dado em testes de Procurar, Luta, Percepção e Pontaria.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos do ritual base, seus reflexos biológicos antecipam os movimentos adversários: inimigos sofrem -1 etapa de dado nos testes de ataque contra você. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Além do normal, seus sentidos alcançam um estado de presciência biológica total. Você se torna imune às condições Surpreendido e Desprevenido, além de receber +2 na Defesa Passiva e +2 etapas de dado em testes de Reflexos. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Ódio Incontrolável",

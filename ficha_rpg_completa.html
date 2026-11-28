@@ -2024,6 +2024,14 @@ function periciasConcedidasPelaOrigem(origem = obterOrigemSelecionada()) {
   );
 }
 
+function quantidadePericiasConcedidasPelaOrigem(origem = obterOrigemSelecionada()) {
+  if (!origem) return 0;
+  const escolhaDoMestre = origem.pericias_treinadas.some(nome =>
+    nome.toLowerCase().includes('escolha')
+  );
+  return periciasConcedidasPelaOrigem(origem).length + (escolhaDoMestre ? 2 : 0);
+}
+
 function sincronizarOrigem() {
   const origem = obterOrigemSelecionada();
   const periciasOrigem = new Set(periciasConcedidasPelaOrigem(origem));
@@ -2174,7 +2182,7 @@ async function salvarHabilidadeModal() {
 
 function limitePericiasTreinadas() {
   const intelecto = Number(document.getElementById('atr_intelecto').value) || 0;
-  return Math.max(0, 3 + intelecto);
+  return Math.max(0, 3 + intelecto + quantidadePericiasConcedidasPelaOrigem());
 }
 
 function limitePericiasAprimoradas() {
@@ -3724,6 +3732,32 @@ async function salvarNaApi() {
   }
 }
 
+function resetarFormularioFicha() {
+  const ficha = document.querySelector('.ficha-container');
+  for (const controle of ficha.querySelectorAll('input, select, textarea')) {
+    if (controle.tagName === 'SELECT') {
+      controle.selectedIndex = 0;
+    } else if (controle.type === 'checkbox' || controle.type === 'radio') {
+      controle.checked = controle.defaultChecked;
+    } else {
+      controle.value = controle.defaultValue;
+    }
+  }
+
+  listas = { habilidade: [], ritual: [] };
+  window.listas = listas;
+  armasFicha = [];
+  window.armasFicha = armasFicha;
+  protecoesFicha = [];
+  window.protecoesFicha = protecoesFicha;
+  listaPoderes = [];
+  indiceParanormalAtual = 0;
+  indiceDadoParanormal = 0;
+  contadorCrisesTotal = 0;
+  chaveHabilidadesPerfil = null;
+  estadoModal = { tipo: null, index: null };
+}
+
 async function carregarDaApi() {
   const statusEl = document.getElementById('api_status_msg');
   if (!currentCharacterId) {
@@ -3753,6 +3787,7 @@ async function carregarDaApi() {
       d = data;
     }
 
+    resetarFormularioFicha();
     document.getElementById('nomePersonagem').value = d.nome || '';
     document.getElementById('jogador').value = d.jogador || '';
     document.getElementById('nivel').value = d.nivel || 1;
