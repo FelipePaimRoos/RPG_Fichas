@@ -98,6 +98,10 @@ jobs:
           else
             VERSION="$(sed -nE 's/^version:[[:space:]]*([^+[:space:]]+).*/\1/p' pubspec.yaml)"
           fi
+          if [[ ! "$VERSION" =~ ^[0-9]([0-9A-Za-z.+~-]*[0-9A-Za-z+~])?$ ]]; then
+            echo "::error::Versão inválida para empacotamento: '$VERSION'"
+            exit 1
+          fi
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           echo "Empacotando versão $VERSION"
 

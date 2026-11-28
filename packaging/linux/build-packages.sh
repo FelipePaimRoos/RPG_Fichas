@@ -16,6 +16,11 @@ if [[ -z "${VERSION:-}" ]]; then
   VERSION="$(sed -nE 's/^version:[[:space:]]*([^+[:space:]]+).*/\1/p' "$ROOT/pubspec.yaml")"
 fi
 
+if [[ ! "$VERSION" =~ ^[0-9]([0-9A-Za-z.+~-]*[0-9A-Za-z+~])?$ ]]; then
+  echo "Versão inválida para empacotamento: '$VERSION'. Defina VERSION ou ajuste version: no pubspec.yaml." >&2
+  exit 1
+fi
+
 mkdir -p "$OUT"
 OUT="$(cd "$OUT" && pwd)"
 cd "$ROOT"
