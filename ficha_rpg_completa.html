@@ -3683,7 +3683,9 @@ async function salvarNaApi() {
       automatico_origem: document.getElementById('treino_p_' + idx)?.dataset.automaticoOrigem === 'true'
     })),
     
-    inventario: Array.from(document.querySelectorAll('#tabela-itens tr:not(.arma-inv-row)')).map(tr => {
+    inventario: Array.from(document.querySelectorAll(
+      '#tabela-itens tr:not(.arma-inv-row):not(.protecao-inv-row)'
+    )).map(tr => {
       const inputs = tr.querySelectorAll('input');
       return {
         nome: inputs[0] ? inputs[0].value : '',
@@ -3756,6 +3758,17 @@ function resetarFormularioFicha() {
   contadorCrisesTotal = 0;
   chaveHabilidadesPerfil = null;
   estadoModal = { tipo: null, index: null };
+}
+
+function filtrarProtecoesDuplicadasDoInventario(itens, protecoes) {
+  const nomesLinhasProtecao = new Set(
+    protecoes.map(protecao => `${protecao.nome} 🛡`)
+  );
+  return itens.filter(item => !(
+    nomesLinhasProtecao.has(item.nome) &&
+    (Number(item.espaco) || 1) === 1 &&
+    !String(item.descricao || '').trim()
+  ));
 }
 
 async function carregarDaApi() {
@@ -3857,7 +3870,8 @@ async function carregarDaApi() {
     const tbody = document.getElementById('tabela-itens');
     tbody.innerHTML = '';
     if (d.inventario) {
-      d.inventario.forEach(item => {
+      const protecoesSalvas = Array.isArray(d.protecoes) ? d.protecoes : [];
+      filtrarProtecoesDuplicadasDoInventario(d.inventario, protecoesSalvas).forEach(item => {
         const tr = document.createElement('tr');
         tr.innerHTML = `
           <td><input type="text" value="${escaparHTML(item.nome)}" oninput="atualizarOpcoesArmas()"></td>
