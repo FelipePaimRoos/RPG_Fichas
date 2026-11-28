@@ -1,5 +1,5 @@
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Botão padrão do web: fundo `--primary`, texto branco, bold, raio 4.
 class AppButton extends StatelessWidget {

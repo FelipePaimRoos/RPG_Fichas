@@ -1,7 +1,7 @@
 import 'package:app_flutter/app/theme/tokens.dart';
 import 'package:app_flutter/features/characters/domain/character_summary.dart';
 import 'package:app_flutter/shared/widgets/app_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Linha de ficha do dashboard — réplica de `.character-card`:
 /// nome (h3), detalhes (`Nível X · conceito`) e ações à direita.

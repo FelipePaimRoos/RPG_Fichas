@@ -3,9 +3,9 @@ import 'package:app_flutter/features/characters/domain/character_summary.dart';
 import 'package:app_flutter/features/characters/presentation/viewmodels/characters_view_model.dart';
 import 'package:app_flutter/features/characters/presentation/widgets/character_card.dart';
 import 'package:app_flutter/shared/widgets/app_button.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Tela "Minhas fichas" — réplica do dashboard do web:
 /// card central de 900px com criação e lista de fichas.

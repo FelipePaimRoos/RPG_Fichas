@@ -3,9 +3,10 @@
 import 'package:app_flutter/app/app.dart';
 import 'package:app_flutter/app/providers.dart';
 import 'package:app_flutter/features/characters/domain/character.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+
 import 'support/fakes/fake_character_repository.dart';
 
 void main() {

@@ -6,8 +6,8 @@ import 'package:app_flutter/features/characters/presentation/viewmodels/sheet_vi
 import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/auto_grid.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 1. Informações Gerais — réplica da primeira seção da ficha web.
 class GeneralSection extends ConsumerWidget {

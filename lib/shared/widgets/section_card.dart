@@ -1,5 +1,5 @@
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Card de seção da ficha — réplica de `.card-secao`: fundo `--card-bg`,
 /// borda `--card-border`, raio 8, padding 18, sombra.

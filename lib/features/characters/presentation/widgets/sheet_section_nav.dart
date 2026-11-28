@@ -1,5 +1,5 @@
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Item do sumário lateral.
 typedef SectionNavItem = ({String id, String label});

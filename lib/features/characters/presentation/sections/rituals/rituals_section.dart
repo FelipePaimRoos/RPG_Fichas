@@ -11,8 +11,8 @@ import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/app_modal.dart';
 import 'package:app_flutter/shared/widgets/delete_card_button.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 11. Rituais — grid de cards com cor por elemento + modal.
 class RitualsSection extends ConsumerWidget {

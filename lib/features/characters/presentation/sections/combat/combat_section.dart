@@ -8,8 +8,8 @@ import 'package:app_flutter/shared/domain/attribute.dart';
 import 'package:app_flutter/shared/widgets/app_button.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 9. Combate / Testes de Ataque — cards efêmeros como no web.
 class CombatSection extends ConsumerStatefulWidget {

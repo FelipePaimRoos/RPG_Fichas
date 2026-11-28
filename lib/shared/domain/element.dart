@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Os quatro elementos paranormais do sistema.
 enum ElementId { sangue, morte, energia, conhecimento }

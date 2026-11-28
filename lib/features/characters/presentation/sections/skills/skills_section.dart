@@ -6,8 +6,8 @@ import 'package:app_flutter/features/characters/domain/rules/skills.dart';
 import 'package:app_flutter/features/characters/presentation/viewmodels/sheet_view_model.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 8. Perícias — categorias, treino, dado resultante, bônus e "Ajudado".
 class SkillsSection extends ConsumerStatefulWidget {

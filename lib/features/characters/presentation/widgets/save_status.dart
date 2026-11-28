@@ -1,6 +1,6 @@
 import 'package:app_flutter/app/theme/tokens.dart';
 import 'package:app_flutter/features/characters/presentation/viewmodels/save_status.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Indicador de status do autosave no topo do editor (`api_status_msg`).
 class SaveStatusView extends StatelessWidget {

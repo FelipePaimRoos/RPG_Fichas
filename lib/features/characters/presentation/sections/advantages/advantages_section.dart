@@ -2,8 +2,8 @@ import 'package:app_flutter/app/theme/tokens.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/auto_grid.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 6. Calculadora de Vantagem / Desvantagem — estado efêmero (o web não
 /// persiste estes campos), réplica de `calcularVantagens`.

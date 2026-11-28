@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Cores extraídas de `:root` e das regras do app web
 /// (`ficha_rpg_completa.html`). A interface Flutter replica esses valores.

@@ -24,9 +24,9 @@ import 'package:app_flutter/features/characters/presentation/widgets/sheet_secti
 import 'package:app_flutter/shared/domain/element.dart';
 import 'package:app_flutter/shared/widgets/app_button.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Tela da ficha — réplica do modo edição do web: toolbar, coluna central
 /// de seções (máx. 1200px) e sumário lateral flutuante.

@@ -1,5 +1,5 @@
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Tema do app. O web é sempre escuro; a réplica Flutter segue o mesmo
 /// visual, montado a partir dos tokens em `tokens.dart`.

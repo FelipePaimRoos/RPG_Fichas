@@ -1,7 +1,9 @@
 import 'package:app_flutter/app/router.dart';
 import 'package:app_flutter/app/theme/app_theme.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
+import 'package:material_ui/material_ui.dart';
 
 /// Composition root da interface: tema escuro (visual do web), rotas e
 /// localização pt-BR.

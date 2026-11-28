@@ -11,8 +11,8 @@ import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/app_modal.dart';
 import 'package:app_flutter/shared/widgets/delete_card_button.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 /// 10. Habilidades — contador de slots + lista de cards em linha
 /// (manuais + automáticas de origem/perfil).
 class AbilitiesSection extends ConsumerWidget {

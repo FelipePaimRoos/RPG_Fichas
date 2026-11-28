@@ -2,8 +2,8 @@ import 'package:app_flutter/app/providers.dart';
 import 'package:app_flutter/features/catalog/catalog.dart';
 import 'package:app_flutter/features/catalog/presentation/pickers/catalog_picker_shell.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 /// Modal "Adicionar item do catálogo": categoria + busca + lista.

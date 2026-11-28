@@ -7,8 +7,8 @@ import 'package:app_flutter/features/characters/presentation/viewmodels/sheet_vi
 import 'package:app_flutter/shared/domain/element.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 14. Trilha do Paranormal — NEX, botões de 5% a 99%, afinidade e crise.
 class ParanormalSection extends ConsumerStatefulWidget {

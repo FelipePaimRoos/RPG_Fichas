@@ -1,5 +1,5 @@
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Botão de excluir dos cards de item (`.btn-delete-card` do web):
 /// 22×22, fundo `#a83232`, canto superior direito.

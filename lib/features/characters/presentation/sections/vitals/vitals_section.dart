@@ -5,8 +5,8 @@ import 'package:app_flutter/features/characters/presentation/viewmodels/sheet_vi
 import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/auto_grid.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Card sem título entre Ferimentos e Defesa: VIDA, SANIDADE e DEFESA —
 /// réplica das barras, bolinhas de morte/loucura e escudo do web.

@@ -1,5 +1,5 @@
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Réplica dos grids do web (`grid-2`, `grid-3`, `grid-5`):
 /// `repeat(auto-fit, minmax(N, 1fr))`. Calcula quantas colunas cabem na

@@ -1,6 +1,6 @@
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Rótulo acima do campo, como `<label>` do web: 0.85rem, cor muted,
 /// espaçamento de 4px.

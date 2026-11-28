@@ -4,8 +4,8 @@ import 'package:app_flutter/features/catalog/presentation/pickers/catalog_picker
 import 'package:app_flutter/shared/domain/element.dart';
 import 'package:app_flutter/shared/widgets/app_button.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 /// Modal "Adicionar Poderes Paranormais": filtros de elemento/grau, busca,

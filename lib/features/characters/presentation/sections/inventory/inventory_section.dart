@@ -13,8 +13,8 @@ import 'package:app_flutter/shared/widgets/app_button.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/app_modal.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 13. Inventário — carga, itens genéricos editáveis e linhas readonly
 /// de armas (dourado) e proteções (azulado), como no web.

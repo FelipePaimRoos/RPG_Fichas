@@ -1,8 +1,8 @@
 import 'dart:math' as math;
 
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Formas dos dados de atributo — portagem dos `clip-path` do web
 /// (`.d4`, `.d6`, `.d8`, `.d10`, `.d12`, `.d20`, `.d-none`).
