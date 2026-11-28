@@ -225,7 +225,7 @@
     "tipo_dano": "Corte",
     "alcance": "Curto (9m)",
     "espaco": 1,
-    "habilidades": "Ágil: Pode ser utilizada com o atributo Agilidade (em vez de Força) para realizar ataques corpo a corpo.\nArremessável: Pode ser arremessada até o alcance Curto (9m) utilizando a perícia Pontaria para a rolagem de ataque.\nManejo Defensivo: Contra-Ataque: Ao utilizar a ação especial Contra-Ataque, você recebe +2 na rolagem de ataque; Sacrifício Defensivo: Ao utilizar a ação especial Bloqueio, você pode gastar 2 PE para sacrificar e destruir a faca tática, aumentando a Resistência a Dano (RD) desse bloqueio em +20."
+    "habilidades": "Ágil: Pode ser utilizada com o atributo Agilidade (em vez de Força) para realizar ataques corpo a corpo.\nArremessável: Pode ser arremessada até o alcance Curto (9m) utilizando a perícia Pontaria para a rolagem de ataque.\nManejo Defensivo: Contra-Ataque: Ao utilizar a ação especial Contra-Ataque, você recebe +2 na rolagem de ataque; Sacrifício Defensivo: Ao utilizar a ação especial Bloqueio, você pode gastar 2 SAN para sacrificar e destruir a faca tática, aumentando a Resistência a Dano (RD) desse bloqueio em +20."
   },
   {
     "nome": "Gancho de Carne",
@@ -405,7 +405,7 @@
     "tipo_dano": "Corte",
     "alcance": "Curto (9m, arremesso)",
     "espaco": 2,
-    "habilidades": "Gancho Ágil: O formato anatômico do rastelo permite engatar e prender o inimigo no impacto. Ao causar dano com a arma, você pode gastar 2 PE para realizar uma manobra de Agarrar contra o alvo como uma ação livre (utilizando a própria arma, sem a necessidade de estar desarmado ou soltá-la).\nManejo Duplo: Para fins de habilidades e talentos que exigem armas leves ou de uma mão (como Combater com Duas Armas), a Garra de Harpia é tratada simultaneamente como uma arma de uma mão e uma arma leve, permitindo realizar ataques adicionais mesmo sendo uma arma de duas mãos.\nItem Único: Apenas um membro do grupo pode possuir esta arma."
+    "habilidades": "Gancho Ágil: O formato anatômico do rastelo permite engatar e prender o inimigo no impacto. Ao causar dano com a arma, você pode gastar 2 SAN para realizar uma manobra de Agarrar contra o alvo como uma ação livre (utilizando a própria arma, sem a necessidade de estar desarmado ou soltá-la).\nManejo Duplo: Para fins de habilidades e talentos que exigem armas leves ou de uma mão (como Combater com Duas Armas), a Garra de Harpia é tratada simultaneamente como uma arma de uma mão e uma arma leve, permitindo realizar ataques adicionais mesmo sendo uma arma de duas mãos.\nItem Único: Apenas um membro do grupo pode possuir esta arma."
   },
   {
     "nome": "Shuriken",

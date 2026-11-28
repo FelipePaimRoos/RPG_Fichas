@@ -13,7 +13,7 @@
     "categoria": "I",
     "espaco": 1,
     "descricao": "Cordas ou correntes imbuídas com a essência de um elemento específico (Sangue, Morte, Conhecimento ou Energia), desenvolvidas para conter e imobilizar manifestações do Outro Lado.",
-    "efeito": "Armadilha (gasta 1 ação completa e 2 PE para armar perímetro de 3x3m; falha em Reflexos DT Int deixa Imóvel até o fim da cena) ou Laçar (gasta 1 ação padrão e 1 PE em alcance Curto; falha em Vontade DT Agi deixa Paralisado)."
+    "efeito": "Armadilha (gasta 1 ação completa e 2 SAN para armar perímetro de 3x3m; falha em Reflexos DT Int deixa Imóvel até o fim da cena) ou Laçar (gasta 1 ação padrão e 1 SAN em alcance Curto; falha em Vontade DT Agi deixa Paralisado)."
   },
   {
     "nome": "Câmera de Aura Paranormal",
@@ -21,7 +21,7 @@
     "categoria": "I",
     "espaco": 1,
     "descricao": "Câmera fotográfica amaldiçoada com Energia e gravada com sigilos de Conhecimento.",
-    "efeito": "Gastar 1 ação padrão e 1 PE para tirar uma foto instantânea que revela a presença, intensidade e elemento das auras paranormais na área."
+    "efeito": "Gastar 1 ação padrão e 1 SAN para tirar uma foto instantânea que revela a presença, intensidade e elemento das auras paranormais na área."
   },
   {
     "nome": "Lente de Revelação",
@@ -29,7 +29,7 @@
     "categoria": "I",
     "espaco": "+0",
     "descricao": "Lente polida com cristais de Conhecimento e refracção de Energia.",
-    "efeito": "Passivo: Permite visualizar seres invisíveis e incorpóreos pelo visor, ignorando camuflagem e invisibilidade. Ativo: Gasta 1 ação padrão e 1 PE para tirar foto em alcance Curto; falha em Vontade DT Pre torna a criatura corpórea e remove camuflagem/invisibilidade até o fim da cena."
+    "efeito": "Passivo: Permite visualizar seres invisíveis e incorpóreos pelo visor, ignorando camuflagem e invisibilidade. Ativo: Gasta 1 ação padrão e 1 SAN para tirar foto em alcance Curto; falha em Vontade DT Pre torna a criatura corpórea e remove camuflagem/invisibilidade até o fim da cena."
   },
   {
     "nome": "Escuta de Ruídos Paranormais",
@@ -37,7 +37,7 @@
     "categoria": "I",
     "espaco": 1,
     "descricao": "Microfone de recepção e captação espectral para frequências inaudíveis.",
-    "efeito": "Exige 1 ação completa e 2 PE para gravar áudios por até 24 horas. Ouvir o material gravado concede 2 Vantagens (+1d6) em testes de Ocultismo para identificar, rastrear ou estudar criaturas da cena."
+    "efeito": "Exige 1 ação completa e 2 SAN para gravar áudios por até 24 horas. Ouvir o material gravado concede 2 Vantagens (+1d6) em testes de Ocultismo para identificar, rastrear ou estudar criaturas da cena."
   },
   {
     "nome": "Medidor de Estabilidade da Membrana",
@@ -109,7 +109,7 @@
     "categoria": "II",
     "espaco": 1,
     "descricao": "Caixa selada por sigilos usada como isca ou repelente.",
-    "efeito": "Exige 1 ação completa e 1 PE para emitir onda contínua de um elemento (atrai criaturas do elemento e repele do oposto). Criaturas afetadas resistem com Vontade DT Pre."
+    "efeito": "Exige 1 ação completa e 1 SAN para emitir onda contínua de um elemento (atrai criaturas do elemento e repele do oposto). Criaturas afetadas resistem com Vontade DT Pre."
   },
   {
     "nome": "Scanner de Manifestação Paranormal de (Elemento)",
@@ -117,7 +117,7 @@
     "categoria": "II",
     "espaco": 1,
     "descricao": "Dispositivo sintonizado com um elemento específico.",
-    "efeito": "Gastar 1 ação padrão e 1 PE por rodada para conhecer instantaneamente a direção e proximidade de manifestações paranormais do elemento em alcance Longo (36m)."
+    "efeito": "Gastar 1 ação padrão e 1 SAN por rodada para conhecer instantaneamente a direção e proximidade de manifestações paranormais do elemento em alcance Longo (36m)."
   },
   {
     "nome": "Ligação Direta Infernal",
@@ -165,7 +165,7 @@
     "categoria": "III",
     "espaco": "1",
     "descricao": "Crânio nefasto tomado por podridão e correntes.",
-    "efeito": "Gastar 1 ação padrão e 2 PE para lançar correntes de lodo e metal em até 2 alvos em alcance Curto; falha em Reflexos DT Pre deixa Paralisado (correntes exigem destruição física com Defesa 10, RD 5 e 20 PV). Recarga de 24 horas."
+    "efeito": "Gastar 1 ação padrão e 2 SAN para lançar correntes de lodo e metal em até 2 alvos em alcance Curto; falha em Reflexos DT Pre deixa Paralisado (correntes exigem destruição física com Defesa 10, RD 5 e 20 PV). Recarga de 24 horas."
   },
   {
     "nome": "Gaiola do Corvo",
