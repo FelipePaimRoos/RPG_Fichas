@@ -6,9 +6,9 @@ JSONs autorais de [`json/`](json/), empacotados como assets somente leitura.
 
 Este diretório é o projeto inteiro: código (`lib/`), catálogos (`json/`),
 documentação (`docs/`), o app web legado (`web/`) e a configuração das
-plataformas (`android/`, `linux/`, `windows/`). Na raiz do repositório ficam
-apenas a infraestrutura de git (`.git/`, `.github/`, `.githooks/`,
-`.gitignore`, `.gitmessage`).
+plataformas (`android/`, `linux/`, `windows/`). O projeto Flutter fica na raiz
+do repositório, junto da infraestrutura de git (`.git/`, `.github/`,
+`.githooks/`, `.gitignore`, `.gitmessage`).
 
 ## Estado atual
 
