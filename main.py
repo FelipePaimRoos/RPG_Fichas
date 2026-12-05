@@ -187,6 +187,7 @@ class RitualSchema(SchemaBase):
     prereq: Optional[str] = ""
     custo: Optional[str] = ""
     alcance: Optional[str] = ""
+    execucao: Optional[str] = ""
     efeito: Optional[str] = ""
     elemento: Optional[str] = ""
     automatico: bool = False

@@ -1,4 +1,4 @@
-const CACHE_NAME = "rpg-fichas-v5";
+const CACHE_NAME = "rpg-fichas-v12";
 const APP_SHELL = ["/", "/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/icon-512.png"];
 const CATALOGS = [
   "/api/perfis",

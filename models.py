@@ -173,6 +173,7 @@ class RitualDB(Base):
     prereq = Column(String, default="")
     custo = Column(String, default="")
     alcance = Column(String, default="")
+    execucao = Column(String, default="")
     efeito = Column(Text, default="")
     elemento = Column(String, default="")
     personagem = relationship("PersonagemModel", back_populates="rituais")
