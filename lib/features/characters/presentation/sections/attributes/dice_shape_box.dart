@@ -8,8 +8,8 @@ import 'package:material_ui/material_ui.dart';
 /// (`.d4`, `.d6`, `.d8`, `.d10`, `.d12`, `.d20`, `.d-none`).
 enum DiceShape { d4, d6, d8, d10, d12, d20, none }
 
-/// Caixa de atributo: rótulo bold, dado de 65px com o valor dentro e a DT.
-class DiceShapeBox extends StatelessWidget {
+/// Controle de atributo sem cartão interno, com dado e DT.
+class DiceShapeBox extends StatefulWidget {
   /// Cria a caixa do dado.
   const DiceShapeBox({
     required this.shape,
@@ -36,75 +36,116 @@ class DiceShapeBox extends StatelessWidget {
   final String label;
 
   @override
+  State<DiceShapeBox> createState() => _DiceShapeBoxState();
+}
+
+class _DiceShapeBoxState extends State<DiceShapeBox> {
+  late final TextEditingController _controller;
+  final FocusNode _focusNode = FocusNode();
+
+  @override
+  void initState() {
+    super.initState();
+    _controller = TextEditingController(text: '${widget.value}');
+    _focusNode.addListener(_syncController);
+  }
+
+  @override
+  void didUpdateWidget(covariant DiceShapeBox oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.value != widget.value && !_focusNode.hasFocus) {
+      _syncController();
+    }
+  }
+
+  void _syncController() {
+    if (_focusNode.hasFocus || _controller.text == '${widget.value}') {
+      return;
+    }
+    final text = '${widget.value}';
+    _controller.value = TextEditingValue(
+      text: text,
+      selection: TextSelection.collapsed(offset: text.length),
+    );
+  }
+
+  @override
+  void dispose() {
+    _focusNode
+      ..removeListener(_syncController)
+      ..dispose();
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.all(10),
-      decoration: BoxDecoration(
-        color: AppColors.inputBg,
-        border: Border.all(color: AppColors.cardBorder),
-        borderRadius: BorderRadius.circular(AppRadii.box),
-      ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Text(
-            label,
-            style: const TextStyle(
-              color: Colors.white,
-              fontSize: 16,
-              fontWeight: FontWeight.w700,
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final compact = constraints.maxWidth < 140;
+        final diceSize = compact ? 48.0 : 65.0;
+        return Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              widget.label,
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: compact ? 13.6 : 16,
+                fontWeight: FontWeight.w700,
+              ),
             ),
-          ),
-          SizedBox(
-            width: 65,
-            height: 65,
-            child: Stack(
-              alignment: Alignment.center,
-              children: [
-                Positioned.fill(
-                  child: CustomPaint(
-                    painter: _DiceShapePainter(shape),
-                  ),
-                ),
-                Padding(
-                  padding: const EdgeInsets.all(8),
-                  child: TextField(
-                    key: ValueKey('atr-$shape-$value'),
-                    controller: TextEditingController(text: '$value'),
-                    textAlign: TextAlign.center,
-                    keyboardType: TextInputType.number,
-                    inputFormatters: [
-                      FilteringTextInputFormatter.allow(RegExp('[0-9]')),
-                    ],
-                    style: const TextStyle(
-                      color: Colors.white,
-                      fontSize: 25.6,
-                      fontWeight: FontWeight.w700,
+            SizedBox(
+              width: diceSize,
+              height: diceSize,
+              child: Stack(
+                alignment: Alignment.center,
+                children: [
+                  Positioned.fill(
+                    child: CustomPaint(
+                      painter: _DiceShapePainter(widget.shape),
                     ),
-                    decoration: const InputDecoration(
-                      filled: false,
-                      border: InputBorder.none,
-                      contentPadding: EdgeInsets.zero,
-                      isCollapsed: true,
-                    ),
-                    onChanged: (text) {
-                      final parsed = int.tryParse(text);
-                      if (parsed != null && parsed >= 1) {
-                        onChanged(parsed);
-                      }
-                    },
                   ),
-                ),
-              ],
+                  Padding(
+                    padding: EdgeInsets.all(compact ? 5 : 8),
+                    child: TextField(
+                      controller: _controller,
+                      focusNode: _focusNode,
+                      textAlign: TextAlign.center,
+                      keyboardType: TextInputType.number,
+                      inputFormatters: [
+                        FilteringTextInputFormatter.allow(RegExp('[0-9]')),
+                      ],
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontSize: compact ? 20 : 25.6,
+                        fontWeight: FontWeight.w700,
+                      ),
+                      decoration: const InputDecoration(
+                        filled: false,
+                        border: InputBorder.none,
+                        contentPadding: EdgeInsets.zero,
+                        isCollapsed: true,
+                      ),
+                      onChanged: (text) {
+                        final parsed = int.tryParse(text);
+                        if (parsed != null && parsed >= 1) {
+                          widget.onChanged(parsed);
+                        }
+                      },
+                    ),
+                  ),
+                ],
+              ),
             ),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            'DT: $dt',
-            style: const TextStyle(color: Color(0xFF888888), fontSize: 12),
-          ),
-        ],
-      ),
+            SizedBox(height: compact ? 2 : 6),
+            Text(
+              'DT: ${widget.dt}',
+              style: const TextStyle(color: Color(0xFF888888), fontSize: 12),
+            ),
+          ],
+        );
+      },
     );
   }
 }
@@ -182,8 +223,11 @@ class _DiceShapePainter extends CustomPainter {
           paint,
         );
       case DiceShape.none:
-        canvas.drawCircle(Offset(w / 2, h / 2), math.min(w, h) * 0.40,
-            Paint()..color = const Color(0xFF444444));
+        canvas.drawCircle(
+          Offset(w / 2, h / 2),
+          math.min(w, h) * 0.40,
+          Paint()..color = const Color(0xFF444444),
+        );
     }
   }
 
@@ -211,11 +255,11 @@ class _DiceShapePainter extends CustomPainter {
 
 /// Converte o valor do atributo na forma do dado (para o painter).
 DiceShape diceShapeForValue(int value) => switch (value) {
-      1 => DiceShape.d4,
-      2 => DiceShape.d6,
-      3 => DiceShape.d8,
-      4 => DiceShape.d10,
-      5 => DiceShape.d12,
-      >= 6 => DiceShape.d20,
-      _ => DiceShape.none,
-    };
+  1 => DiceShape.d4,
+  2 => DiceShape.d6,
+  3 => DiceShape.d8,
+  4 => DiceShape.d10,
+  5 => DiceShape.d12,
+  >= 6 => DiceShape.d20,
+  _ => DiceShape.none,
+};

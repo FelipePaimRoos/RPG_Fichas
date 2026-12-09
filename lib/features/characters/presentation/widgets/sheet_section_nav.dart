@@ -59,7 +59,6 @@ class _SheetSectionNavState extends State<SheetSectionNav> {
         duration: const Duration(milliseconds: 200),
         curve: Curves.easeOut,
         width: _open ? 220.0 : 48.0,
-        height: _open ? null : 48.0,
         constraints: BoxConstraints(
           maxHeight: MediaQuery.of(context).size.height - 40,
         ),

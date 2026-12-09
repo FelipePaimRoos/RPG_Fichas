@@ -24,32 +24,33 @@ class ParanormalSection extends ConsumerStatefulWidget {
 
 class _ParanormalSectionState extends ConsumerState<ParanormalSection> {
   String? _ultimoResultado;
+  int? _exposicaoTemporaria;
 
   @override
   Widget build(BuildContext context) {
-    final character = ref
-        .watch(sheetProvider(widget.characterId))
-        .requireValue;
+    final character = ref.watch(sheetProvider(widget.characterId)).requireValue;
     final vm = ref.read(sheetProvider(widget.characterId).notifier);
 
     const niveis = ProgressionRules.niveisParanormal;
-    final indexAtual =
-        niveis.indexOf(character.exposicaoParanormal).clamp(0, niveis.length - 1);
+    final indexAtual = niveis
+        .indexOf(character.exposicaoParanormal)
+        .clamp(0, niveis.length - 1);
+    final indexExibido = _exposicaoTemporaria ?? indexAtual;
     final dadoAtual =
         ProgressionRules.dadoParanormalSeq[character.dadoParanormalIdx.clamp(
-      0,
-      ProgressionRules.dadoParanormalSeq.length - 1,
-    )];
-    final afinidadeAberta = niveis[indexAtual] >= 50;
+          0,
+          ProgressionRules.dadoParanormalSeq.length - 1,
+        )];
+    final afinidadeAberta = niveis[indexExibido] >= 50;
 
     return SectionCard(
       title: 'Trilha do Paranormal',
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // ---------- Barra de porcentagem ----------
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          Wrap(
+            alignment: WrapAlignment.spaceBetween,
+            runSpacing: 4,
             children: [
               Text.rich(
                 TextSpan(
@@ -61,213 +62,254 @@ class _ParanormalSectionState extends ConsumerState<ParanormalSection> {
                   ),
                   children: [
                     TextSpan(
-                      text: '${niveis[indexAtual]}%',
+                      text: '${niveis[indexExibido]}%',
                       style: const TextStyle(color: Colors.white),
                     ),
                   ],
                 ),
               ),
               const Text(
-                'Progresso (5% a 99%)',
+                '5%–99%',
                 style: TextStyle(color: AppColors.textMuted, fontSize: 12.8),
               ),
             ],
           ),
-          const SizedBox(height: 6),
-          Container(
-            padding: const EdgeInsets.all(10),
-            decoration: BoxDecoration(
-              color: AppColors.inputBg,
-              border: Border.all(color: AppColors.cardBorder),
-              borderRadius: BorderRadius.circular(AppRadii.box),
+          SliderTheme(
+            data: SliderTheme.of(context).copyWith(
+              trackHeight: 4,
+              activeTrackColor: AppColors.accentCyan,
+              inactiveTrackColor: AppColors.trilhaOff,
+              thumbColor: AppColors.accentCyan,
+              overlayColor: AppColors.accentCyan.withAlpha(24),
             ),
-            child: Wrap(
-              spacing: 4,
-              runSpacing: 4,
-              children: [
-                for (var i = 0; i < niveis.length; i++)
-                  _TrilhaButton(
-                    label: '${niveis[i]}%',
-                    active: i <= indexAtual,
-                    onPressed: () => vm.setExposicao(i),
-                  ),
-              ],
+            child: Slider(
+              value: indexExibido.toDouble(),
+              min: 0,
+              max: (niveis.length - 1).toDouble(),
+              divisions: niveis.length - 1,
+              label: '${niveis[indexExibido]}%',
+              onChanged: (value) {
+                setState(() => _exposicaoTemporaria = value.round());
+              },
+              onChangeEnd: (value) {
+                final novoIndex = value.round();
+                setState(() => _exposicaoTemporaria = null);
+                if (novoIndex != indexAtual) {
+                  unawaited(vm.setExposicao(novoIndex));
+                }
+              },
             ),
           ),
           // ---------- Afinidade ----------
           if (afinidadeAberta) ...[
             const SizedBox(height: 12),
-            Container(
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(
-                color: AppColors.inputBg,
-                border: Border.all(color: AppColors.cardBorder),
-                borderRadius: BorderRadius.circular(AppRadii.box),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  const Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      Text(
-                        'Afinidade Paranormal (≥ 50%)',
-                        style: TextStyle(
-                          color: Colors.white,
-                          fontSize: 15.2,
-                          fontWeight: FontWeight.w700,
-                        ),
-                      ),
-                      Text(
-                        'Desbloqueado!',
-                        style: TextStyle(
-                          color: AppColors.gold,
-                          fontSize: 12,
-                        ),
-                      ),
+            LayoutBuilder(
+              builder: (context, constraints) {
+                final compact = constraints.maxWidth < 560;
+                final picker = FieldLabel(
+                  label: 'Escolha seu Elemento de Afinidade:',
+                  child: AppDropdown(
+                    value: character.afinidadeElemento,
+                    items: const [
+                      ('', '(Nenhuma / Padrão)'),
+                      ('sangue', 'Sangue'),
+                      ('morte', 'Morte'),
+                      ('energia', 'Energia'),
+                      ('conhecimento', 'Conhecimento'),
                     ],
+                    onChanged: vm.setAfinidade,
                   ),
-                  const SizedBox(height: 8),
-                  Row(
+                );
+                final description = _AfinidadeDescription(
+                  elemento: character.afinidadeElemento,
+                );
+                return Container(
+                  padding: EdgeInsets.all(compact ? 8 : 12),
+                  decoration: BoxDecoration(
+                    color: AppColors.inputBg,
+                    border: Border.all(color: AppColors.cardBorder),
+                    borderRadius: BorderRadius.circular(AppRadii.box),
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Expanded(
-                        child: FieldLabel(
-                          label: 'Escolha seu Elemento de Afinidade:',
-                          child: AppDropdown(
-                            value: character.afinidadeElemento,
-                            items: const [
-                              ('', '(Nenhuma / Padrão)'),
-                              ('sangue', 'Sangue'),
-                              ('morte', 'Morte'),
-                              ('energia', 'Energia'),
-                              ('conhecimento', 'Conhecimento'),
-                            ],
-                            onChanged: vm.setAfinidade,
+                      const Wrap(
+                        alignment: WrapAlignment.spaceBetween,
+                        runSpacing: 4,
+                        children: [
+                          Text(
+                            'Afinidade Paranormal (≥ 50%)',
+                            style: TextStyle(
+                              color: Colors.white,
+                              fontSize: 15.2,
+                              fontWeight: FontWeight.w700,
+                            ),
                           ),
-                        ),
+                          Text(
+                            'Desbloqueado!',
+                            style: TextStyle(
+                              color: AppColors.gold,
+                              fontSize: 12,
+                            ),
+                          ),
+                        ],
                       ),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        flex: 2,
-                        child: _AfinidadeDescription(
-                          elemento: character.afinidadeElemento,
+                      const SizedBox(height: 8),
+                      if (compact) ...[
+                        picker,
+                        const SizedBox(height: 8),
+                        description,
+                      ] else
+                        Row(
+                          children: [
+                            Expanded(child: picker),
+                            const SizedBox(width: 10),
+                            Expanded(flex: 2, child: description),
+                          ],
                         ),
-                      ),
                     ],
                   ),
-                ],
-              ),
+                );
+              },
             ),
           ],
           // ---------- Crise ----------
           const SizedBox(height: 12),
-          Container(
-            padding: const EdgeInsets.all(12),
-            decoration: BoxDecoration(
-              color: AppColors.inputBg,
-              border: Border.all(color: AppColors.cardBorder),
-              borderRadius: BorderRadius.circular(AppRadii.box),
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final compact = constraints.maxWidth < 560;
+              final derrotaButton = ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppColors.danger,
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 4,
+                  ),
+                  minimumSize: const Size(0, 30),
+                  textStyle: const TextStyle(fontSize: 12.8),
+                ),
+                onPressed: () {
+                  _ultimoResultado = _derrotaTexto(character, dadoAtual);
+                  unawaited(vm.registrarCrise(vitoria: false));
+                },
+                child: Text(
+                  compact ? 'Derrota' : 'Derrota (+5% & Resetar d4)',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
+              );
+              final vitoriaButton = ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppColors.victory,
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 4,
+                  ),
+                  minimumSize: const Size(0, 30),
+                  textStyle: const TextStyle(fontSize: 12.8),
+                ),
+                onPressed: () {
+                  _ultimoResultado = _vitoriaTexto(character, dadoAtual);
+                  unawaited(vm.registrarCrise(vitoria: true));
+                },
+                child: Text(
+                  compact ? 'Vitória' : 'Vitória (+1 Passo no Dado)',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
+              );
+              final historico = Text(
+                'Histórico de Crises / Testes: ${character.crisesContador}',
+                style: const TextStyle(
+                  color: AppColors.textMuted,
+                  fontSize: 13.6,
+                ),
+              );
+              return Container(
+                padding: EdgeInsets.all(compact ? 8 : 12),
+                decoration: BoxDecoration(
+                  color: AppColors.inputBg,
+                  border: Border.all(color: AppColors.cardBorder),
+                  borderRadius: BorderRadius.circular(AppRadii.box),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    const Text(
-                      'Rolagem contra o Paranormal (Em Crise)',
-                      style: TextStyle(
-                        color: Colors.white,
-                        fontSize: 15.2,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    Row(
-                      mainAxisSize: MainAxisSize.min,
+                    Wrap(
+                      alignment: WrapAlignment.spaceBetween,
+                      spacing: 8,
+                      runSpacing: 6,
                       children: [
                         const Text(
-                          'Dado Atual:',
+                          'Rolagem contra o Paranormal (Em Crise)',
                           style: TextStyle(
-                            color: AppColors.textMuted,
-                            fontSize: 13.6,
+                            color: Colors.white,
+                            fontSize: 15.2,
+                            fontWeight: FontWeight.w700,
                           ),
                         ),
-                        const SizedBox(width: 8),
-                        Container(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 8,
-                            vertical: 2,
-                          ),
-                          decoration: BoxDecoration(
-                            color: AppColors.primary,
-                            borderRadius:
-                                BorderRadius.circular(AppRadii.input),
-                          ),
-                          child: Text(
-                            dadoAtual,
-                            style: const TextStyle(
-                              color: Colors.white,
-                              fontSize: 13.6,
-                              fontWeight: FontWeight.w700,
+                        Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            const Text(
+                              'Dado Atual:',
+                              style: TextStyle(
+                                color: AppColors.textMuted,
+                                fontSize: 13.6,
+                              ),
                             ),
-                          ),
+                            const SizedBox(width: 8),
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 8,
+                                vertical: 2,
+                              ),
+                              decoration: BoxDecoration(
+                                color: AppColors.primary,
+                                borderRadius: BorderRadius.circular(
+                                  AppRadii.input,
+                                ),
+                              ),
+                              child: Text(
+                                dadoAtual,
+                                style: const TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 13.6,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                            ),
+                          ],
                         ),
                       ],
                     ),
+                    const SizedBox(height: 10),
+                    if (compact) ...[
+                      historico,
+                      const SizedBox(height: 8),
+                      Row(
+                        children: [
+                          Expanded(child: derrotaButton),
+                          const SizedBox(width: 8),
+                          Expanded(child: vitoriaButton),
+                        ],
+                      ),
+                    ] else
+                      Row(
+                        children: [
+                          historico,
+                          const Spacer(),
+                          derrotaButton,
+                          const SizedBox(width: 8),
+                          vitoriaButton,
+                        ],
+                      ),
+                    const SizedBox(height: 10),
+                    _CriseResultado(resultado: _ultimoResultado),
                   ],
                 ),
-                const SizedBox(height: 10),
-                Row(
-                  children: [
-                    Text(
-                      'Histórico de Crises / Testes: ${character.crisesContador}',
-                      style: const TextStyle(
-                        color: AppColors.textMuted,
-                        fontSize: 13.6,
-                      ),
-                    ),
-                    const Spacer(),
-                    ElevatedButton(
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: AppColors.danger,
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 8,
-                          vertical: 4,
-                        ),
-                        minimumSize: const Size(0, 30),
-                        textStyle: const TextStyle(fontSize: 12.8),
-                      ),
-                      onPressed: () {
-                        _ultimoResultado = _derrotaTexto(character, dadoAtual);
-                        unawaited(vm.registrarCrise(vitoria: false));
-                      },
-                      child: const Text('Derrota (+5% & Resetar d4)'),
-                    ),
-                    const SizedBox(width: 8),
-                    ElevatedButton(
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: AppColors.victory,
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 8,
-                          vertical: 4,
-                        ),
-                        minimumSize: const Size(0, 30),
-                        textStyle: const TextStyle(fontSize: 12.8),
-                      ),
-                      onPressed: () {
-                        _ultimoResultado = _vitoriaTexto(character, dadoAtual);
-                        unawaited(vm.registrarCrise(vitoria: true));
-                      },
-                      child: const Text('Vitória (+1 Passo no Dado)'),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 10),
-                _CriseResultado(
-                  resultado: _ultimoResultado,
-                ),
-              ],
-            ),
+              );
+            },
           ),
         ],
       ),
@@ -275,8 +317,7 @@ class _ParanormalSectionState extends ConsumerState<ParanormalSection> {
   }
 
   String _vitoriaTexto(Character character, String dadoAtual) {
-    final novoIndex =
-        (character.dadoParanormalIdx + 1).clamp(
+    final novoIndex = (character.dadoParanormalIdx + 1).clamp(
       0,
       ProgressionRules.dadoParanormalSeq.length - 1,
     );
@@ -285,51 +326,9 @@ class _ParanormalSectionState extends ConsumerState<ParanormalSection> {
   }
 
   String _derrotaTexto(Character character, String dadoAtual) {
-    final novaExposicao =
-        (character.exposicaoParanormal + 5).clamp(5, 99);
+    final novaExposicao = (character.exposicaoParanormal + 5).clamp(5, 99);
     return 'Derrota contra o Paranormal com $dadoAtual. A exposição subiu '
         'para $novaExposicao% e o dado resetou para d4!';
-  }
-}
-
-class _TrilhaButton extends StatelessWidget {
-  const _TrilhaButton({
-    required this.label,
-    required this.active,
-    required this.onPressed,
-  });
-
-  final String label;
-  final bool active;
-  final VoidCallback onPressed;
-
-  @override
-  Widget build(BuildContext context) {
-    return MouseRegion(
-      cursor: SystemMouseCursors.click,
-      child: InkWell(
-        onTap: onPressed,
-        borderRadius: BorderRadius.circular(AppRadii.input),
-        child: Container(
-          constraints: const BoxConstraints(minWidth: 45),
-          padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 6),
-          decoration: BoxDecoration(
-            color: active ? AppColors.accentCyan : AppColors.trilhaOff,
-            border: Border.all(color: AppColors.cardBorder),
-            borderRadius: BorderRadius.circular(AppRadii.input),
-          ),
-          alignment: Alignment.center,
-          child: Text(
-            label,
-            style: TextStyle(
-              color: active ? Colors.black : Colors.white,
-              fontSize: 12,
-              fontWeight: FontWeight.w700,
-            ),
-          ),
-        ),
-      ),
-    );
   }
 }
 

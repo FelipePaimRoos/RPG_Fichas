@@ -155,7 +155,8 @@ class _ImpetoSelector extends StatelessWidget {
                 child: _ImpetoSegment(
                   label: '$espaco',
                   active: espaco <= valor,
-                  onPressed: () => onChanged(espaco),
+                  onPressed: () =>
+                      onChanged(valor >= espaco ? espaco - 1 : espaco),
                 ),
               ),
             ],

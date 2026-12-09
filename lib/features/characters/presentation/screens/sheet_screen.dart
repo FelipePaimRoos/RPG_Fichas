@@ -53,9 +53,7 @@ class _SheetScreenState extends ConsumerState<SheetScreen> {
     // Flush do autosave quando o app vai para segundo plano (doc §7.1).
     _lifecycleListener = AppLifecycleListener(
       onHide: () {
-        unawaited(
-          ref.read(sheetProvider(widget.characterId).notifier).flush(),
-        );
+        unawaited(ref.read(sheetProvider(widget.characterId).notifier).flush());
       },
     );
   }
@@ -80,190 +78,192 @@ class _SheetScreenState extends ConsumerState<SheetScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final fichaAsync = ref.watch(sheetProvider(widget.characterId));
-    final status = ref.watch(
-      autosaveControllerProvider(widget.characterId),
+    final fichaState = ref.watch(
+      sheetProvider(widget.characterId).select(
+        (state) => (
+          error: state.hasError ? state.error : null,
+          affinity: state.hasValue
+              ? state.requireValue.afinidadeElemento
+              : null,
+        ),
+      ),
     );
+    final status = ref.watch(autosaveControllerProvider(widget.characterId));
 
-    return fichaAsync.when(
-      loading: () => const Scaffold(
+    if (fichaState.error != null) {
+      return Scaffold(
+        backgroundColor: AppColors.bg,
+        body: Center(
+          child: Text(
+            'Ficha não encontrada: ${fichaState.error}',
+            style: const TextStyle(color: AppColors.error),
+          ),
+        ),
+      );
+    }
+
+    final affinity = fichaState.affinity;
+    if (affinity == null) {
+      return const Scaffold(
         backgroundColor: AppColors.bg,
         body: Center(
           child: CircularProgressIndicator(color: AppColors.primary),
         ),
+      );
+    }
+
+    // Afinidade recolore o tema, como `mudarAfinidadeTema` no web.
+    final primary =
+        normalizeElement(affinity)?.primaryColor ?? AppColors.primary;
+    final base = Theme.of(context);
+    final themed = primary == AppColors.primary
+        ? base
+        : base.copyWith(
+            colorScheme: base.colorScheme.copyWith(primary: primary),
+            elevatedButtonTheme: ElevatedButtonThemeData(
+              style: base.elevatedButtonTheme.style!.copyWith(
+                backgroundColor: WidgetStateProperty.all(primary),
+              ),
+            ),
+          );
+    final sections = <({String id, Widget Function() build})>[
+      (
+        id: 'sec-geral',
+        build: () => GeneralSection(characterId: widget.characterId),
       ),
-      error: (error, _) => Scaffold(
+      (
+        id: 'sec-atributos',
+        build: () => AttributesSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-ferimentos',
+        build: () => WoundsSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'todos',
+        build: () => VitalsSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-defesa-prot',
+        build: () => DefenseSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-deslocamento',
+        build: () => MovementSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-vantagens',
+        build: () => AdvantagesSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-resistencias',
+        build: () => ResistancesSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-pericias',
+        build: () => SkillsSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-combate',
+        build: () => CombatSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-habilidades',
+        build: () => AbilitiesSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-rituais',
+        build: () => RitualsSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-poderes',
+        build: () => PowersSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-inventario',
+        build: () => InventorySection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-trilha',
+        build: () => ParanormalSection(characterId: widget.characterId),
+      ),
+      (
+        id: 'sec-historico',
+        build: () => DescriptionSection(characterId: widget.characterId),
+      ),
+    ];
+    final visibleSections = sections
+        .where((section) => _filtro == 'todos' || section.id == _filtro)
+        .toList(growable: false);
+
+    return Theme(
+      data: themed,
+      child: Scaffold(
         backgroundColor: AppColors.bg,
-        body: Center(
-          child: Text(
-            'Ficha não encontrada: $error',
-            style: const TextStyle(color: AppColors.error),
-          ),
+        body: Stack(
+          children: [
+            // ---------- Coluna central ----------
+            Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 1200),
+                child: Scrollbar(
+                  controller: _scroll,
+                  child: ListView.builder(
+                    controller: _scroll,
+                    padding: const EdgeInsets.all(AppSpacing.page),
+                    itemCount: visibleSections.length + 3,
+                    itemBuilder: (context, index) {
+                      if (index == 0) {
+                        return SectionCard(
+                          child: Row(
+                            children: [
+                              const Spacer(),
+                              Padding(
+                                padding: const EdgeInsets.only(right: 16),
+                                child: SaveStatusView(status: status),
+                              ),
+                              AppButton(
+                                label: 'Minhas fichas',
+                                onPressed: _voltarDashboard,
+                              ),
+                            ],
+                          ),
+                        );
+                      }
+                      if (index == 1) {
+                        return const SizedBox(height: AppSpacing.sectionGap);
+                      }
+
+                      final sectionIndex = index - 2;
+                      if (sectionIndex == visibleSections.length) {
+                        return const SizedBox(height: 80);
+                      }
+
+                      final section = visibleSections[sectionIndex];
+                      return Padding(
+                        key: ValueKey(section.id),
+                        padding: const EdgeInsets.only(
+                          bottom: AppSpacing.sectionGap,
+                        ),
+                        child: section.build(),
+                      );
+                    },
+                  ),
+                ),
+              ),
+            ),
+            // ---------- Sumário lateral flutuante ----------
+            Positioned(
+              top: 20,
+              left: 20,
+              child: SheetSectionNav(
+                activeId: _filtro,
+                onSelect: _selecionarSecao,
+              ),
+            ),
+          ],
         ),
       ),
-      data: (character) {
-        // Afinidade recolore o tema, como `mudarAfinidadeTema` no web.
-        final primary = normalizeElement(character.afinidadeElemento)
-                ?.primaryColor ??
-            AppColors.primary;
-        final base = Theme.of(context);
-        final themed = primary == AppColors.primary
-            ? base
-            : base.copyWith(
-                colorScheme: base.colorScheme.copyWith(primary: primary),
-                elevatedButtonTheme: ElevatedButtonThemeData(
-                  style: base.elevatedButtonTheme.style!.copyWith(
-                    backgroundColor: WidgetStateProperty.all(primary),
-                  ),
-                ),
-              );
-
-        return Theme(
-          data: themed,
-          child: Scaffold(
-            backgroundColor: AppColors.bg,
-            body: Stack(
-              children: [
-                // ---------- Coluna central ----------
-                Center(
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(maxWidth: 1200),
-                    child: Scrollbar(
-                      controller: _scroll,
-                      child: ListView(
-                        controller: _scroll,
-                        padding: const EdgeInsets.all(AppSpacing.page),
-                        children: [
-                          // Toolbar do editor
-                          SectionCard(
-                            child: Row(
-                              children: [
-                                const Spacer(),
-                                Padding(
-                                  padding:
-                                      const EdgeInsets.only(right: 16),
-                                  child: SaveStatusView(status: status),
-                                ),
-                                AppButton(
-                                  label: 'Minhas fichas',
-                                  onPressed: _voltarDashboard,
-                                ),
-                              ],
-                            ),
-                          ),
-                          const SizedBox(height: AppSpacing.sectionGap),
-                          _visivel(
-                            'sec-geral',
-                            GeneralSection(characterId: widget.characterId),
-                          ),
-                          _visivel(
-                            'sec-atributos',
-                            AttributesSection(
-                              characterId: widget.characterId,
-                            ),
-                          ),
-                          _visivel(
-                            'sec-ferimentos',
-                            WoundsSection(characterId: widget.characterId),
-                          ),
-                          _visivel(
-                            'todos',
-                            VitalsSection(characterId: widget.characterId),
-                          ),
-                          _visivel(
-                            'sec-defesa-prot',
-                            DefenseSection(characterId: widget.characterId),
-                          ),
-                          _visivel(
-                            'sec-deslocamento',
-                            MovementSection(
-                              characterId: widget.characterId,
-                            ),
-                          ),
-                          _visivel(
-                            'sec-vantagens',
-                            AdvantagesSection(
-                              characterId: widget.characterId,
-                            ),
-                          ),
-                          _visivel(
-                            'sec-resistencias',
-                            ResistancesSection(
-                              characterId: widget.characterId,
-                            ),
-                          ),
-                          _visivel(
-                            'sec-pericias',
-                            SkillsSection(characterId: widget.characterId),
-                          ),
-                          _visivel(
-                            'sec-combate',
-                            CombatSection(characterId: widget.characterId),
-                          ),
-                          _visivel(
-                            'sec-habilidades',
-                            AbilitiesSection(
-                              characterId: widget.characterId,
-                            ),
-                          ),
-                          _visivel(
-                            'sec-rituais',
-                            RitualsSection(characterId: widget.characterId),
-                          ),
-                          _visivel(
-                            'sec-poderes',
-                            PowersSection(characterId: widget.characterId),
-                          ),
-                          _visivel(
-                            'sec-inventario',
-                            InventorySection(
-                              characterId: widget.characterId,
-                            ),
-                          ),
-                          _visivel(
-                            'sec-trilha',
-                            ParanormalSection(
-                              characterId: widget.characterId,
-                            ),
-                          ),
-                          _visivel(
-                            'sec-historico',
-                            DescriptionSection(
-                              characterId: widget.characterId,
-                            ),
-                          ),
-                          // Espaço para o sumário não cobrir o fim.
-                          const SizedBox(height: 80),
-                        ],
-                      ),
-                    ),
-                  ),
-                ),
-                // ---------- Sumário lateral flutuante ----------
-                Positioned(
-                  top: 20,
-                  left: 20,
-                  child: SheetSectionNav(
-                    activeId: _filtro,
-                    onSelect: _selecionarSecao,
-                  ),
-                ),
-              ],
-            ),
-          ),
-        );
-      },
-    );
-  }
-
-  Widget _visivel(String id, Widget child) {
-    final visivel = _filtro == 'todos' || _filtro == id;
-    if (!visivel) {
-      return const SizedBox.shrink();
-    }
-    return Padding(
-      padding: const EdgeInsets.only(bottom: AppSpacing.sectionGap),
-      child: child,
     );
   }
 

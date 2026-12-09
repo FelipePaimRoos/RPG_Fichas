@@ -28,6 +28,10 @@ class Character {
     this.autoVida = true,
     this.autoSanidade = true,
     this.autoDefesa = true,
+    this.bloqueioManual,
+    this.esquivaManual,
+    this.deslocamentoMetrosManual,
+    this.deslocamentoQuadradosManual,
     this.resistencias = '',
     this.proficiencias = '',
     this.exposicaoParanormal = 5,
@@ -79,6 +83,10 @@ class Character {
       'auto_vida',
       'auto_sanidade',
       'auto_defesa',
+      'bloqueio_manual',
+      'esquiva_manual',
+      'deslocamento_metros_manual',
+      'deslocamento_quadrados_manual',
       'resistencias',
       'proficiencias',
       'exposicao_paranormal',
@@ -123,6 +131,12 @@ class Character {
       autoVida: (json['auto_vida'] ?? true) as bool,
       autoSanidade: (json['auto_sanidade'] ?? true) as bool,
       autoDefesa: (json['auto_defesa'] ?? true) as bool,
+      bloqueioManual: (json['bloqueio_manual'] as num?)?.toInt(),
+      esquivaManual: (json['esquiva_manual'] as num?)?.toInt(),
+      deslocamentoMetrosManual: (json['deslocamento_metros_manual'] as num?)
+          ?.toInt(),
+      deslocamentoQuadradosManual:
+          (json['deslocamento_quadrados_manual'] as num?)?.toInt(),
       resistencias: (json['resistencias'] ?? '') as String,
       proficiencias: (json['proficiencias'] ?? '') as String,
       exposicaoParanormal: (json['exposicao_paranormal'] as num?)?.toInt() ?? 5,
@@ -214,6 +228,18 @@ class Character {
   /// Cálculo automático da defesa ligado.
   bool autoDefesa;
 
+  /// Bloqueio manual; `null` mantém o cálculo automático.
+  int? bloqueioManual;
+
+  /// Esquiva manual; `null` mantém o cálculo automático.
+  int? esquivaManual;
+
+  /// Deslocamento efetivo manual em metros; `null` mantém o cálculo automático.
+  int? deslocamentoMetrosManual;
+
+  /// Deslocamento efetivo manual em quadrados; `null` mantém o cálculo automático.
+  int? deslocamentoQuadradosManual;
+
   /// Texto livre de resistências.
   String resistencias;
 
@@ -296,6 +322,10 @@ class Character {
     autoVida: autoVida,
     autoSanidade: autoSanidade,
     autoDefesa: autoDefesa,
+    bloqueioManual: bloqueioManual,
+    esquivaManual: esquivaManual,
+    deslocamentoMetrosManual: deslocamentoMetrosManual,
+    deslocamentoQuadradosManual: deslocamentoQuadradosManual,
     resistencias: resistencias,
     proficiencias: proficiencias,
     exposicaoParanormal: exposicaoParanormal,
@@ -340,6 +370,12 @@ class Character {
     'auto_vida': autoVida,
     'auto_sanidade': autoSanidade,
     'auto_defesa': autoDefesa,
+    if (bloqueioManual != null) 'bloqueio_manual': bloqueioManual,
+    if (esquivaManual != null) 'esquiva_manual': esquivaManual,
+    if (deslocamentoMetrosManual != null)
+      'deslocamento_metros_manual': deslocamentoMetrosManual,
+    if (deslocamentoQuadradosManual != null)
+      'deslocamento_quadrados_manual': deslocamentoQuadradosManual,
     'resistencias': resistencias,
     'proficiencias': proficiencias,
     'exposicao_paranormal': exposicaoParanormal,

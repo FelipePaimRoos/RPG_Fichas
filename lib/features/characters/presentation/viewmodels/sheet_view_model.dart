@@ -41,14 +41,24 @@ class SheetViewModel extends AsyncNotifier<Character> {
 
   @override
   Future<Character> build() async {
-    _progressao = await ref.watch(progressaoProvider.future);
-
     final repository = ref.watch(characterRepositoryProvider);
-    final character = await repository.get(characterId);
-    if (character == null) {
+    late final List<ProgressionRow> progressao;
+    late final Character? character;
+    await Future.wait<void>([
+      ref.watch(progressaoProvider.future).then<void>((rows) {
+        progressao = rows;
+      }),
+      repository.get(characterId).then<void>((loaded) {
+        character = loaded;
+      }),
+    ]);
+
+    _progressao = progressao;
+    final loadedCharacter = character;
+    if (loadedCharacter == null) {
       throw StateError('Ficha $characterId não encontrada.');
     }
-    return _normalizeSkills(character);
+    return _normalizeSkills(loadedCharacter);
   }
 
   Character _normalizeSkills(Character character) {
@@ -67,21 +77,17 @@ class SheetViewModel extends AsyncNotifier<Character> {
   }
 
   /// Aplica uma mutação na ficha, recalcula derivados e agenda o autosave.
-  Future<void> edit(void Function(Character character) recipe) async {
-    final before = state.requireValue;
-    final vidaCheia = before.vidaAtual == before.vidaMax;
-    final sanidadeCheia = before.sanidadeAtual == before.sanidadeMax;
-    final edited = before.copy();
+  Future<void> edit(
+    void Function(Character character) recipe, {
+    bool updateAutoStats = true,
+  }) async {
+    final edited = state.requireValue.copy();
     recipe(edited);
-    final next = applyAutoStats(edited, _progressao);
-    if (next.autoVida && vidaCheia) {
-      next.vidaAtual = next.vidaMax;
+    if (updateAutoStats) {
+      applyAutoStatsInPlace(edited, _progressao);
     }
-    if (next.autoSanidade && sanidadeCheia) {
-      next.sanidadeAtual = next.sanidadeMax;
-    }
-    state = AsyncData(next);
-    ref.read(autosaveControllerProvider(characterId).notifier).schedule(next);
+    state = AsyncData(edited);
+    ref.read(autosaveControllerProvider(characterId).notifier).schedule(edited);
   }
 
   /// Salva imediatamente o que estiver pendente.
@@ -91,7 +97,8 @@ class SheetViewModel extends AsyncNotifier<Character> {
   // ---- Comandos das seções ----
 
   /// Atualiza um campo de texto simples.
-  Future<void> set(void Function(Character) recipe) => edit(recipe);
+  Future<void> set(void Function(Character) recipe) =>
+      edit(recipe, updateAutoStats: false);
 
   /// Define a origem e reconcilia perícias/habilidades automáticas.
   /// Réplica exata da regra do backend Python: perícia concedida pela
@@ -101,7 +108,7 @@ class SheetViewModel extends AsyncNotifier<Character> {
     c.origem = nome;
     final concedidas = origem?.periciasTreinadas ?? const <String>[];
     c.pericias = SkillRules.reconciliarOrigem(c.pericias, concedidas);
-    _reconciliarHabilidades(c);
+    _reconciliarHabilidades(c, origem: origem);
   });
 
   /// Define o perfil e reconcilia habilidades automáticas.
@@ -110,37 +117,40 @@ class SheetViewModel extends AsyncNotifier<Character> {
       ..perfil = nome
       ..marcadoresAnalise = 0
       ..impeto = 0;
-    _reconciliarHabilidades(c);
+    _reconciliarHabilidades(c, perfil: perfil);
   });
 
-  void _reconciliarHabilidades(Character c) {
+  void _reconciliarHabilidades(Character c, {Origin? origem, Profile? perfil}) {
     final manuais = c.habilidades.where((h) => !h.automatico).toList();
+    final dadosPerfil = c.perfil.isEmpty
+        ? null
+        : perfil ??
+              ref
+                  .read(perfisProvider)
+                  .value
+                  ?.where((p) => p.nome == c.perfil)
+                  .firstOrNull;
+    final dadosOrigem = c.origem.isEmpty
+        ? null
+        : origem ??
+              ref
+                  .read(origensProvider)
+                  .value
+                  ?.where((o) => o.nome == c.origem)
+                  .firstOrNull;
     final automaticas = <Ability>[
       if (c.perfil.isNotEmpty)
         Ability(
           nome: c.perfil,
           classificacao: 'Habilidade de Perfil (${c.perfil})',
-          efeito:
-              ref
-                  .read(perfisProvider)
-                  .value
-                  ?.where((p) => p.nome == c.perfil)
-                  .map((p) => p.efeito)
-                  .firstOrNull ??
-              '',
+          efeito: dadosPerfil?.efeito ?? '',
           automatico: true,
         ),
       if (c.origem.isNotEmpty)
         Ability(
-          nome:
-              ref
-                  .read(origensProvider)
-                  .value
-                  ?.where((o) => o.nome == c.origem)
-                  .map((o) => o.habilidadeNome)
-                  .firstOrNull ??
-              c.origem,
+          nome: dadosOrigem?.habilidadeNome ?? c.origem,
           classificacao: 'Habilidade de Origem (${c.origem})',
+          efeito: dadosOrigem?.habilidadeDescricao ?? '',
           automatico: true,
         ),
     ];
@@ -160,23 +170,9 @@ class SheetViewModel extends AsyncNotifier<Character> {
         }
       });
 
-  /// Ajusta o nível, concedendo vida e sanidade dos níveis ganhos.
+  /// Ajusta o nível e recalcula apenas os valores máximos automáticos.
   Future<void> setNivel(int value) => edit((c) {
-    final nivel = value.clamp(1, 20);
-    final niveisGanhos = (nivel - c.nivel).clamp(0, 20);
-    if (niveisGanhos > 0) {
-      final vigor = c.atributos.firstWhere((a) => a.nome == 'vigor').valor;
-      final presenca = c.atributos
-          .firstWhere((a) => a.nome == 'presenca')
-          .valor;
-      if (c.autoVida) {
-        c.vidaAtual += vigor * niveisGanhos;
-      }
-      if (c.autoSanidade) {
-        c.sanidadeAtual += presenca * niveisGanhos;
-      }
-    }
-    c.nivel = nivel;
+    c.nivel = value.clamp(1, 20);
   });
 
   /// Ajusta vida/sanidade/defesa com proteção dos mínimos (como o web).
@@ -222,6 +218,32 @@ class SheetViewModel extends AsyncNotifier<Character> {
   Future<void> setAutoDefesa({required bool value}) =>
       edit((c) => c.autoDefesa = value);
 
+  /// Ajusta o bloqueio manual (ou atualiza a fonte automática).
+  Future<void> setBloqueioManual(int value) =>
+      edit((c) => c.bloqueioManual = value.clamp(0, 9999));
+
+  /// Alterna o cálculo automático do bloqueio.
+  Future<void> setAutoBloqueio({required bool value}) => edit((c) {
+    if (value) {
+      c.bloqueioManual = null;
+    } else {
+      c.bloqueioManual ??= computeDerived(c, _progressao).bloqueio;
+    }
+  });
+
+  /// Ajusta a esquiva manual (ou atualiza a fonte automática).
+  Future<void> setEsquivaManual(int value) =>
+      edit((c) => c.esquivaManual = value.clamp(0, 9999));
+
+  /// Alterna o cálculo automático da esquiva.
+  Future<void> setAutoEsquiva({required bool value}) => edit((c) {
+    if (value) {
+      c.esquivaManual = null;
+    } else {
+      c.esquivaManual ??= computeDerived(c, _progressao).esquiva;
+    }
+  });
+
   /// Bônus de proteções.
   Future<void> setBonusProtecoes(int value) =>
       edit((c) => c.bonusProtecoes = value);
@@ -234,12 +256,38 @@ class SheetViewModel extends AsyncNotifier<Character> {
   Future<void> setDeslocamentoBase(int value) =>
       edit((c) => c.deslocamentoBase = value.clamp(0, 999));
 
-  /// Treinamento de uma perícia.
-  Future<void> setPericiaTreinamento(int index, String treinamento) => edit((
-    c,
-  ) {
-    c.pericias[index] = c.pericias[index].copyWith(treinamento: treinamento);
+  /// Ajusta o deslocamento efetivo manual em metros.
+  Future<void> setDeslocamentoMetrosManual(int value) =>
+      edit((c) => c.deslocamentoMetrosManual = value.clamp(0, 999));
+
+  /// Ajusta o deslocamento efetivo manual em quadrados.
+  Future<void> setDeslocamentoQuadradosManual(int value) =>
+      edit((c) => c.deslocamentoQuadradosManual = value.clamp(0, 999));
+
+  /// Alterna os cálculos automáticos de metros e quadrados.
+  Future<void> setAutoDeslocamento({required bool value}) => edit((c) {
+    if (value) {
+      c
+        ..deslocamentoMetrosManual = null
+        ..deslocamentoQuadradosManual = null;
+    } else {
+      final derived = computeDerived(c, _progressao);
+      c
+        ..deslocamentoMetrosManual ??= derived.deslocamentoMetros
+        ..deslocamentoQuadradosManual ??= derived.deslocamentoQuadrados;
+    }
   });
+
+  /// Treinamento de uma perícia.
+  Future<void> setPericiaTreinamento(int index, String treinamento) =>
+      edit((c) {
+        final pericia = c.pericias[index];
+        c.pericias[index] = pericia.copyWith(
+          treinamento: treinamento,
+          automaticoOrigem:
+              pericia.automaticoOrigem && pericia.treinamento == treinamento,
+        );
+      });
 
   /// Bônus de uma perícia.
   Future<void> setPericiaBonus(int index, int bonus) => edit((c) {

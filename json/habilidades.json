@@ -11,7 +11,7 @@
     "nome": "Aprender Ritual",
     "classificacao": "Tier I",
     "prereq": "Treinado em Ocultismo",
-    "custo": "Reduz a sanidade máxima em 1",
+    "custo": "Reduz a sanidade máxima em 1.",
     "alcance": "Pessoal",
     "efeito": "Ao se conectar com as memórias esotéricas de ocultistas do passado e com a essência das entidades, você assimila a fórmula mística de um novo ritual.\nConhecimento Místico: Você aprende e pode conjurar 1 ritual escolhido. O círculo máximo do ritual aprendido é determinado pelo seu treinamento em Ocultismo:\nNível Treinado: Rituais de 1º Círculo.\nNível Veterano: Rituais de até 2º Círculo.\nNível Expert: Rituais de até 3º Círculo.\nLimite de Conhecimento: Rituais aprendidos por este poder contam normalmente para o seu Limite de Rituais Conhecidos.\nCumulativo: Este poder pode ser escolhido múltiplas vezes."
   },
@@ -26,15 +26,15 @@
   {
     "nome": "Ataque Especial",
     "classificacao": "Tier I",
-    "prereq": "Nenhum",
+    "prereq": "Força 2 ou Agilidade 2, Treinado em Luta ou Pontaria",
     "custo": "1 SAN",
     "alcance": "Conforme a arma",
-    "efeito": "Efeito: Antes de realizar um teste de ataque corpo a corpo, à distância ou de arremesso, você pode gastar 1 SAN para receber +2 no teste de ataque ou +2 na rolagem de dano. \nEvolução por Grau em Luta ou Pontaria: O limite máximo de Sanidade que você pode investir em um mesmo ataque depende do seu domínio na perícia utilizada, permitindo adicionar blocos extras de +2 (+1 SAN por bloco, distribuídos livremente entre acerto e dano): \nTreinado (d6): Até +2 no total (Custo máximo: 1 SAN). \nVeterano (d8): Até +4 no total (Custo máximo: 2 SAN). \nExpert (d10): Até +6 no total (Custo máximo: 3 SAN)."
+    "efeito": "Antes de realizar um teste de ataque corpo a corpo, à distância ou de arremesso, você pode gastar 1 SAN para receber +2 no teste de ataque ou +2 na rolagem de dano.\nEvolução por Grau em Luta ou Pontaria: O limite máximo de Sanidade que você pode investir em um mesmo ataque depende do seu domínio na perícia utilizada, permitindo adicionar blocos extras de +2 (+1 SAN por bloco, distribuídos livremente entre acerto e dano):\nTreinado (d6): Até +2 no total (Custo máximo: 1 SAN).\nVeterano (d8): Até +4 no total (Custo máximo: 2 SAN).\nExpert (d10): Até +6 no total (Custo máximo: 3 SAN)."
   },
   {
     "nome": "Artista Marcial",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Força 2",
+    "prereq": "Agilidade 2 ou Força 2, Treinado em Luta",
     "custo": "Nenhum",
     "alcance": "Adjacente",
     "efeito": "Seus ataques desarmados causam dano letal ou não-letal (à sua escolha) e recebem a propriedade Ágil (permitem utilizar Agilidade no teste de ataque). O dano base do seu ataque desarmado passa a ser 1d6 (aumenta para 1d8 no Tier II e para 1d10 no Tier III)."
@@ -50,15 +50,15 @@
   {
     "nome": "A Favorita",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Força 2",
+    "prereq": "Agilidade 2 ou Força 2, Treinado em Luta ou Pontaria",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Escolha um tipo específico de arma. Ao realizar ataques com ela, você recebe +2 na rolagem de dano ou +2 no teste de ataque."
+    "efeito": "Escolha um tipo específico de arma. Ao realizar ataques com ela, você recebe +2 na rolagem de dano e +2 no teste de ataque."
   },
   {
     "nome": "Apego Angustiado",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2",
+    "prereq": "Vigor 2, Treinado em Fortitude, Reflexos ou Vontade",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Enquanto estiver Machucado (metade da vida ou menos), você recebe +2 em todos os testes de resistência (Fortitude, Reflexos e Vontade)."
@@ -66,7 +66,7 @@
   {
     "nome": "Combate Defensivo",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Luta ou Reflexos",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Ao realizar a ação Agredir, você pode optar por lutar de forma defensiva até o início do seu próximo turno. Você recebe +2 na Defesa, mas sofre 1 Desvantagem em todos os seus testes de ataque até o início do seu próximo turno."
@@ -98,7 +98,7 @@
   {
     "nome": "Reflexos Defensivos",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Reflexos",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Você recebe +2 na Defesa e +2 em testes de resistência baseados em Agilidade (Reflexos)."
@@ -106,7 +106,7 @@
   {
     "nome": "Saque Rápido",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Iniciativa",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Você pode sacar ou guardar armas e itens de tamanho até médio como Ação Livre. Além disso, você pode recarregar armas de fogo ou de disparo como Ação Livre."
@@ -122,15 +122,15 @@
   {
     "nome": "Isca Tática",
     "classificacao": "Tier I",
-    "prereq": "Presença 2",
-    "custo": "1 SAN",
+    "prereq": "Presença 2, Treinado em Enganação ou Intimidação",
+    "custo": "1 SAN.",
     "alcance": null,
     "efeito": "Você assume abertamente os riscos de uma situação para cobrir a fuga, o avanço ou o sigilo do seu grupo. Distração Tática (Em Combate): O inimigo selecionado em alcance curto fica provocado até o seu próximo turno. Enquanto estiver provocado, ele sofre Desvantagem em testes de ataque que não tenham você como alvo principal. Além disso, a exposição do alvo concede +2 em testes de ataque para você e todos os seus aliados contra esse inimigo até o início do seu próximo turno. Distração de Cenas (Fora de Combate): Ao se expor deliberadamente para atrair a atenção do ambiente em cenas de Furtividade, Perseguição ou Exploração, você se torna o único foco das ameaças e guardas da cena. Isso concede Vantagem no próximo teste de perícia de todos os seus aliados para passarem despercebidos, fugirem ou superarem o obstáculo da cena."
   },
   {
     "nome": "Iniciativa Aprimorada",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Iniciativa",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Você recebe +2 em testes de Iniciativa. Além disso, na primeira rodada de cada combate, você recebe 1 Ação de Movimento adicional."
@@ -138,7 +138,7 @@
   {
     "nome": "Casca Grossa",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2",
+    "prereq": "Vigor 2, Treinado em Fortitude",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Sua Pontuação Máxima de PV aumenta em +10."
@@ -146,7 +146,7 @@
   {
     "nome": "Cai Dentro",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2 ou Presença 2",
+    "prereq": "Presença 2, Treinado em Intimidação",
     "custo": "1 SAN",
     "alcance": "Curto (9m)",
     "efeito": "Quando um inimigo em alcance curto declarar um ataque contra um aliado, você pode gastar 1 SAN para forçá-lo a fazer um teste de Vontade. Se falhar, o inimigo é obrigado a redirecionar o ataque para você (desde que você esteja ao alcance do ataque dele)."
@@ -154,7 +154,7 @@
   {
     "nome": "Ciente das Cicatrizes",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2 ou Percepção 2",
+    "prereq": "Intelecto 2, Treinado em Luta ou Pontaria",
     "custo": "Nenhum",
     "alcance": "Curto (9m)",
     "efeito": "Permite usar Luta ou Pontaria para analisar armas, balística e marcas de combate. Você recebe +2 em testes de Percepção para analisar equipamentos, postura ou ferimentos. Em caso de sucesso, descobre a RD, Defesa, fraquezas ou tipo de dano do alvo antes do combate."
@@ -162,7 +162,7 @@
   {
     "nome": "Correria Desesperada",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Atletismo",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Seu deslocamento base aumenta em +3 metros e você recebe +2 em testes de perícia realizados para fugir de perseguições."
@@ -170,15 +170,15 @@
   {
     "nome": "Engolir o Choro",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Vigor 2",
+    "prereq": "Agilidade 2, Treinado em Furtividade ou Vontade",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você ignora penalidades de condições físicas em testes de Furtividade e Fuga. Enquanto estiver Machucado, recebe +2 em testes de Furtividade e Vontade para manter a concentração e não revelar sua posição ao sofrer dano contínuo."
+    "efeito": "Você ignora penalidades de condições físicas em testes de Furtividade e Fuga. Enquanto estiver Machucado, recebe +2 em testes de Furtividade e Vontade para manter a concentração e não revelar sua posição."
   },
   {
     "nome": "Instinto de Fuga",
     "classificacao": "Tier I",
-    "prereq": "Percepção 2 ou Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Intuição ou Percepção",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Você recebe +2 em testes de Intuição e Percepção para notar emboscadas e armadilhas antes do combate. Em cenas de fuga, perseguição ou recuo tático, recebe +2 em todos os testes de perícia e testes de resistência."
@@ -194,15 +194,15 @@
   {
     "nome": "Paranoia Defensiva",
     "classificacao": "Tier I",
-    "prereq": "Percepção 2 ou Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Intuição",
     "custo": "2 SAN",
     "alcance": "Médio (18m)",
-    "efeito": "Uma vez por cena, gastando 1 rodada (ou 1 minuto fora de combate), você alerta o grupo sobre perigos iminentes. Você e cada aliado no alcance escolhem receber +2 na Defesa contra o próximo ataque sofrido OU +2 em um único teste de perícia até o final da cena."
+    "efeito": "Uma vez por cena, gastando 1 rodada, você alerta o grupo sobre perigos iminentes. Você e cada aliado no alcance escolhem receber +2 na Defesa contra o próximo ataque sofrido ou +2 em um único teste de perícia até o final da cena."
   },
   {
     "nome": "Sacrificar os Joelhos",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2 ou Força 2",
+    "prereq": "Força 2, Treinado em Atletismo",
     "custo": "2 SAN",
     "alcance": "Pessoal",
     "efeito": "Uma vez por cena, ao realizar um teste físico de Atletismo, você pode gastar 2 SAN para obter sucesso automático em transições de cenário, obstáculos e perseguições, ou receber Vantagem no teste de Atletismo no combate e ignorar terreno difícil até o final do seu turno."
@@ -210,15 +210,15 @@
   {
     "nome": "Sem Tempo, Irmão",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Presença 2",
+    "prereq": "Presença 2, Treinado em Investigação",
     "custo": "Nenhum",
     "alcance": "Curto (9m)",
-    "efeito": "Uma vez por cena de investigação ou exploração, ao Ajudar um aliado em testes de busca ou análise, você concede Vantagem no teste dele automaticamente (sem precisar rolar), mas sua pressa engatilha um Evento de Investigação/complicação imediato na cena."
+    "efeito": "Uma vez por cena de investigação ou exploração, ao Ajudar um aliado em testes de busca ou análise, você concede Vantagem no teste dele automaticamente, mas sua pressa engatilha um Evento de Investigação/complicação imediato na cena."
   },
   {
     "nome": "Carteirada",
     "classificacao": "Tier I",
-    "prereq": "Presença 2",
+    "prereq": "Presença 2, Treinado em Diplomacia ou Enganação",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Você recebe +2 em testes de Diplomacia ou Enganação. Além disso, possui credenciais oficiais (0 espaços de carga) que garantem autoridade para assumir jurisdição sobre investigações civis, porte ostensivo e acesso a áreas restritas sem necessidade de testes contra autoridades comuns."
@@ -226,15 +226,15 @@
   {
     "nome": "Método Investigativo",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2 ou Percepção 2",
+    "prereq": "Intelecto 2, Treinado em Procurar",
     "custo": "2 SAN",
     "alcance": "Curto (9m)",
-    "efeito": "Quando um contratempo, alarme ou complicação for acionado durante uma cena de investigação, você pode gastar 2 SAN como Reação para anular o evento negativo ou adicionar +1 rodada no tempo limite da cena."
+    "efeito": "Quando um contratempo ou complicação for acionado durante uma cena de investigação, você pode gastar 2 SAN como Reação para anular o evento negativo ou adicionar +1 rodada no tempo limite da cena."
   },
   {
     "nome": "Rastrear o Paranormal",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2 ou Percepção 2",
+    "prereq": "Intelecto 2, Treinado em Sobrevivência",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Você recebe +2 em testes de Sobrevivência e pode utilizar a perícia Sobrevivência no lugar de Ocultismo, Procurar ou Percepção para identificar, rastrear e analisar vestígios ou criaturas paranormais."
@@ -242,7 +242,7 @@
   {
     "nome": "Atacar das Sombras",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Furtividade",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Você move seu deslocamento normal em Furtividade sem sofrer penalidades. Ao atacar a partir da Furtividade com uma arma silenciosa, recebe +2 no teste de ataque e pode fazer um teste de Furtividade imediato para permanecer escondido. Recebe +2 em Furtividade sob penumbra ou cobertura."
@@ -250,7 +250,7 @@
   {
     "nome": "Golpes de Arena",
     "classificacao": "Tier I",
-    "prereq": "Força 2 ou Agilidade 2",
+    "prereq": "Força 2 ou Agilidade 2, Treinado em Luta",
     "custo": "1 SAN",
     "alcance": "Adjacente",
     "efeito": "Ao acertar um ataque desarmado, você pode gastar 1 SAN como Ação Livre para realizar uma Manobra de Combate (Derrubar, Agarrar, Empurrar ou Desarmar) contra o mesmo alvo, recebendo +2 no teste da manobra."
@@ -258,7 +258,7 @@
   {
     "nome": "Combatente Esforçado",
     "classificacao": "Tier I",
-    "prereq": "Presença 2 ou Vigor 2",
+    "prereq": "Presença 2",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Sua Pontuação Máxima de SAN aumenta em +10."
@@ -266,7 +266,7 @@
   {
     "nome": "Treinamento Militarizado",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2 ou Força 2",
+    "prereq": "Vigor 2 ou Força 2, Treinado em Atletismo ou Fortitude",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Permite realizar a ação de Exercitar-se em Cenas de Interlúdio sem gastar sua ação de descanso. O bônus passa a ser +4 fixo, aplicável em um teste físico ou rolagem de dano na missão."
@@ -274,7 +274,7 @@
   {
     "nome": "Fôlego de Emergência",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2",
+    "prereq": "Vigor 2, Treinado em Fortitude",
     "custo": "1 SAN",
     "alcance": "Pessoal",
     "efeito": "Uma vez por cena, estando na condição Machucado durante um confronto, você pode gastar 1 SAN e 1 Ação de Movimento para receber 5 + Vigor em Pontos de Vida Temporários até o final da cena."
@@ -282,7 +282,7 @@
   {
     "nome": "Parede de Carne",
     "classificacao": "Tier I",
-    "prereq": "Vigor 3 ou Força 3",
+    "prereq": "Vigor 2, Treinado em Fortitude",
     "custo": "Nenhum",
     "alcance": "Adjacente",
     "efeito": "Aliados em espaços adjacentes ao seu recebem +2 na Defesa (Cobertura Parcial) contra ataques originados do outro lado do seu espaço."
@@ -290,7 +290,7 @@
   {
     "nome": "Especialista em Proteção Leve",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Reflexos",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Se estiver vestindo uma proteção leve, você recebe +2 na Defesa e +2 em testes de Reflexos."
@@ -298,19 +298,19 @@
   {
     "nome": "Ser Amaldiçoado",
     "classificacao": "Tier I",
-    "prereq": "Treinado em Ocultismo",
+    "prereq": "Vigor 2 ou Presença 2, Treinado em Ocultismo",
     "custo": "Nenhum (Exige a execução de uma etapa ritualística diária correspondente ao elemento escolhido)",
     "alcance": "Pessoal",
-    "efeito": "Em suas veias corre uma maldição paranormal que o corrompe lentamente, transformando-o em um monstro. Você se torna treinado na perícia Ocultismo (se já for treinado, em vez disso recebe um bônus de +2 nela). Você deve escolher um elemento paranormal entre Sangue, Morte, Conhecimento ou Energia. Uma vez por dia, você precisa executar uma etapa ritualística específica ligada a esse elemento para saciar a praga em seu corpo (beber sangue fresco para Sangue, inalar cinzas para Morte, tatuar palavras de medo para Conhecimento, ou receber choques elétricos para Energia). Se realizar o ritual diário, você recebe os efeitos descritos abaixo até o fim do dia; caso contrário, você sofre das condições de fome e sede naquele dia. Se adquirir afinidade com um elemento no futuro, deverá escolher obrigatoriamente o mesmo elemento selecionado aqui. Sangue: Suas presas ficam protuberantes e seus olhos vermelhos. Você recebe resistência a balístico e Sangue 5 e o sentido Faro. Quando faz um contra-ataque bem-sucedido, soma seu Vigor na rolagem de dano, mas sofre penalidade de -2 desvantagens em Ciências e Intuição. Morte: Você fica pálido e seu metabolismo desacelera. Você recebe resistência a perfuração e Morte 5, imunidade a fadiga e soma sua Força no seu total de Pontos de Vida (PV) máximos, mas sofre penalidade de -2 desvantagens em Diplomacia e Enganação. Conhecimento: Seus olhos são banhados em um dourado sobrenatural. Você recebe resistência a balístico e Conhecimento 5, Visão no Escuro e soma seu Intelecto na Defesa, mas sofre penalidade de -2 desvantagens em Atletismo e Acrobacia. Energia: Sua pele ganha cicatrizes de queimaduras elétricas multicoloridas. Você recebe resistência a corte, eletricidade, fogo e Energia 5 e soma sua Agilidade na RD recebida por um bloqueio bem-sucedido, mas sofre penalidade de -2 desvantagens em Procurar e Percepção."
+    "efeito": "Em suas veias corre uma maldição paranormal que o corrompe lentamente, transformando-o em um monstro. Você deve escolher um elemento paranormal entre Sangue, Morte, Conhecimento ou Energia. Você recebe +2 em Ocultismo. Uma vez por dia, você precisa executar uma etapa ritualística específica ligada a esse elemento para saciar a praga em seu corpo (beber sangue fresco para Sangue, inalar cinzas para Morte, tatuar palavras de medo para Conhecimento, ou receber choques elétricos para Energia). Se realizar o ritual diário, você recebe os efeitos descritos abaixo até o fim do dia; caso contrário, você sofre das condições de fome e sede naquele dia. Se adquirir afinidade com um elemento no futuro, deverá escolher obrigatoriamente o mesmo elemento selecionado aqui.\nSangue: Suas presas ficam protuberantes e seus olhos vermelhos. Você recebe resistência a balístico 2 e Sangue 5 e o sentido Faro. Quando faz um contra-ataque bem-sucedido, soma seu Vigor na rolagem de dano, mas sofre penalidade de –2 desvantagens em Ciências e Intuição.\nMorte: Você fica pálido e seu metabolismo desacelera. Você recebe resistência a impacto 2 e Morte 5, imunidade a fadiga e soma sua Força no seu total de Pontos de Vida (PV) máximos (no lugar de Vigor), mas sofre penalidade de –2 desvantagens em Diplomacia e Enganação.\nConhecimento: Seus olhos são banhados em um dourado sobrenatural. Você recebe resistência a corte 2 e Conhecimento 5, Visão no Escuro e soma seu Intelecto na Defesa (no lugar de Agilidade), mas sofre penalidade de –2 desvantagens em Atletismo e Acrobacia.\nEnergia: Sua pele ganha cicatrizes de queimaduras elétricas multicoloridas. Você recebe resistência a perfuração, eletricidade, fogo 2 e Energia 5 e soma sua Agilidade na RD recebida por um bloqueio bem-sucedido, mas sofre penalidade de –2 desvantagens em Procurar e Percepção."
   },
   {
     "nome": "Perito",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2 ou Percepção 2",
+    "prereq": "Intelecto 2, Treinado nas Perícias Escolhidas",
     "custo": "1 SAN (escalonável)",
     "alcance": "Pessoal",
     "efeito": "Escolha duas perícias nas quais você seja Treinado (exceto Luta e Pontaria). Ao realizar um teste de uma dessas perícias, você pode gastar 1 SAN para receber +2 no resultado do teste.\nEvolução por Grau de Treinamento: O limite máximo de Sanidade que você pode gastar no mesmo teste depende do seu grau de treinamento na perícia escolhida, permitindo somar blocos adicionais de +2 (+1 SAN por bloco):\nTreinado (d6): Até +2 no teste (Custo máximo: 1 SAN).\nVeterano (d8): Até +4 no teste (Custo máximo: 2 SAN).\nExpert (d10): Até +6 no teste (Custo máximo: 3 SAN)."
-},
+  },
   {
     "nome": "Balística Avançada",
     "classificacao": "Tier I",
@@ -322,7 +322,7 @@
   {
     "nome": "Conhecimento Aplicado",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Procurar",
     "custo": "1 SAN",
     "alcance": "Pessoal",
     "efeito": "Você utiliza teoria acadêmica e raciocínio lógico para resolver problemas práticos fora do combate. Em cenas de Investigação ou Exploração, ao realizar um teste de perícia utilitária, você pode gastar 1 SAN para utilizar Intelecto como o atributo-base do teste."
@@ -330,18 +330,18 @@
   {
     "nome": "Hacker",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Tecnologia",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você possui facilidade natural para operar, burlar e manipular dispositivos virtuais e sistemas eletrônicos, você recebe +2 em testes de Tecnologia."
+    "efeito": "Você possui facilidade para operar, burlar e manipular dispositivos virtuais e sistemas eletrônicos, você recebe +2 em testes de Tecnologia e a escolha do mestre pode receber uma dica em um desafio de acesso de Hack Técnico."
   },
   {
     "nome": "Mãos Rápidas",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 3",
+    "prereq": "Agilidade 2, Treinado em Crime",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Ao realizar um teste da perícia Crime (como furtar objetos, prestidigitação, sabotar mecanismos ou destrancar fechaduras), você pode gastar 1 SAN para executá-lo como uma Ação Livre (uma vez por rodada), em vez de gastar uma Ação Padrão ou de Movimento."
+    "efeito": "Ao realizar um teste da perícia Crime, você pode gastar 1 SAN para executá-lo como uma Ação Livre (uma vez por rodada), em vez de gastar uma Ação Padrão ou de Movimento."
   },
   {
     "nome": "Mochila de Utilidades",
@@ -349,12 +349,12 @@
     "prereq": "Intelecto 2 ou Agilidade 2",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você organiza seu equipamento de forma extremamente eficiente e personalizada. Escolha um item de utilidade, kit de perícia ou vestimenta à sua escolha (exceto armas). Carga Otimizada: O item escolhido ocupa -1 Espaço no seu inventário (mínimo de 1 Espaço). Especialização de Uso: Você recebe +2 em testes de perícia realizados ao utilizar kits."
+    "efeito": "Você organiza seu equipamento de forma extremamente eficiente e personalizada. Escolha um item de utilidade, kit de perícia ou vestimenta à sua escolha (exceto armas).\nCarga Otimizada: O item escolhido ocupa -1 Espaço no seu inventário (mínimo de 1 Espaço).\nEspecialização de Uso: Você recebe +2 em testes de perícia realizados ao utilizar kits."
   },
   {
     "nome": "Movimento Tático",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Força 2",
+    "prereq": "Agilidade 2 ou Força 2, Treinado em Atletismo ou Acrobacia",
     "custo": "1 SAN",
     "alcance": "Pessoal",
     "efeito": "Você utiliza sua técnica corporal para superar obstáculos físicos e terrenos acidentados sem perder o ritmo. Ao gastar 1 SAN, você ignora a redução de deslocamento por terreno difícil e adquire deslocamento de escalada igual ao seu deslocamento base até o final do seu turno."
@@ -362,18 +362,18 @@
   {
     "nome": "Na Trilha Certa",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2 ou Percepção 2",
+    "prereq": "Intelecto 2, Treinado em Procurar",
     "custo": "1 SAN (ou +1 SAN por nível de encadeamento)",
     "alcance": "Pessoal",
-    "efeito": "Ao obter sucesso em um teste para procurar, analisar ou deduções de pistas durante uma cena de Investigação, você pode gastar 1 SAN para engatar uma linha de raciocínio fluida. Efeito em Cadeia: Você (ou um aliado que continue a examinar a mesma pista) recebe +2 no próximo teste de Procurar na mesma cena. Inércia Investigativa: Se esse segundo teste for bem-sucedido, você pode gastar +1 SAN adicional (total 2 SAN) para aumentar o bônus para +4 no próximo teste (teto máximo de +4) ou revelar 1 detalhe/pista secundária."
+    "efeito": "Ao obter sucesso em um teste para procurar, analisar ou deduções de pistas durante uma cena de Investigação, você pode gastar 1 SAN para engatar uma linha de raciocínio fluida.\nEfeito em Cadeia: Você (ou um aliado que continue a examinar a mesma pista) recebe +2 no próximo teste de Procurar na mesma cena.\nInércia Investigativa: Se esse segundo teste for bem-sucedido, você pode gastar +1 SAN adicional (total 2 SAN) para aumentar o bônus para +4 no próximo teste ou revelar 1 detalhe/pista secundária."
   },
   {
     "nome": "Nerd",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Atualidades",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Uma vez por cena, você pode gastar 1 SAN para recorrer ao seu vasto repertório de curiosidades, referências e conhecimentos obscuros acumulados em livros, mídias ou fóruns da internet. Escolha um dos benefícios conforme a situação: Cena de Investigação/Exploração: O Mestre revela uma dica direta ou orientação útil para avançar na cena sem a necessidade de um teste (ou você recebe Vantagem no seu próximo teste de análise/dedução). Cena de Combate: Você identifica um conceito aplicável à ameaça e descobre uma informação tática crucial de um inimigo visível (como o valor de RD, uma fraqueza elementar, a menor defesa/resistência ou uma habilidade especial)."
+    "efeito": "Uma vez por cena, você pode gastar 1 SAN para recorrer ao seu vasto repertório de curiosidades, referências e conhecimentos obscuros acumulados em livros, mídias ou fóruns da internet. Escolha um dos benefícios conforme a situação:\nCena de Investigação/Exploração: O Mestre revela uma dica direta ou orientação útil para avançar na cena sem a necessidade de um teste (ou você recebe Vantagem no seu próximo teste de análise/dedução).\nCena de Combate: Você identifica um conceito aplicável à ameaça e descobre uma informação tática crucial de um inimigo visível (como o valor de RD, uma fraqueza elementar, a menor defesa/resistência ou uma habilidade especial)."
   },
   {
     "nome": "Ninja Urbano",
@@ -389,28 +389,28 @@
     "prereq": "Intelecto 2, Treinado em Procurar",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Uma vez por rodada durante uma cena de Investigação ou Exploração, você pode gastar 1 SAN para realizar uma ação adicional dedicada exclusivamente a procurar pistas, examinar o ambiente ou analisar um objeto."
+    "efeito": "Uma vez por rodada durante uma cena de Investigação, você pode gastar 1 SAN para realizar uma ação adicional dedicada exclusivamente a procurar pistas, examinar o ambiente ou analisar um objeto."
   },
   {
     "nome": "Perito em Explosivos",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Treinado em Ciências ou Tecnologia",
+    "prereq": "Intelecto 2, Treinado em Mecânica",
     "custo": "1 SAN",
     "alcance": "Conforme o explosivo",
-    "efeito": "Ao arremessar ou plantar uma bomba, granada ou explosivo, você pode gastar 1 SAN para moldar a onda de choque e otimizar a detonação: Carga Otimizada: A DT do teste de resistência para esquivar ou reduzir o dano do seu explosivo aumenta em +2 na DT. Detonação Seletiva: Você calcula os ângulos de impacto para excluir um número de alvos dentro da área de efeito do explosivo até o limite do seu atributo Intelecto (esses alvos não sofrem qualquer dano ou efeito)."
+    "efeito": "Ao arremessar ou plantar uma bomba, granada ou explosivo, você pode gastar 1 SAN para moldar a onda de choque e otimizar a detonação:\nCarga Otimizada: A DT do teste de resistência para esquivar ou reduzir o dano do seu explosivo aumenta em +2 na DT.\nDetonação Seletiva: Você calcula os ângulos de impacto para excluir um número de alvos dentro da área de efeito do explosivo até o limite do seu atributo Intelecto (esses alvos não sofrem qualquer dano ou efeito)."
   },
   {
     "nome": "Primeira Impressão",
     "classificacao": "Tier I",
-    "prereq": "Presença 2",
+    "prereq": "Presença 2, Treinado em Diplomacia, Enganação ou Intuição",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "No primeiro teste de Diplomacia, Enganação, Intimidação ou Intuição que você realizar em uma cena, você recebe Vantagem no teste."
+    "efeito": "No primeiro teste de Diplomacia, Enganação ou Intuição que você realizar em uma cena, você recebe Vantagem no teste."
   },
   {
     "nome": "Disparo Impactante",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Intelecto 2",
+    "prereq": "Agilidade 2 ou Intelecto 2, Treinado em Pontaria",
     "custo": "1 SAN",
     "alcance": "Conforme a arma",
     "efeito": "Ao realizar um ataque com uma arma de fogo, você pode gastar 1 SAN para, em vez de causar dano, executar uma Manobra de Combate (Derrubar, Desarmar, Empurrar ou Quebrar) à distância contra o alvo. Utilize o seu teste de ataque à distância para resolver a manobra."
@@ -418,10 +418,10 @@
   {
     "nome": "Resgate",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2",
+    "prereq": "Vigor 2, Treinado em Atletismo",
     "custo": "Nenhum",
     "alcance": "Curto (9m)",
-    "efeito": "Você possui treinamento tático para extrair companheiros de situações de risco com extrema rapidez. Extração Rápida: Uma vez por rodada, se um aliado em alcance curto (9m) estiver Machucado, Inconsciente ou Morrendo, você pode realizar uma Ação Livre para se mover até ficar adjacente a ele (respeitando o seu deslocamento normal). Garantia de Cobertura: Sempre que você curar PV ou remover uma condição negativa de um aliado, você e esse aliado recebem +2 na Defesa até o início do seu próximo turno. Transporte Eficiente: O número de espaços ocupados por carregar ou arrastar outro personagem no seu inventário é reduzido pela metade."
+    "efeito": "Você possui treinamento tático para extrair companheiros de situações de risco com extrema rapidez.\nExtração Rápida: Uma vez por rodada, se um aliado em alcance curto (9m) estiver Machucado, Inconsciente ou Morrendo, você pode realizar uma Ação Livre para se mover até ficar adjacente a ele (respeitando o seu deslocamento normal).\nGarantia de Cobertura: Sempre que você curar PV ou remover uma condição negativa de um aliado, você e esse aliado recebem +2 na Defesa até o início do seu próximo turno."
   },
   {
     "nome": "Inventário Otimizado",
@@ -429,63 +429,63 @@
     "prereq": "Intelecto 2",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você utiliza métodos de organização tática, compartimentalização e distribuição eficiente de peso para maximizar o transporte de equipamentos. Você soma o seu atributo Intelecto ao seu atributo Força para calcular a sua capacidade total de carga (espaços de inventário)."
+    "efeito": "Você utiliza métodos de organização tática, compartimentalização e distribuição eficiente de peso para maximizar o transporte de equipamentos. Você utiliza o seu atributo Intelecto ao invés de Força para calcular a sua capacidade total de carga (espaços de inventário)."
   },
   {
     "nome": "Remendão",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Mecânica",
     "custo": "1 SAN",
     "alcance": "Adjacente ou Pessoal",
-    "efeito": "Você possui facilidade para realizar reparos de emergência e gambiarras utilitárias com os recursos disponíveis ao seu redor. Reparo de Emergência: Com uma Ação Completa e 1 SAN, você remove temporariamente a condição Quebrado de um equipamento adjacente, permitindo que ele volte a funcionar normalmente até o final da cena. Construção em Campo: Ao realizar testes para fabricar, improvisar ou reparar itens e ferramentas em campo (fora de uma oficina), você recebe +2 no teste e reduz o tempo necessário para a montagem/improvisação pela metade, não sofrendo penalidades por falta de ferramentas adequadas."
+    "efeito": "Você possui facilidade para realizar reparos de emergência e gambiarras utilitárias com os recursos disponíveis ao seu redor.\nReparo de Emergência: Com uma Ação Completa e 1 SAN, você remove temporariamente a condição Quebrado de um equipamento adjacente, permitindo que ele volte a funcionar normalmente até o final da cena.\nConstrução em Campo: Ao realizar testes para fabricar, improvisar ou reparar itens e ferramentas em campo, você recebe +2 no teste,não sofrendo penalidades por falta de ferramentas adequadas."
   },
   {
     "nome": "Disfarce Sutil",
     "classificacao": "Tier I",
-    "prereq": "Presença 2",
+    "prereq": "Presença 2, Treinado em Enganação",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você utiliza pequenos detalhes, postura e truques visuais para alterar rapidamente a sua própria aparência. Improvisação Rápida: Com uma Ação Completa e o gasto de 1 SAN, você cria um disfarce em si mesmo utilizando a perícia Enganação, sem a necessidade de um kit de disfarces. Uso de Ferramentas: Caso utilize um kit de disfarces adequado ao executar a habilidade, você recebe +2 no teste de Enganação."
+    "efeito": "Você utiliza pequenos detalhes, postura e truques visuais para alterar rapidamente a sua própria aparência.\nImprovisação Rápida: Com uma Ação Completa e o gasto de 1 SAN, você cria um disfarce em si mesmo utilizando a perícia Enganação, sem a necessidade de um kit de disfarces.\nUso de Ferramentas: Caso utilize um kit de disfarces adequado ao executar a habilidade, você recebe +2 no teste de Enganação."
   },
   {
     "nome": "Leitura Fria",
     "classificacao": "Tier I",
-    "prereq": "Presença 1 ou Intelecto 1",
+    "prereq": "Presença 2 ou Intelecto 2, Treinado em Intuição",
     "custo": "Nenhum",
     "alcance": "Curto (9m)",
-    "efeito": "Você estudou a fundo microexpressões, linguagem corporal e padrões comportamentais, permitindo deduzir informações sobre um indivíduo apenas observando seus trejeitos. Análise Comportamental: Uma vez por Interlúdio (ou cena social/investigativa), após passar alguns minutos observando ou interagindo com um PNJ (NPC), você pode fazer 3 perguntas ao Mestre sobre o histórico, hábitos, motivações ou segredos do personagem. Informação ou Determinação: Para cada pergunta respondida pelo Mestre, você obtém uma informação verdadeira. Para cada pergunta que o Mestre optar por se negar a responder (por envolver segredos extremamente protegidos pela trama), você ganha 1 SAN temporária (que dura até o final da missão). Restrição: Esta habilidade só pode ser utilizada uma única vez em cada PNJ e não afeta outros jogadores."
+    "efeito": "Você estudou a fundo microexpressões, linguagem corporal e padrões comportamentais, permitindo deduzir informações sobre um indivíduo apenas observando seus trejeitos.\nAnálise Comportamental: Uma vez por Interlúdio, Investigação ou Exploração, após passar alguns minutos observando e interagindo com um NPC, você pode fazer 3 perguntas ao Mestre sobre o histórico, hábitos, motivações ou segredos do personagem.\nInformação ou Determinação: Para cada pergunta respondida pelo Mestre, você obtém uma informação verdadeira. Para cada pergunta que o Mestre optar por se negar a responder, você ganha 1 SAN temporária (que dura até o final da missão).\nRestrição: Esta habilidade só pode ser utilizada uma única vez em cada NPC e não afeta outros jogadores."
   },
   {
     "nome": "Mãos Firmes",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 1",
+    "prereq": "Agilidade 2, Treinado em Furtividade",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua precisão motora e controle corporal evitam qualquer ruído acidental, mesmo sob extrema tensão. Manipulação Silenciosa: Ao realizar um teste de Furtividade para se esconder ou executar uma ação discreta que envolva a manipulação de um objeto (como abrir uma fechadura, desarmar um dispositivo, desviar de armadilhas sonoras ou pegar/soltar itens sem fazer barulho), você pode gastar 1 SAN para receber +2 nesse teste."
+    "efeito": "Sua precisão motora e controle corporal evitam qualquer ruído acidental, mesmo sob extrema tensão.\nManipulação Silenciosa: Ao realizar um teste em uma cena de Furtividade e executar uma ação discreta que envolva a manipulação de um objeto, você pode gastar 1 SAN para receber +2 nesse teste."
   },
   {
     "nome": "Plano de Fuga",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 1",
-    "custo": "1 SAN (para o sucesso automático)",
+    "prereq": "Intelecto 2, Treinado em Atletismo",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você está constantemente analisando o ambiente em busca de rotas de saída e rotas de escape, calculando a física e a arquitetura ao seu redor para atrasar perseguidores. Estratégia de Fuga: Ao realizar a ação de Criar Obstáculos durante uma Perseguição, você pode utilizar o seu atributo Intelecto no lugar de Força. Éxito Calculado: Uma vez por cena, você pode gastar 1 SAN para obter sucesso automático na ação de Criar Obstáculos, dispensando a realização do teste."
+    "efeito": "Você está constantemente analisando o ambiente em busca de rotas de saída e rotas de escape, calculando a física e a arquitetura ao seu redor para atrasar perseguidores.\nEstratégia de Fuga: Ao realizar a ação de Criar Obstáculos durante uma Perseguição, você pode utilizar o seu atributo Intelecto no lugar de Força.\nÉxito Calculado: Uma vez por cena, você pode gastar 1 SAN para obter sucesso automático na ação de Criar Obstáculos, dispensando a realização do teste."
   },
   {
     "nome": "Remoer Memórias",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 1",
+    "prereq": "Intelecto 2, Treinado em Intuição",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua mente revive constantemente experiências, fatos e detalhes do passado, permitindo que você resgate lembranças úteis em momentos de pressão. Resgate de Memória: Uma vez por cena, ao realizar qualquer teste de perícia baseada em Intelecto ou Presença, você pode gastar 1 SAN para substituir o teste original da perícia por um teste puro de Intelecto contra DT 7. Se for bem-sucedido, você obtém sucesso no teste da perícia original."
+    "efeito": "Sua mente revive constantemente experiências, fatos e detalhes do passado, permitindo que você resgate lembranças úteis em momentos de pressão.\nResgate de Memória: Uma vez por cena, ao realizar qualquer teste de perícia baseada em Intelecto ou Presença, você pode gastar 1 SAN para substituir o teste original da perícia por um teste puro de Intelecto contra DT 7. Se for bem-sucedido, você obtém sucesso no teste da perícia original."
   },
   {
     "nome": "Conhecimento Prático",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Mecânica",
     "custo": "1 SAN",
     "alcance": "Pessoal / Curto (9m)",
-    "efeito": "Sua experiência prática e repertório de mundo real permitem que você analise pistas e objetos sob uma ótica funcional, identificando utilidades, origens e conexões operacionais que outros deixariam passar. Análise de Vestígios: Ao examinar uma pista física, ferramenta, documento ou vestígio em uma Cena de Investigação, você pode gastar 1 SAN para extrair um detalhe prático adicional (como origem de fabricação, tempo de desgaste, técnica utilizada ou método de adulteração) sem consumir tempo extra da cena. Dedução Operacional: Sempre que um teste de investigação envolver entender a funcionalidade ou a aplicação de um objeto encontrado na cena de crime, você recebe +2 no teste."
+    "efeito": "Sua experiência prática e repertório de mundo real permitem que você analise pistas e objetos sob uma ótica funcional, identificando utilidades, origens e conexões operacionais que outros deixariam passar.\nAnálise de Vestígios: Ao examinar uma pista física, ferramenta, documento ou vestígio em uma Cena de Investigação, você pode gastar 1 SAN para extrair um detalhe prático adicional (como origem de fabricação, tempo de desgaste, técnica utilizada ou método de adulteração) sem consumir tempo extra da cena.\nDedução Operacional: Sempre que um teste de investigação envolver entender a funcionalidade ou a aplicação de um objeto encontrado na cena de crime, você recebe +2 no teste."
   },
   {
     "nome": "Leitor Contumaz",
@@ -493,7 +493,7 @@
     "prereq": "Intelecto 2",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "A leitura para você é um hábito automático e otimizado, permitindo extrair o máximo de conhecimento em tempo recorde. Absorção Total: Ao realizar a Ação de Interlúdio Ler, você não rola o dado de bônus: você obtém automaticamente o valor máximo possível para o bônus, podendo aplicá-lo em testes de qualquer perícia. Leitura Passiva: O ato de ler é tão natural que a ação Ler não consome a sua Ação de Interlúdio da fase de descanso (você pode realizá-la sem abrir mão das suas outras atividades de interlúdio)."
+    "efeito": "A leitura para você é um hábito automático e otimizado, permitindo extrair o máximo de conhecimento em tempo recorde.\nAbsorção Total: Ao realizar a Ação de Interlúdio Ler, você não rola o dado de bônus: você obtém automaticamente o valor máximo possível para o bônus, podendo aplicá-lo em testes de qualquer perícia.\nLeitura Passiva: O ato de ler é tão natural que a ação Ler não consome a sua Ação de Interlúdio da fase de descanso (você pode realizá-la sem abrir mão das suas outras atividades de interlúdio)."
   },
   {
     "nome": "Rato de Biblioteca",
@@ -501,31 +501,31 @@
     "prereq": "Intelecto 2",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você possui um método de pesquisa hiperfocado para localizar informações relevantes em acervos, arquivos e bibliotecas em tempo recorde. Pesquisa Tática: Quando estiver em um ambiente com abundância de livros, documentos ou arquivos (como uma biblioteca, cartório, escritório, livraria ou antiquário), você pode gastar 1 Rodada (em cena de ação/investigação) ou alguns minutos e 1 SAN para obter imediatamente os benefícios de uma Ação de Interlúdio à sua escolha entre Ler ou Revisar Caso. Restrição: Esta habilidade só pode ser utilizada uma única vez por cena."
+    "efeito": "Você possui um método de pesquisa hiperfocado para localizar informações relevantes em acervos, arquivos e bibliotecas em tempo recorde.\nPesquisa Tática: Quando estiver em um ambiente com abundância de livros, documentos ou arquivos (como uma biblioteca, cartório, escritório, livraria e antiquário), você pode gastar 1 Rodada (em cena de ação/investigação) e 1 SAN para obter imediatamente os benefícios de uma Ação de Interlúdio à sua escolha entre Ler ou Revisar Caso.\nRestrição: Esta habilidade só pode ser utilizada uma única vez por cena."
   },
   {
     "nome": "Soluções Improvisadas",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Percepção",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua rapidez de raciocínio e adaptabilidade sob estresse permitem encontrar saídas criativas quando um plano inicial falha ou surge um imprevisto. Reavaliação Rápida: Logo após realizar um teste de perícia e ver o resultado, você pode gastar 1 SAN para rolar novamente 1 dos dados utilizados naquele teste. Você escolhe e mantém o melhor resultado entre as duas rolagens. Restrição: Esta habilidade só pode ser utilizada uma única vez no mesmo teste."
+    "efeito": "Sua rapidez de raciocínio e adaptabilidade sob estresse permitem encontrar saídas criativas quando um plano inicial falha ou surge um imprevisto.\nReavaliação Rápida: Logo após realizar um teste de perícia e ver o resultado, você pode gastar 1 SAN para rolar novamente 1 dos dados utilizados naquele teste. Você escolhe e mantém o melhor resultado entre as duas rolagens.\nRestrição: Esta habilidade só pode ser utilizada uma única vez no mesmo teste."
   },
   {
     "nome": "Mascate",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, treinamento em Tecnologia ou Mecânica",
+    "prereq": "Intelecto 2, treinamento em Mecânica",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você aprendeu um ofício prático e desenvolveu métodos de logística para carregar o necessário e improvisar ferramentas sob medida. Carga Otimizada: Sua Capacidade de Carga aumenta em +2 Espaços (ou slots de inventário). Improvisação Eficiente: Ao criar ou improvisar um item ou utilitário sem os materiais ideais, a Dificuldade (DT) do teste de criação é reduzida em -5 (ou você ignora totalmente a penalidade por usar ferramentas improvisadas)."
+    "efeito": "Você aprendeu um ofício prático e desenvolveu métodos de logística para carregar o necessário e improvisar ferramentas sob medida.\nCarga Otimizada: Sua Capacidade de Carga aumenta em +2 Espaços.\nImprovisação Eficiente: Ao criar ou improvisar um item ou utilitário sem os materiais ideais, a dificuldade do teste de criação é reduzida em -2."
   },
   {
     "nome": "Fabricação Própria",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
+    "prereq": "Intelecto 2, Treinado em Mecânica",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você aperfeiçoou suas técnicas manuais e logística de oficina, permitindo montar, calibrar e produzir equipamentos essenciais em metade do tempo. Produção Acelerada: Você reduz pela metade o tempo necessário para fabricar itens mundanos (não modificados e não paranormais). Eficiência de Interlúdio/Manutenção: Ao utilizar uma Ação de Manutenção/Interlúdio para fabricação: Consumíveis (munições, explosivos, insumos): Você fabrica o dobro da quantidade padrão (ou 2 unidades do consumível) em uma única ação. Equipamentos Gerais (armas, proteções, ferramentas): Requer apenas 1 Ação de Manutenção para ser concluído (em vez de múltiplas ações/turnos). Restrição: Esta habilidade não se aplica a itens paranormais nem a equipamentos que recebam modificações complexas."
+    "efeito": "Você aperfeiçoou suas técnicas manuais e logística de oficina, permitindo montar, calibrar e produzir equipamentos essenciais em metade do tempo.\nEficiência de Interlúdio/Manutenção: Ao utilizar uma Ação de Interlúdio para fabricação:\nConsumíveis (munições, explosivos, insumos): Seus insumos valem o dobro para a fabricação de consumíveis.\nEquipamentos Gerais (armas, proteções, ferramentas): Você pode escolher uma modificação pro equipamento sem gastar insumos ou dificultar o teste, mas ela recebe a propriedade instável."
   },
   {
     "nome": "Análise Conturbada",
@@ -533,7 +533,7 @@
     "prereq": "Intelecto 2 ou Presença 2",
     "custo": "1 SAN",
     "alcance": "Curto (9m)",
-    "efeito": "Suas análises carregam uma carga mórbida que, embora desconfortável, força a mente do grupo a enxergar conexões sombrias que passariam despercebidas. Dedução Incisiva: Sempre que você realizar a ação de Compartilhar (informações/pistas) ou Recapitular em uma Cena de Investigação, você pode gastar 1 SAN para injetar teorias e hipóteses perturbadoras na discussão. Paranoia Produtiva: Os aliados voluntários que derem ouvidos à sua análise sofrem 1 de dano de Sanidade (SAN). Em contrapartida, a ação de Compartilhar ou Recapitular concede a você e a esses aliados um bônus de +2 em todos os testes realizados para avançar na investigação ou superar etapas do Desafio de Acesso até o fim da cena."
+    "efeito": "Suas análises carregam uma carga mórbida que, embora desconfortável, força a mente do grupo a enxergar conexões sombrias que passariam despercebidas.\nDedução Incisiva: Sempre que você realizar a ação de Compartilhar ou Recapitular em uma Cena de Investigação, você pode gastar 1 SAN para injetar teorias e hipóteses perturbadoras na discussão.\nParanoia Produtiva: Os aliados voluntários que derem ouvidos à sua análise sofrem 1 de dano de Sanidade (SAN). Em contrapartida, a ação de Compartilhar ou Recapitular concede a você e a esses aliados um bônus de +2 em todos os testes realizados para avançar na investigação ou superar etapas de Desafio de Acesso até o fim da cena."
   },
   {
     "nome": "Saudosista Hi-Tech",
@@ -541,15 +541,15 @@
     "prereq": "Intelecto 2, treinado em Tecnologia",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Seu conhecimento de hardware analógico e computação retrô permite reparar circuitos defasados e criar pontes de conexão incomuns entre velhas e novas tecnologias. Hardware Retrô & Conserto: Você recebe +2 em testes de Tecnologia para operar, invadir ou manipular dispositivos legados (anteriores aos anos 2000), bem como para consertar qualquer item tecnológico. Gambiarra Analógica: Ao integrar aparelhos retrô em sistemas modernos, a sua abordagem não convencional confunde defesas digitais automáticas. Na primeira rodada de uma Cena de Hacking ou invasão digital, você recebe 1 Ação de Movimento extra."
+    "efeito": "Seu conhecimento de hardware analógico e computação retrô permite reparar circuitos defasados e criar pontes de conexão incomuns entre velhas e novas tecnologias.\nHardware Retrô & Conserto: Você recebe +2 em testes de Tecnologia para operar, invadir ou manipular dispositivos legados (anteriores aos anos 2000), bem como para consertar qualquer item tecnológico.\nGambiarra Analógica: Ao integrar aparelhos retrô em sistemas modernos, a sua abordagem não convencional confunde defesas digitais automáticas. Na primeira rodada de um Desafio de Hacking, você recebe 1 Ação de Movimento extra em combate ou o dobro de tempo para resolver."
   },
   {
     "nome": "Treinado nas Telas",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Tecnologia",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "O tempo dedicado a jogos eletrônicos e ao processamento de estímulos visuais em alta velocidade aprimorou a sua coordenação motora e o seu tempo de reação. Reflexos Rápidos: Ao realizar um teste de Iniciativa ou de Reflexos, você pode gastar 1 SAN para reagir instintivamente à ameaça, recebendo +2 no teste."
+    "efeito": "O tempo dedicado a jogos eletrônicos e ao processamento de estímulos visuais em alta velocidade aprimorou a sua coordenação motora e o seu tempo de reação.\nReflexos Rápidos: Ao realizar um teste de Iniciativa ou de Reflexos, você pode gastar 1 SAN para reagir instintivamente à ameaça, recebendo +2 no teste."
   },
   {
     "nome": "Meus Bebês",
@@ -557,7 +557,7 @@
     "prereq": "Treinado em Mecânica",
     "custo": null,
     "alcance": null,
-    "efeito": "Se quer um trabalho bem feito, faça você mesmo. Você recebe um bônus de +2 em testes de Mecânica. Além disso, a sua expertise técnica permite que você leve para o campo o seu próprio arsenal personalizado: você começa a missão com 1 explosivo autoral gratuito (que não conta para o seu limite de itens de inventário e possui a categoria reduzida em 1, com o mínimo 0). O número de explosivos autorais com que você começa a missão aumenta em +1 para cada outra habilidade desta trilha que você adquirir. Por fim, você é capaz de produzir novos explosivos autorais durante cenas de interlúdio utilizando as regras de Fabricação em Campo."
+    "efeito": "Se quer um trabalho bem feito, faça você mesmo. Você recebe um bônus de +2 em testes de Mecânica. Além disso, a sua expertise técnica permite que você leve para o campo o seu próprio arsenal personalizado: você começa a missão com 1 explosivo gratuito (que não conta para o seu limite de itens de inventário)."
   },
   {
     "nome": "Ser Experimentado",
@@ -565,7 +565,7 @@
     "prereq": "Treinado em Ocultismo",
     "custo": "Nenhum (Exige uma ação completa e a execução diária de um experimento cruel com o próprio corpo)",
     "alcance": "Pessoal",
-    "efeito": "Você submete sua própria carne a processos drásticos e dolorosos de hibridização paranormal, tornando-se uma verdadeira cobaia do Outro Lado. Você recebe um bônus de +2 em Ocultismo, mas a degradação social e o comportamento errático impõem uma penalidade permanente de -2 dados de desvantagem em testes de Diplomacia, Enganação e Intuição. Uma vez por dia, você precisa gastar uma ação completa para realizar experimentos cruéis com o seu corpo (injetar sangue humano para Sangue, inalar cinzas de mortos para Morte, ingerir ouro puro para Conhecimento, ou se eletrocutar para Energia). Se realizar o experimento diário, você recupera 1d8+1 PV e, até o fim do dia, recebe os efeitos descritos a seguir, conforme o elemento escolhido. Caso contrário, você sofre no dia efeitos similares às condições de fome e sede. Só é possível fazer um experimento por dia. Por fim, se adquirir afinidade com um elemento no decorrer da campanha, deverá obrigatoriamente escolher o mesmo elemento selecionado aqui. SANGUE: Você consome carne e sangue maculado. Seus músculos crescem com velocidade sobrenatural e a adrenalina consome suas veias: você passa a ser considerado de tamanho Grande (+2 em manobras de combate e -2 em testes de Furtividade), soma sua Força em testes baseados nesse atributo e passa a usar Força, em vez de Presença, para calcular sua Sanidade máxima (SAN). MORTE: Você inala as cinzas de um passado esquecido, fazendo sua pele acinzentar e seus olhos escurecerem. Você recebe 2d6 PV temporários, ganha uma ação padrão adicional por cena, soma seu Vigor em testes baseados nesse atributo e passa a usar Vigor, em vez de Presença, para calcular sua Sanidade máxima (SAN). CONHECIMENTO: Você absorve textos incompreensíveis, forçando sua mente a assimilar saberes proibidos através de um esforço torturante. Escolha duas perícias: você é considerado treinado nelas, soma seu Intelecto em testes baseados nesse atributo e passa a usar Intelecto, em vez de Presença, para calcular sua Sanidade máxima (SAN). ENERGIA: Você injeta reagentes químicos letais e recebe choques para se manter consciente, acelerando a química do seu corpo. Você pode, uma vez por rodada, sacar um item como ação livre (efeito cumulativo com bandoleiras), todos os seus deslocamentos aumentam em 6m, soma sua Agilidade em testes baseados nesse atributo e passa a usar Agilidade, em vez de Presença, para calcular sua Sanidade máxima (SAN)."
+    "efeito": "Você submete sua própria carne a processos drásticos e dolorosos de hibridização paranormal, tornando-se uma verdadeira cobaia do Outro Lado. Você recebe um bônus de +2 em Ocultismo, mas a degradação social e o comportamento errático impõem uma penalidade permanente de 2 Desvantagem em testes de Diplomacia, Enganação e Intuição. Uma vez por dia, você precisa gastar uma ação completa para realizar experimentos cruéis com o seu corpo (injetar sangue humano para Sangue, inalar cinzas de mortos para Morte, ingerir ouro puro para Conhecimento, ou se eletrocutar para Energia). Se realizar o experimento diário, você recupera 1d4+1 PV e, até o fim do dia, recebe os efeitos descritos a seguir, conforme o elemento escolhido. Caso contrário, você sofre no dia efeitos similares às condições de fome e sede. Só é possível fazer um experimento por dia. Por fim, se adquirir afinidade com um elemento no decorrer da campanha, deverá obrigatoriamente escolher o mesmo elemento selecionado aqui.\n🩸 SANGUE: Você consome carne e sangue maculado. Seus músculos crescem com velocidade sobrenatural e a adrenalina consome suas veias: você passa a ser considerado de tamanho Grande (+2 em manobras de combate e –2 em testes de Furtividade), soma sua Força em testes baseados nesse atributo e passa a usar Força, em vez de Presença, para calcular sua Sanidade máxima (SAN).\n💀 MORTE: Você inala as cinzas de um passado esquecido, fazendo sua pele acinzentar e seus olhos escurecerem. Você recebe 2d6 PV temporários, ganha uma ação padrão adicional por cena, soma seu Vigor em testes baseados nesse atributo e passa a usar Vigor, em vez de Presença, para calcular sua Sanidade máxima (SAN).\n👁 CONHECIMENTO: Você absorve textos incompreensíveis, forçando sua mente a assimilar saberes proibidos através de um esforço torturante. Escolha duas perícias: você é considerado treinado nelas, soma seu Intelecto em testes baseados nesse atributo e passa a usar Intelecto, em vez de Presença, para calcular sua Sanidade máxima (SAN).\n⚡ ENERGIA: Você injeta reagentes químicos letais e recebe choques para se manter consciente, acelerando a química do seu corpo. Você pode, uma vez por rodada, sacar um item como ação livre, todos os seus deslocamentos aumentam em 6m, soma sua Agilidade em testes baseados nesse atributo e passa a usar Agilidade, em vez de Presença, para calcular sua Sanidade máxima (SAN)."
   },
   {
     "nome": "Escolhido pelo Outro Lado",
@@ -573,30 +573,31 @@
     "prereq": "Treinado em Ocultismo",
     "custo": null,
     "alcance": "Pessoal",
-    "efeito": "Você teve uma experiência traumática de contato direto e foi marcado pelo Outro Lado, absorvendo os fundamentos para dobrar a realidade. Despertar Arcano: Você aprende imediatamente 2 Rituais de 1º Círculo à sua escolha.Receptáculo Expansivo: Seu Limite de Rituais Conhecidos aumenta em +2 acima do seu valor de Intelecto." },
+    "efeito": "Você teve uma experiência traumática de contato direto e foi marcado pelo Outro Lado, absorvendo os fundamentos para dobrar a realidade.\nDespertar Arcano: Você aprende imediatamente 2 Rituais de 1º Círculo à sua escolha.\nReceptáculo Expansivo: Seu Limite de Rituais Conhecidos aumenta em +2 acima do seu valor de Intelecto."
+  },
   {
     "nome": "Criar Selo",
     "classificacao": "Tier I",
-    "prereq": "Nenhum",
+    "prereq": "Presença 2, Treinado em Ocultismo",
     "custo": "Custo em SAN do ritual",
     "alcance": "Toque",
-    "efeito": "Você consegue armazenar a matriz de um ritual conhecido em um suporte físico para uso posterior. Fabricação no Interlúdio: Durante uma Cena de Interlúdio, você pode gastar o custo normal em SAN de um ritual que você conheça para criar um selo contendo aquele ritual. Ativação por Qualquer Um: Qualquer agente segurando o selo pode destruí-lo com uma Ação Padrão para ativar o ritual armazenado sem gastar SAN adicional. Limite de Selos: Você pode manter um número máximo de selos criados ao mesmo tempo igual ao seu atributo de Presença (mínimo 1)."
+    "efeito": "Você consegue armazenar a matriz de um ritual conhecido em um suporte físico para uso posterior.\nFabricação no Interlúdio: Durante uma Cena de Interlúdio, você pode gastar o custo normal em SAN de um ritual que você conheça para criar um selo contendo aquele ritual.\nAtivação por Qualquer Um: Qualquer agente segurando o selo pode destruí-lo com uma Ação Padrão para ativar o ritual armazenado sem gastar SAN adicional.\nLimite de Selos: Você pode manter um número máximo de selos criados ao mesmo tempo igual ao seu atributo de Presença (mínimo 1)."
   },
   {
     "nome": "Envolto em Mistério",
     "classificacao": "Tier I",
-    "prereq": "Presença 2",
-    "custo": "Nenhum (ou 1 SAN)",
+    "prereq": "Presença 2, Treinado em Enganação ou Intimidação",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua postura assombrosa e aura enigmática causam fascínio e temor em mentes desavisadas. Aura Perturbadora: Você recebe +2 em testes de Enganação e Intimidação contra pessoas leigas ou não treinadas em Ocultismo. Influência Impositora: Gastando 1 SAN, você pode usar seu teste de Ocultismo no lugar de Enganação ou Intimidação ao tentar persuadir, manipular ou amedrontar alvos sem conhecimento paranormal."
+    "efeito": "Sua postura assombrosa e aura enigmática causam fascínio e temor em mentes desavisadas.\nAura Perturbadora: Você recebe +2 em testes de Enganação e Intimidação contra pessoas leigas ou não treinadas em Ocultismo.\nInfluência Impositora: Gastando 1 SAN, você pode usar seu teste de Ocultismo no lugar de Enganação ou Intimidação ao tentar persuadir, manipular ou amedrontar alvos sem conhecimento paranormal."
   },
   {
     "nome": "Especialista em Elemento",
     "classificacao": "Tier I",
-    "prereq": "Presença 2, Ocultismo",
+    "prereq": "Presença 2, Treinado em Ocultismo",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você se afina profundamente com uma das manifestações do Outro Lado. Afinidade Elemental: Escolha um elemento paranormal (Conhecimento, Energia, Morte ou Sangue). A DT para resistir aos rituais que você conjura desse elemento aumenta em +2."
+    "efeito": "Você se afina profundamente com uma das manifestações do Outro Lado.\nAfinidade Elemental: Escolha um elemento paranormal (Conhecimento, Energia, Morte ou Sangue). A DT para resistir aos rituais que você conjura desse elemento aumenta em +2."
   },
   {
     "nome": "Ferramentas Paranormais",
@@ -604,79 +605,79 @@
     "prereq": "Intelecto 2, Ocultismo",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você domina a operação e otimização de dispositivos tecnológicos e canalizadores paranormais. Ativação Eficiente: Você pode ativar o efeito de ferramentas e gadgets paranormais sem pagar seu custo em SAN. Operação Tática: Você recebe +2 em testes de Ocultismo ou Tecnologia para identificar, reparar ou operar ferramentas paranormais."
+    "efeito": "Você domina a operação e otimização de dispositivos tecnológicos e canalizadores paranormais.\nAtivação Eficiente: Você pode ativar o efeito de ferramentas paranormais sem pagar seu custo em SAN.\nOperação Tática: Você recebe +2 em testes de Ocultismo, Tecnologia e Mecânica para identificar, reparar ou operar ferramentas paranormais."
   },
   {
     "nome": "Guiado pelo Paranormal",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Ocultismo",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "O Outro Lado sussurra pistas para sua mente, guiando sua busca no ambiente. Ação Extra de Busca: Gastando 1 SAN, você pode realizar uma ação de Procurar adicional na mesma rodada ou cena. Intuição Paranormal: Você pode usar a perícia Ocultismo no lugar de Procurar ao examinar locais. Se a pista ou objeto buscado tiver origem paranormal, você recebe +2 no teste."
+    "efeito": "O Outro Lado sussurra pistas para sua mente, guiando sua busca no ambiente.\nAção Extra de Busca: Gastando 1 SAN, você pode realizar uma ação de Procurar adicional na mesma rodada, uma vez por cena.\nIntuição Paranormal: Você pode usar a perícia Ocultismo no lugar de Procurar ao examinar locais. Se a pista ou objeto buscado tiver origem paranormal, você recebe +2 no teste."
   },
   {
     "nome": "Identificação Paranormal",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Ocultismo",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você possui estudos teóricos e práticos para reconhecer manifestações do Outro Lado sem depender apenas da sorte. Análise Mística: Você recebe +2 em testes de Ocultismo para identificar criaturas, objetos, símbolos ou rituais paranormais."
+    "efeito": "Você possui estudos teóricos e práticos para reconhecer manifestações do Outro Lado sem depender apenas da sorte.\nAnálise Mística: Você recebe +2 em testes de Ocultismo para identificar criaturas, objetos, símbolos ou rituais paranormais."
   },
   {
     "nome": "Improvisar Componentes",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Ocultismo",
-    "custo": "1 SAN (no improviso rápido)",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você consegue usar recursos do ambiente ou materiais comuns para substituir componentes ritualísticos específicos. Confecção em Campo: Durante uma Cena de Interlúdio, você pode gastar 1 Insumo de Campo para fabricar componentes ritualísticos de um elemento à sua escolha. Improviso de Urgência: Em combate ou exploração, você pode gastar uma Ação Completa e 1 SAN para realizar um teste de Procurar (DT 7). Se passar, encontra ou improvisa objetos do ambiente que funcionam como componentes de um elemento à sua escolha até o fim da cena."
+    "efeito": "Você consegue usar recursos do ambiente ou materiais comuns para substituir componentes ritualísticos específicos.\nConfecção em Campo: Durante uma Cena de Interlúdio, você pode gastar 1 Insumo de Campo para fabricar componentes ritualísticos de um elemento à sua escolha.\nImproviso de Urgência: Em combate ou exploração, você pode gastar uma Ação Completa e 1 SAN para realizar um teste de Procurar (DT 7). Se passar, encontra ou improvisa objetos do ambiente que funcionam como componentes de um elemento à sua escolha até o fim da cena."
   },
   {
     "nome": "Intuição Paranormal",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Ocultismo",
-    "custo": "1 SAN (para orientação rápida)",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
+    "custo": "1 SAN",
     "alcance": "Curto",
-    "efeito": "Você utiliza sua conexão mística para orientar as ações dos seus aliados. Sintonia de Campo: Sempre que você realiza a ação de Prestar Ajuda para um aliado em testes de Ocultismo ou testes baseados em Intelecto, o aliado recebe uma Vantagem adicional no teste."
+    "efeito": "Você utiliza sua conexão mística para orientar as ações dos seus aliados.\nSintonia de Campo: Sempre que você realiza a ação de Prestar Ajuda para um aliado em testes de Ocultismo, o aliado recebe uma Vantagem adicional no teste."
   },
   {
     "nome": "Ritual Potente",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2",
-    "custo": "Nenhum (passivo)",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Sua precisão teórica e compreensão mística amplificam os efeitos dos seus rituais. Potencialização Mística: Você soma o valor do seu atributo Intelecto às rolagens de dano ou aos efeitos de cura de qualquer ritual que você conjurar."
+    "efeito": "Sua precisão teórica e compreensão mística amplificam os efeitos dos seus rituais.\nPotencialização Mística: Você soma o valor do seu atributo Intelecto às rolagens de dano ou aos efeitos de cura de qualquer ritual que você conjurar."
   },
   {
     "nome": "Ritual Predileto",
     "classificacao": "Tier I",
-    "prereq": "Presença 2, Ocultismo",
-    "custo": "Nenhum (passivo)",
+    "prereq": "Presença 2, Treinado em Ocultismo",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Você domina a estrutura de uma manifestação mística específica, executando-a com facilidade e menor desgaste. Invocação Fluida: Escolha um ritual que você conhece. O custo para conjurar esse ritual é reduzido em 1 SAN. Essa redução acumula com outras fontes (como Mestre em Elemento), mas não pode reduzir o custo final para menos de 1 SAN. Aprofundamento Místico: Você pode selecionar esta habilidade mais de uma vez, mas deve obrigatoriamente escolher o mesmo ritual. A cada nova escolha para o seu Ritual Predileto, o custo de suas versões aprimoradas ou de círculos superiores é reduzido em -1 SAN adicional (mínimo de 1 SAN) ou a DT para resistir a ele aumenta em +2."
+    "efeito": "Você domina a estrutura de uma manifestação mística específica, executando-a com facilidade e menor desgaste.\nInvocação Fluida: Escolha um ritual que você conhece. O custo para conjurar esse ritual é reduzido em 1 SAN. Essa redução se acumula com outras fontes (como Mestre em Elemento), mas não pode reduzir o custo final para menos de 1 SAN.\nAprofundamento Místico: Você pode selecionar esta habilidade mais de uma vez para diferentes rituais."
   },
   {
     "nome": "Tatuagem Ritualística",
     "classificacao": "Tier I",
-    "prereq": "Presença 2, Ocultismo",
-    "custo": "Nenhum (passivo)",
+    "prereq": "Presença 2, Treinado em Ocultismo",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Símbolos e marcas místicas traçados permanentemente na sua pele facilitam a canalização do Paranormal para alterar ou proteger seu próprio corpo. Ancoragem Corporal: O custo para conjurar rituais com alcance pessoal e que tenham você como único alvo é reduzido em 1 SAN. Esta redução não pode diminuir o custo do ritual para menos de 1 SAN."
+    "efeito": "Símbolos e marcas místicas traçados permanentemente na sua pele facilitam a canalização do Paranormal para alterar ou proteger seu próprio corpo.\nAncoragem Corporal: O custo para conjurar rituais com alcance pessoal e que tenham você como único alvo é reduzido em 1 SAN. Esta redução não pode diminuir o custo do ritual para menos de 1 SAN."
   },
   {
     "nome": "Ampliar Ritual",
     "classificacao": "Tier I",
-    "prereq": "Presença 2, Ocultismo",
-    "custo": "+1 SAN (adicional ao custo do ritual)",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você consegue injetar uma carga adicional de energia paranormal para expandir o alcance ou a área de suas manifestações místicas. Aumento de Alcance: Ao conjurar um ritual, você pode pagar +1 SAN para aumentar seu alcance em um passo na seguinte progressão: Toque -> Curto -> Médio -> Longo -> Extremo. (Rituais de alcance Pessoal não têm seu alcance alterado). Expansão de Área: Alternativamente, você pode pagar +1 SAN ao conjurar um ritual de área para dobrar o seu tamanho (raio, cone, cubo ou explosão)."
+    "efeito": "Você consegue injetar uma carga adicional de energia paranormal para expandir o alcance ou a área de suas manifestações místicas.\nAumento de Alcance: Ao conjurar um ritual, você pode pagar +1 SAN para aumentar seu alcance em um passo na seguinte progressão: Toque → Curto → Médio → Longo → Extremo. (Rituais de alcance Pessoal não têm seu alcance alterado).\nExpansão de Área: Alternativamente, você pode pagar +1 SAN ao conjurar um ritual de área para dobrar o seu tamanho (raio, cone, cubo ou explosão)."
   },
   {
     "nome": "Poder do Flagelo",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2, Ocultismo",
-    "custo": "Varia (Substitui custo em SAN por PV)",
+    "prereq": "Vigor 2, Treinado em Ocultismo",
+    "custo": "Varia",
     "alcance": "Pessoal",
-    "efeito": "Você utiliza o próprio sangue e dor física como catalisadores místicos, poupando sua mente do desgaste do Paranormal. Sacrifício de Carne: Ao conjurar um ritual, você pode pagar parte ou a totalidade do seu custo em SAN sacrificando sua própria vida à taxa de 2 PV para cada 1 SAN substituído. Marcas da Invocação: O dano de PV sofrido por esta habilidade ignora qualquer resistência a dano e não pode ser curado durante a cena atual. Assim que a cena for encerrada, essa perda de vida pode ser recuperada por meios normais de cura."
+    "efeito": "Você utiliza o próprio sangue e dor física como catalisadores místicos, poupando sua mente do desgaste do Paranormal.\nSacrifício de Carne: Ao conjurar um ritual, você pode pagar parte ou a totalidade do seu custo em SAN sacrificando sua própria vida à taxa de 2 PV para cada 1 SAN substituído.\nMarcas da Invocação: O dano de PV sofrido por esta habilidade ignora qualquer resistência a dano e não pode ser curado durante a cena atual. Assim que a cena for encerrada, essa perda de vida pode ser recuperada por meios normais de cura."
   },
   {
     "nome": "Abraçar a Dor",
@@ -684,111 +685,111 @@
     "prereq": "Vigor 2 ou Presença 2, Ocultismo",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Seu corpo e mente calejados pela exposição ao Paranormal conseguem absorver e amortecer o impacto de manifestações místicas. Blindagem Mística: Como uma Reação ao sofrer dano ou ser alvo de um efeito de origem paranormal (rituais, habilidades de criaturas ou efeitos do Outro Lado), você pode gastar 1 SAN para receber +2 de Resistência a Dano (RD) contra aquela fonte específica até o final da rodada."
+    "efeito": "Seu corpo e mente calejados pela exposição ao Paranormal conseguem absorver e amortecer o impacto de manifestações místicas.\nBlindagem Mística: Como uma Reação ao sofrer dano ou ser alvo de um efeito de origem paranormal (rituais, habilidades de criaturas ou efeitos do Outro Lado), você pode gastar 1 SAN para receber +2 de Resistência a Dano (RD) contra aquela fonte específica até o final da rodada."
   },
   {
     "nome": "Lâmina Maldita",
     "classificacao": "Tier I",
-    "prereq": "Treinado em Ocultismo e Treinado em Luta ou Treinado em Pontaria",
+    "prereq": "Treinado em Ocultismo e Treinado em Luta ou Pontaria",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você canaliza a energia paranormal através da sua arma, unindo a prática de combate à teoria mística. Ataque Canalizado: Ao realizar testes de ataque com uma arma sob efeito do ritual Amaldiçoar Arma (independentemente de quem o tenha conjurado), você pode utilizar a perícia Ocultismo no lugar de Luta ou Pontaria. O atributo testado permanece sendo Força (para ataques corpo a corpo) ou Agilidade (para ataques à distância). Invocação Veloz: Ao conjurar Amaldiçoar Arma, você pode pagar +1 SAN adicional para reduzir em 1 turno o tempo total de conjuração."
+    "efeito": "Você canaliza a energia paranormal através da sua arma, unindo a prática de combate à teoria mística.\nAtaque Canalizado: Ao realizar testes de ataque com uma arma sob efeito de ritual, você pode utilizar a perícia Ocultismo no lugar de Luta ou Pontaria. O atributo testado permanece sendo Força (para ataques corpo a corpo) ou Agilidade (para ataques à distância).\nInvocação Veloz: Ao conjurar um ritual que tenha como alvo uma arma que você esteja empunhando, você pode pagar +1 SAN adicional para reduzir em 1 turno o tempo total de conjuração."
   },
   {
     "nome": "Deixe os Sussurros Guiarem",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Ocultismo",
-    "custo": "2 SAN",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você sintoniza sua mente com as vozes sutis do Outro Lado, permitindo que ecos e impressões paranormais guiem suas ações, escolhas e sentidos. Sintonia Paranormal: Ao gastar 2 SAN, você ativa a comunicação com os sussurros até o final da cena. Orientação Ampliada: Enquanto a habilidade estiver ativa, você recebe +2 em testes de perícia para: Procurar, Percepção e Intuição (análise de pistas, leitura de intenções, notar ameaças ou detalhes ocultos); Furtividade e Enganação (mover-se em silêncio guiado pelas sombras, criar distrações ou desviar a atenção); Desafios de Acesso e Perseguições (quaisquer testes de perícia exigidos para arrombar, hackear, encontrar atalhos, despistar ou alcançar um alvo). Preço da Distração: A sobreposição de vozes na sua mente exige foco absoluto. Enquanto o efeito estiver ativo, sempre que você falhar em qualquer teste de perícia ou desafio de acesso, sofre 1 de dano mental (SAN) imediato devido ao ruído e repuxo espiritual das entidades."
+    "efeito": "Você sintoniza sua mente com as vozes sutis do Outro Lado, permitindo que ecos e impressões paranormais guiem suas ações, escolhas e sentidos.\nSintonia Paranormal: Ao gastar 1 SAN, você ativa a comunicação com os sussurros até o final da cena.\nOrientação Ampliada: Enquanto a habilidade estiver ativa, você recebe +2 em testes de perícia para:\nProcurar, Percepção e Intuição (análise de pistas, leitura de intenções, notar ameaças ou detalhes ocultos).\nFurtividade e Enganação (mover-se em silêncio guiado pelas sombras, criar distrações ou desviar a atenção).\nDesafios de Acesso e Perseguições (quaisquer testes de perícia exigidos para arrombar, hackear, encontrar atalhos, despistar ou alcançar um alvo).\nPreço da Distração: A sobreposição de vozes na sua mente exige foco absoluto. Enquanto o efeito estiver ativo, sempre que você falhar em qualquer teste de perícia ou desafio de acesso, sofre 1 de dano mental (SAN) imediato devido ao ruído e repuxo espiritual das entidades."
   },
   {
     "nome": "Estalos Macabros",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Intelecto 2, Ocultismo",
+    "prereq": "Agilidade 2 ou Presença 2, Treinado em Ocultismo",
     "custo": "1 SAN",
     "alcance": "Curto",
-    "efeito": "Você utiliza pequenos componentes ou ecos místicos para provocar estalidos, distorções de som ou sombras efêmeras no ambiente, desviando a atenção de ameaças e alvos incautos. Distração Mística: Ao realizar um teste de perícia para distrair um guarda (Furtividade), fintar ou desorientar um oponente em combate (Enganação/Atrapalhar) ou criar uma rota falsa em perseguições e exploração, você pode gastar 1 SAN para utilizar a perícia Ocultismo no lugar da perícia original. Sobressalto Mântico: Se o alvo da distração for uma pessoa, animal ou criatura sem sensibilidade paranormal aguçada, você recebe +2 no teste de Ocultismo devido à estranheza e ao choque repentino do fenômeno."
+    "efeito": "Você utiliza pequenos componentes ou ecos místicos para provocar estalidos, distorções de som ou sombras efêmeras no ambiente, desviando a atenção de ameaças e alvos incautos.\nDistração Mística: Ao realizar um teste de perícia para distrair (Furtividade), fintar um oponente em combate (Enganação) ou criar uma rota falsa em perseguições e exploração, você pode gastar 1 SAN para utilizar a perícia Ocultismo no lugar da perícia original.\nSobressalto Mântico: Se o alvo da distração for uma pessoa, animal ou criatura sem sensibilidade paranormal aguçada, você recebe +2 no teste de Ocultismo devido à estranheza e ao choque repentino do fenômeno."
   },
   {
     "nome": "Minha Dor me Impulsiona",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2",
+    "prereq": "Vigor 2, Treinado em Fortitude",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você canaliza a dor e a descarga de adrenalina resultantes dos seus ferimentos para ultrapassar os limites do seu corpo em momentos críticos. Impulso de Sobrevivência: Ao realizar um teste de Atletismo, Acrobacia ou Furtividade (seja em perseguições, transposição de obstáculos, fuga ou movimentação tática), você pode gastar 1 SAN para receber +2 no teste. Condição do Sacrifício: Esta habilidade só pode ser ativada se você não estiver com os Pontos de Vida cheios (tendo sofrido pelo menos 5 de dano em PV). Aplicações Expandidas: Este bônus também se aplica a testes físicos exigidos durante Desafios de Acesso (escapar de armadilhas, forçar passagens trancadas) e para Manobras de Combate atreladas a Atletismo ou Acrobacia (como agarrar, derrubar ou esquivar de perigos do ambiente)."
+    "efeito": "Você canaliza a dor e a descarga de adrenalina resultantes dos seus ferimentos para ultrapassar os limites do seu corpo em momentos críticos.\nImpulso de Sobrevivência: Ao realizar um teste de Atletismo, Acrobacia ou Furtividade, você pode gastar 1 SAN para receber +2 no teste.\nCondição do Sacrifício: Esta habilidade só pode ser ativada se você não estiver com os Pontos de Vida cheios.\nAplicações Expandidas: Este bônus também se aplica a testes físicos exigidos durante Desafios de Acesso e para Manobras de Combate atreladas à Atletismo ou Acrobacia (como agarrar, derrubar ou esquivar de perigos do ambiente)."
   },
   {
     "nome": "Olhar Sinistro",
     "classificacao": "Tier I",
-    "prereq": "Presença 2, Ocultismo",
-    "custo": "Passivo (+1 SAN opcional)",
+    "prereq": "Presença 2, Treinado em Ocultismo",
+    "custo": "1 SAN",
     "alcance": "Curto",
-    "efeito": "O seu domínio sobre o Paranormal não vem de estudos acadêmicos rigorosos, mas da projeção bruta e assustadora da sua própria força de vontade. Vontade Impositiva: Você pode utilizar o atributo Presença no lugar de Intelecto para realizar testes de Ocultismo. Coação Paranormal: Você pode utilizar Ocultismo no lugar de Intimidação ou Diplomacia ao tentar coagir, interrogar testemunhas, extrair informações de suspeitos ou dobrar a vontade de alvos em cenas sociais e de investigação e você pode gastar 1 SAN para receber +2 nesse teste de Ocultismo."
+    "efeito": "O seu domínio sobre o Paranormal não vem de estudos acadêmicos rigorosos, mas da projeção brutal e assustadora da sua própria força de vontade.\nCoação Paranormal: Você pode utilizar Ocultismo no lugar de Intimidação ou Diplomacia ao tentar coagir, interrogar testemunhas, extrair informações de suspeitos ou dobrar a vontade de alvos em cenas sociais e de investigação e você pode gastar 1 SAN para receber +2 nesse teste de Ocultismo."
   },
   {
     "nome": "Revelação do Mal",
     "classificacao": "Tier I",
-    "prereq": "Religião",
-    "custo": "Passivo",
+    "prereq": "Intelecto 2, Treinado em Religião",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Discernimento Sagrado: Você pode utilizar a perícia Religião no lugar de Investigação ou Percepção para detectar, rastrear ou analisar pistas, presenças e profanações de origem paranormal."
+    "efeito": "Discernimento Sagrado: Você pode pagar 1 SAN para utilizar Religião ao invés de Procurar em ações de procurar pistas em Cenas de Investigação Você recebe +2 nesse teste de Religião."
   },
   {
     "nome": "Poder Não Desejado",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2 ou Presença 2, Ocultismo",
-    "custo": "1 SAN (Reação)",
+    "prereq": "Vigor 2, Treinado em Ocultismo",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Uma presença paranormal habita seu interior, reestruturando sua carne para garantir a sobrevivência do hospedeiro, mas tornando sua mente cada vez mais exposta e vulnerável. Regeneração Profana: Uma vez por rodada, ao sofrer dano físico, você pode gastar 1 SAN como Reação para que a entidade recompile seu corpo, recuperando 5 PV imediatamente. Erosão Mental: Cada utilização desta habilidade na mesma cena fragiliza sua sanidade. Para cada uso realizado, qualquer perda de Sanidade ou dano mental que você sofrer até o fim da cena aumenta em +1 (acumulativo)."
+    "efeito": "Uma presença paranormal habita seu interior, reestruturando sua carne para garantir a sobrevivência do hospedeiro, mas tornando sua mente cada vez mais exposta e vulnerável.\nRegeneração Profana: Uma vez por rodada, ao sofrer dano físico, você pode gastar 1 SAN como Reação para que a entidade recompile seu corpo, recuperando 5 PV imediatamente.\nErosão Mental: Cada utilização desta habilidade na mesma cena fragiliza sua sanidade. Para cada uso realizado, qualquer perda de Sanidade ou dano mental que você sofrer até o fim da cena aumenta em +1 (acumulativo)."
   },
   {
     "nome": "Explorador da Névoa",
     "classificacao": "Tier I",
-    "prereq": "Ocultismo",
-    "custo": "1 SAN (Ação de Movimento)",
+    "prereq": "Presença 2, Treinado em Ocultismo",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Seu hábito de transitar por locais assolados pela corrupção do Outro Lado permite que você sinta e aproveite as rachaduras na realidade. Sintonia com a Membrana: Com uma Ação de Movimento e gastando 1 SAN, você identifica imediatamente o estado da Membrana no ambiente (Estável, Danificada, Arruinada, etc.). Aproveitar a Fenda: Se a Membrana do local estiver Danificada ou Arruinada, a permeabilidade mística facilita suas invocações: o custo de todos os rituais que você conjurar até o fim da cena é reduzido em -1 SAN (mínimo de 1 SAN)."
+    "efeito": "Seu hábito de transitar por locais assolados pela corrupção do Outro Lado permite que você sinta e aproveite as rachaduras na realidade.\nSintonia com a Membrana: Com uma Ação de Movimento e gastando 1 SAN, você identifica imediatamente o estado da Membrana no ambiente (Estável, Danificada, Arruinada, etc.).\nAproveitar a Fenda: Se a Membrana do local estiver Danificada ou Arruinada, a permeabilidade mística facilita suas invocações: o custo de todos os rituais que você conjurar até o fim da cena é reduzido em -1 SAN (mínimo de 1 SAN)."
   },
   {
     "nome": "Ritual Intenso",
     "classificacao": "Tier I",
-    "prereq": "Presença 2, Ocultismo",
+    "prereq": "Presença 2, Treinado em Ocultismo",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua imposição espiritual e força de vontade intensificam diretamente os efeitos das suas manifestações arcanas. Potencialização Arcana: Sempre que você conjurar um ritual que cause dano ou recupere Pontos de Vida (PV), você soma o seu valor de Presença ao total de dano causado ou de vida recuperada."
+    "efeito": "Sua imposição espiritual e força de vontade intensificam diretamente os efeitos das suas manifestações arcanas.\nPotencialização Arcana: Sempre que você conjurar um ritual que cause dano ou recupere Pontos de Vida (PV), você soma o seu valor de Presença ao total de dano causado ou de vida recuperada."
   },
   {
     "nome": "Identificação Macabra",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Ocultismo ou Investigação",
-    "custo": "Passivo (+1 SAN opcional)",
+    "prereq": "Intelecto 2, Treinado em Ocultismo",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua familiaridade com a assinatura do Outro Lado torna a análise de artefatos e manifestações um processo rápido e intuitivo. Análise Lesta: Você pode analisar e identificar rituais em conjuração, símbolos ou itens amaldiçoados gastando uma Ação Padrão (em vez de uma ação completa ou tempo prolongado), sem sofrer penalidades de tempo. Intuição Arcana: Ao realizar um teste de Ocultismo ou Investigação para examinar e identificar as propriedades de um item amaldiçoado ou ritual, você pode gastar 1 SAN para receber +2 no teste."
+    "efeito": "Sua familiaridade com a assinatura do Outro Lado torna a análise de artefatos e manifestações um processo rápido e intuitivo.\nAnálise Lesta: Você pode analisar e identificar rituais em conjuração, símbolos ou itens amaldiçoados gastando uma Ação Padrão (em vez de uma ação completa ou tempo prolongado), sem sofrer penalidades de tempo.\nIntuição Arcana: Ao realizar um teste de Ocultismo para examinar e identificar as propriedades de um item amaldiçoado ou ritual, você pode gastar 1 SAN para receber +2 no teste."
   },
   {
     "nome": "Ser Escarificado",
     "classificacao": "Tier I",
     "prereq": "Treinado na perícia Ocultismo",
-    "custo": "Nenhum (Exige uma ação completa e a execução diária de escarificações ritualísticas na pele)",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Talvez seja a solidão, quem sabe a curiosidade ou o insuportável medo do silêncio. Comunicar-se com a Realidade parece muito mais complexo do que conversar com o incompreensível, levando você a se envolver com o Outro Lado em busca de uma conexão constante entre o seu corpo e uma entidade. Você recebe +2 em Ocultismo e sofre as consequências da corrupção, acumulando uma penalidade permanente de -2 dados de desvantagem em testes de Diplomacia, Enganação e Intuição. Uma vez por dia, você precisa eternizar símbolos em seu corpo através de escarificação ritualística (rasgar a pele com ossos humanos para Sangue, corroer com Lodo para Morte, inserir ouro com Sigilos para Conhecimento, ou queimar com eletricidade para Energia). Esse processo exige tempo, cuidado e deve ser repetido diariamente com uma ação completa. Se fizer isso, você recupera 1d4 pontos de Sanidade e, até o fim do dia, recebe os efeitos descritos a seguir, conforme o elemento escolhido. Caso contrário, você sofre no dia efeitos similares às condições de fome e sede. Só é possível fazer uma escarificação por dia. Por fim, se adquirir afinidade com um elemento, deverá obrigatoriamente escolher o mesmo elemento selecionado aqui. SANGUE: Então está decidido. Sua pele será a fundação da porta que você está construindo para o Sangue. Você rasga sua carne com formas agressivas e fluídas, aceitando a dor como preço pelo poder. Você passa a usar Força, em vez de Presença, para determinar a DT dos seus rituais. MORTE: Então está decidido. Sua pele será a fundação da porta que você está construindo para a Morte. Você eterniza os símbolos com formas e movimentos inconscientemente invertidos, usando uma tinta que mistura cinzas, vinho apodrecido e o lodo. Você passa a usar Vigor, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Vigor. CONHECIMENTO: Então está decidido. Sua pele será a fundação da porta que você está construindo para o Conhecimento. Cada Sigilo de Eloquência é posicionado com precisão milimétrica e formas matematicamente perfeitas. Você passa a usar Intelecto, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Intelecto. ENERGIA: Então está decidido. Sua pele será a fundação da porta que você está construindo para a Energia. Você marca sua pele de maneira desorganizada com mudanças bruscas e repentinas, usando queimaduras químicas, de ferro quente ou frio extremo. Você passa a usar Agilidade, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais, além de receber +1 ponto permanente em Agilidade."
+    "efeito": "Talvez seja a solidão, quem sabe a curiosidade ou o insuportável medo do silêncio. Comunicar-se com a Realidade parece muito mais complexo do que conversar com o incompreensível, levando você a se envolver com o Outro Lado em busca de uma conexão constante entre o seu corpo e uma entidade. Você recebe +2 em Ocultismo e sofre as consequências da corrupção, acumulando uma penalidade permanente de 2 Desvantagem em testes de Diplomacia, Enganação e Intuição. Uma vez por dia, você precisa eternizar símbolos em seu corpo através de escarificação ritualística (rasgar a pele com ossos humanos para Sangue, corroer com Lodo para Morte, inserir ouro com Sigilos para Conhecimento, ou queimar com eletricidade para Energia). Esse processo exige tempo, cuidado e deve ser repetido diariamente com uma ação completa. Se fizer isso, você recupera 1d4 pontos de Sanidade e, até o fim do dia, recebe os efeitos descritos a seguir, conforme o elemento escolhido. Caso contrário, você sofre no dia efeitos similares às condições de fome e sede. Só é possível fazer uma escarificação por dia. Por fim, se adquirir afinidade com um elemento, deverá obrigatoriamente escolher o mesmo elemento selecionado aqui.\n🩸 SANGUE: Então está decidido. Sua pele será a fundação da porta que você está construindo para o Sangue. Você rasga sua carne com formas agressivas e fluídas, aceitando a dor como preço pelo poder. Você passa a usar Força, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais.\n💀 MORTE: Então está decidido. Sua pele será a fundação da porta que você está construindo para a Morte. Você eterniza os símbolos com formas e movimentos inconscientemente invertidos, usando uma tinta que mistura cinzas, vinho apodrecido e o lodo. Você passa a usar Vigor, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais.\n👁 CONHECIMENTO: Então está decidido. Sua pele será a fundação da porta que você está construindo para o Conhecimento. Cada Sigilo de Eloquência é posicionado com precisão milimétrica e formas matematicamente perfeitas. Você passa a usar Intelecto, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais.\n⚡ ENERGIA: Então está decidido. Sua pele será a fundação da porta que você está construindo para a Energia. Você marca sua pele de maneira desorganizada com mudanças bruscas e repentinas, usando queimaduras químicas, de ferro quente ou frio extremo. Você passa a usar Agilidade, em vez de Presença, para determinar sua Sanidade máxima (SAN) e a DT dos seus rituais."
   },
   {
     "nome": "Acrobático",
     "classificacao": "Tier I",
-    "prereq": "Treinado em Acrobacia",
+    "prereq": "Agilidade 2, Treinado em Acrobacia",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu equilíbrio excepcional e flexibilidade corporal permitem que você se mova com fluidez e supere obstáculos físicos com facilidade. Agilidade Corporal: Você recebe +2 na perícia. Movimentação Fluida: Você ignora as penalidades de deslocamento impostas por terreno difícil e pode realizar investidas ou ações de movimento através dele sem sofrer redução de velocidade."
+    "efeito": "Seu equilíbrio excepcional e flexibilidade corporal permitem que você se mova com fluidez e supere obstáculos físicos com facilidade.\nAgilidade Corporal: Você recebe +2 na perícia.\nMovimentação Fluida: Você ignora as penalidades de deslocamento impostas por terreno difícil e pode realizar investidas ou ações de movimento através dele sem sofrer redução de velocidade."
   },
   {
     "nome": "Ás do Volante",
     "classificacao": "Tier I",
     "prereq": "Agilidade 2, Treinado em Pilotagem",
-    "custo": "Passivo / 1 SAN (Reação)",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua paixão por velocidade e ousadia ao volante permitem que você realize manobras extremas e proteja seu veículo em situações de perigo. O Domínio do Volante: Você recebe +2 em testes de Pilotagem. Manobra Evasiva: Uma vez por rodada, quando o veículo que você está pilotando for sofrer dano de um ataque ou efeito, você pode gastar 1 SAN como Reação para fazer um teste de Pilotagem (DT igual ao resultado do teste de ataque ou à DT do efeito). Se for bem-sucedido, o veículo ignora completamente aquele dano."
+    "efeito": "Sua paixão por velocidade e ousadia ao volante permitem que você realize manobras extremas e proteja seu veículo em situações de perigo.\nDomínio do Volante: Você recebe +2 em testes de Pilotagem.\nManobra Evasiva: Uma vez por rodada, quando o veículo que você está pilotando for sofrer dano de um ataque ou efeito, você pode gastar 1 SAN como Reação para fazer um teste de Pilotagem contra o ataque ou efeito. Se for bem-sucedido, o veículo ignora completamente aquele dano."
   },
   {
     "nome": "Atlético",
@@ -796,7 +797,7 @@
     "prereq": "Força 2, Treinado em Atletismo",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu preparo físico e treinamento árduo garantem um desempenho corporal superior em termos de força e mobilidade. Condicionamento Físico: Você recebe +2 em testes de Atletismo. Mobilidade Aprimorada: Seu deslocamento base aumenta em +3m."
+    "efeito": "Seu preparo físico e treinamento árduo garantem um desempenho corporal superior em termos de força e mobilidade.\nCondicionamento Físico: Você recebe +2 em testes de Atletismo.\nMobilidade Aprimorada: Seu deslocamento base aumenta em +3m."
   },
   {
     "nome": "Atraente",
@@ -804,7 +805,7 @@
     "prereq": "Presença 2, Treinado em Diplomacia",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua beleza física, postura e carisma natural chamam a atenção por onde você passa, facilitando suas interações sociais. Magnetismo Pessoal: Você recebe +2 em testes de Artes, Diplomacia, Enganação e Intimidação realizados contra pessoas que possam se sentir fisicamente atraídas por você."
+    "efeito": "Sua beleza física, postura e carisma natural chamam a atenção por onde você passa, facilitando suas interações sociais.\nMagnetismo Pessoal: Você recebe +2 em testes Diplomacia.\nAtração: Quando for bem-sucedido em um teste de Diplomacia para flertar, você pode pagar 1 de SAN para deixar o alvo trêmulo ou apaixonado, a escolha do mestre."
   },
   {
     "nome": "Dedos Ágeis",
@@ -812,7 +813,7 @@
     "prereq": "Agilidade 2, Treinado em Crime",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua motricidade fina e controle manual impecável permitem manipular fechos, bolsos e mecanismos em uma fração do tempo normal. Destreza Manual: Você recebe +2 em testes de Crime. Mãos Rápidas: Você reduz a categoria de tempo necessária para executar manobras de Crime: Arrombar: Pode ser realizado utilizando uma Ação Padrão. Furtar: Pode ser realizado como uma Ação Livre (uma vez por rodada). Sabotar: Pode ser realizado utilizando uma Ação Padrão. Especialista em Acessos: Em Desafios de Acesso ou testes estendidos baseados em Crime (como burlar painéis, adivinhar combinações mecânicas ou arrombar cofres complexos), você recebe +1 ação/tentativa extra por rodada sem consumir o tempo do grupo, ou reduz em 1 a quantidade total de sucessos exigidos para superar o obstáculo (mínimo de 1)."
+    "efeito": "Sua motricidade fina e controle manual impecável permitem manipular fechos, bolsos e mecanismos em uma fração do tempo normal.\nDestreza Manual: Você recebe +2 em testes de Crime.\nEspecialista em Acessos: Em Desafios de Acesso ou testes estendidos baseados em Crime, você recebe +1 tentativa extra por rodada sem consumir o tempo do grupo, ou reduz em 1 a quantidade total de sucessos exigidos para superar o obstáculo (mínimo de 1)."
   },
   {
     "nome": "Detector de Mentiras",
@@ -820,7 +821,7 @@
     "prereq": "Presença 2, Treinado em Intuição",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua capacidade de ler microexpressões, tom de voz e linguagem corporal permite identificar enganos e contradições com facilidade. Olho Clínico: Você recebe +2 em testes de Intuição. Leitura da Verdade: Outros seres sofrem uma penalidade de -5 em testes de Enganação quando tentam mentir diretamente para você. Além disso, você identifica automaticamente quando um alvo demonstra hesitação atípica ao responder a uma pergunta direta."
+    "efeito": "Sua capacidade de ler microexpressões, tom de voz e linguagem corporal permite identificar enganos e contradições com facilidade.\nOlho Clínico: Você recebe +2 em testes de Intuição.\nLeitura da Verdade: Outros seres sofrem uma penalidade de uma desvantagem em testes de enganação quando tentam mentir diretamente para você."
   },
   {
     "nome": "Especialista em Emergências",
@@ -828,15 +829,15 @@
     "prereq": "Intelecto 2, Treinado em Medicina",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu treinamento como socorrista de emergência permite estabilizar e tratar feridos com agilidade impecável sob a pressão do campo de batalha. Socorrista de Campo: Você recebe +2 em testes de Medicina. Primeiros Socorros Ágeis: Você pode aplicar cicatrizantes, medicamentos ou kits médicos utilizando uma Ação de Movimento (em vez de uma Ação Padrão). Saque Médico: Uma vez por rodada, você pode sacar um item médico ou insumo de cura como uma Ação Livre."
+    "efeito": "Seu treinamento como socorrista de emergência permite estabilizar e tratar feridos com agilidade impecável sob a pressão do campo de batalha.\nSocorrista de Campo: Você recebe +2 em testes de Medicina.\nPrimeiros Socorros Ágeis: Você pode aplicar cicatrizantes e medicamentos utilizando uma Ação de Movimento (em vez de uma Ação Padrão).\nSaque Médico: Uma vez por rodada, você pode sacar um item médico como uma Ação Livre."
   },
   {
     "nome": "Estigmado",
     "classificacao": "Tier I",
     "prereq": "Vigor 2, Treinado em Vontade",
-    "custo": "Passivo (Reação)",
+    "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "A dor física serve como uma âncora para a sua mente, usando a descarga de adrenalina do corpo para impedir que sua Sanidade se esfalace diante do terror. Ancoragem Física: Você recebe +2 em testes de Vontade. Transmutação da Dor: Sempre que for sofrer dano mental ou perda de Sanidade proveniente de efeitos de Medo, você pode optar por converter essa perda em perda de Pontos de Vida (PV) na proporção de 1 para 1 (por exemplo, convertendo 5 pontos de dano mental em 5 pontos de dano físico)."
+    "efeito": "A dor física serve como uma âncora para a sua mente, usando a descarga de adrenalina do corpo para impedir que sua Sanidade se esfalace diante do terror.\nAncoragem Física: Você recebe +2 em testes de Vontade.\nTransmutação da Dor: Uma vez por cena, quando for sofrer dano mental ou perda de Sanidade proveniente de efeitos de Medo, você pode optar por converter essa perda em perda de Pontos de Vida (PV) na proporção de 1 para 1 (por exemplo, convertendo 5 pontos de dano mental em 5 pontos de dano físico)."
   },
   {
     "nome": "Foco em Perícia",
@@ -844,15 +845,15 @@
     "prereq": "Treinado na perícia escolhida",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua dedicação obsessiva e estudo aprofundado nos pormenores de uma disciplina tornam você uma referência na área. Especialização Prática: Escolha uma perícia na qual você seja treinado (exceto Luta e Pontaria). Você recebe +2 em testes com a perícia escolhida. Versatilidade: Você pode escolher esta habilidade múltiplas vezes. Cada vez que a escolher, deve selecionar uma perícia diferente na qual seja treinado."
+    "efeito": "Sua dedicação obsessiva e estudo aprofundado nos pormenores de uma disciplina tornam você uma referência na área.\nEspecialização Prática: Escolha uma perícia na qual você seja treinado (exceto Luta e Pontaria). Você recebe +2 em testes com a perícia escolhida.\nVersatilidade: Você pode escolher esta habilidade múltiplas vezes. Cada vez que a escolher, deve selecionar uma perícia diferente na qual seja treinado."
   },
   {
     "nome": "Inventário Organizado",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Treinado em Investigação",
+    "prereq": "Intelecto 2, Treinado em Mecânica",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Você sabe como otimizar o espaço do seu equipamento, distribuindo o peso de forma racional e eliminando volumes desnecessários. Organização Eficiente: Você recebe +2 em testes de Investigação (para examinar, procurar ou organizar equipamentos). Capacidade Expandida: Você soma o seu valor de Intelecto ao limite total de espaços (slots) que pode carregar."
+    "efeito": "Você sabe como otimizar o espaço do seu equipamento, distribuindo o peso de forma racional e eliminando volumes desnecessários.\nOrganização Eficiente: Você recebe +2 em testes de Mecânica (para examinar, consertar ou organizar equipamentos).\nCapacidade Expandida: Você soma o seu valor de Intelecto ao limite total de espaços (slots) que pode carregar."
   },
   {
     "nome": "Informado",
@@ -860,15 +861,15 @@
     "prereq": "Intelecto 2, Treinado em Atualidades",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Você acompanha constantemente fóruns, jornais e redes de informação sobre o mundo ao seu redor, acumulando um vasto repertório de fatos, antecedentes e rumores. Repertório de Notícias: Você recebe +2 em testes de Atualidades. Conhecimento Geral: Você pode realizar testes de Atualidades no lugar de outras perícias para obter informações, dados históricos ou boatos sobre pessoas, locais e organizações (como substituto pontual para Ciências, Investigação ou Crime, mediante aprovação do mestre conforme o contexto do rumor)."
+    "efeito": "Você acompanha constantemente fóruns, jornais e redes de informação sobre o mundo ao seu redor, acumulando um vasto repertório de fatos, antecedentes e rumores.\nRepertório de Notícias: Você recebe +2 em testes de Atualidades.\nConhecimento Geral: Uma vez por cena, você pode realizar teste de Atualidades no lugar de outras perícias para obter informações, dados históricos ou boatos sobre pessoas, locais e organizações (como substituto pontual para Ciências, Investigação ou Crime, mediante aprovação do mestre conforme o contexto do rumor)."
   },
   {
     "nome": "Interrogador",
     "classificacao": "Tier I",
-    "prereq": "Força 2, Treinado em Intimidação",
+    "prereq": "Presença 2, Treinado em Intimidação",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Você sabe usar a imposição física e a ameaça velada para arrancar informações e forçar a cooperação de alvos sob pressão. Presença Ameaçadora: Você recebe +2 em testes de Intimidação. Coação Rápida: Você pode realizar testes de Intimidação para Coagir utilizando uma Ação Padrão (em vez de despender longos minutos de conversa), limitado a uma vez por cena contra o mesmo alvo."
+    "efeito": "Você sabe usar a imposição física e a ameaça velada para arrancar informações e forçar a cooperação de alvos sob pressão.\nPresença Ameaçadora: Você recebe +2 em testes de Intimidação.\nCoação Rápida: Você pode realizar testes de Intimidação para Coagir utilizando uma Ação de Movimento, limitado a uma vez por cena contra o mesmo alvo."
   },
   {
     "nome": "Mentiroso Nato",
@@ -876,7 +877,7 @@
     "prereq": "Presença 2, Treinado em Enganação",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua capacidade de manter a calma e sustentá-la sem piscar torna até as histórias mais absurdas surpreendentemente convincentes. Lábia Inabalável: Você recebe +2 em testes de Enganação. Cara de Pau: Você ignora as penalidades numéricas ou desvantagens impostas ao realizar testes de Enganação para contar mentiras altamente implausíveis, absurdas ou difíceis de acreditar."
+    "efeito": "Sua capacidade de manter a calma e sustentá-la sem piscar torna até as histórias mais absurdas surpreendentemente convincentes.\nLábia Inabalável: Você recebe +2 em testes de Enganação.\nCara de Pau: Você ignora as penalidades e desvantagens impostas ao realizar testes de Enganação para contra alvos descrentes."
   },
   {
     "nome": "Observador",
@@ -884,7 +885,7 @@
     "prereq": "Intelecto 2, Treinado em Procurar",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua atenção aos detalhes e mente analítica permitem notar pistas visuais no ambiente e processá-las com extrema rapidez. Olhar Atento: Você recebe +2 em testes de Procurar. Dedução Apurada: Você soma o seu valor de Intelecto em testes de Intuição para interpretar pistas, identificar detalhes ocultos e ler o comportamento de alvos."
+    "efeito": "Sua atenção aos detalhes e mente analítica permitem notar pistas visuais no ambiente e processá-las com extrema rapidez.\nOlhar Atento: Você recebe +2 em testes de Procurar.\nDedução Apurada: Você soma o seu valor de Intelecto em testes de Procurar para achar pistas e identificar detalhes ocultos."
   },
   {
     "nome": "Pai de Pet",
@@ -892,23 +893,23 @@
     "prereq": "Presença 2, Treinado em Adestramento",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu vínculo afetivo e dedicação ao cuidado de animais criaram uma forte conexão com um companheiro de estimação leal que o acompanha em suas missões. Empatia Animal: Você recebe +2 em testes de Adestramento. Companheiro Animal: Você possui um animal de estimação que atua como um Aliado. Ele concede +2 em duas perícias à sua escolha (exceto Luta e Pontaria, e desde que adequadas ao tipo de animal e aprovadas pelo Mestre)."
+    "efeito": "Seu vínculo afetivo e dedicação ao cuidado de animais criaram uma forte conexão com um companheiro de estimação leal que o acompanha em suas missões.\nEmpatia Animal: Você recebe +2 em testes de Adestramento.\nCompanheiro Animal: Você possui um animal de estimação que atua como um Aliado. Ele concede +2 em duas perícias à sua escolha (exceto Luta e Pontaria, e desde que adequadas ao tipo de animal e aprovadas pelo Mestre)."
   },
   {
     "nome": "Palavras de Devoção",
     "classificacao": "Tier I",
     "prereq": "Presença 2, Treinado em Religião",
-    "custo": "Passivo / 2 SAN (Ação Completa)",
+    "custo": "1 SAN",
     "alcance": "Curto",
-    "efeito": "A força de suas convicções e o domínio dos ritos sagrados permitem canalizar palavras de conforto que blindam a mente dos seus aliados contra o terror e o desespero. Doutrina e Fé: Você recebe +2 em testes de Religião. Oração Protetora: Uma vez por cena, você pode gastar 2 SAN e uma Ação Completa para conduzir uma oração para um número de aliados até o dobro da sua Presença. Até o fim da cena, todos os participantes afetados recebem Resistência a Dano Mental 5."
+    "efeito": "A força de suas convicções e o domínio dos ritos sagrados permitem canalizar palavras de conforto que blindam a mente dos seus aliados contra o terror e o desespero.\nDoutrina e Fé: Você recebe +2 em testes de Religião.\nOração Protetora: Uma vez por cena, você pode gastar 1 SAN e uma Ação Completa para conduzir uma oração para um número de aliados até o dobro da sua Presença. Até o fim da cena, todos os participantes afetados recebem Resistência a Dano Mental 2."
   },
   {
     "nome": "Pensamento Tático",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Treinado em Luta ou Pontaria",
+    "prereq": "Força 2 ou Agilidade 2, Treinado em Luta ou Pontaria",
     "custo": "Passivo",
-    "alcance": "Pessoal / Médio",
-    "efeito": "Sua mente analítica permite antecipar o posicionamento do inimigo e explorar a geometria do campo de batalha a seu favor. Visão Combativa: Ao escolher esta habilidade, selecione Luta ou Pontaria. Você recebe +2 em testes com a perícia escolhida. Análise de Terreno: Quando realizar uma análise de ambiente ou posicionamento antes de um confronto e for bem-sucedido em um teste da perícia escolhida, você e todos os seus aliados em alcance médio recebem 1 Ação de Movimento adicional na primeira rodada do combate naquele local (desde que o confronto ocorra até o fim do mesmo dia)."
+    "alcance": "Pessoal",
+    "efeito": "Sua mente analítica permite antecipar o posicionamento do inimigo e explorar a geometria do campo de batalha a seu favor.\nVisão Combativa: Ao escolher esta habilidade, selecione Luta ou Pontaria. Você recebe +2 em testes com a perícia escolhida.\nAnálise de Terreno: Quando realizar uma análise de ambiente ou posicionamento antes de um confronto e for bem-sucedido em um teste da perícia escolhida, você e todos os seus aliados em alcance médio recebem 1 Ação de Movimento adicional na primeira rodada do combate naquele local (desde que o confronto ocorra até o fim do mesmo dia)."
   },
   {
     "nome": "Personalidade Esotérica",
@@ -916,7 +917,7 @@
     "prereq": "Intelecto 2, Treinado em Ocultismo",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua mente é naturally fascinada e sintonizada com os mistérios arcanos, símbolos antigos e forças ocultas. Mente Mística: Você recebe +2 em testes de Ocultismo. Reserva Esotérica: Sua familiaridade com o sobrenatural expande seus limites mentais, aumentando em +2 a sua Sanidade máxima e permitindo identificar a presença de objetos amaldiçoados ou vestígios de rituais com um olhar rápido."
+    "efeito": "Sua mente é naturalmente fascinada e sintonizada com os mistérios arcanos, símbolos antigos e forças ocultas.\nMente Mística: Você recebe +2 em testes de Ocultismo.\nReserva Esotérica: Sua familiaridade com o sobrenatural expande seus limites mentais, aumentando em +2 a sua Sanidade máxima."
   },
   {
     "nome": "Persuasivo",
@@ -924,7 +925,7 @@
     "prereq": "Presença 2, Treinado em Diplomacia",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua lábia refinada e postura diplomática permitem convencer alvos e contornar resistências até mesmo diante de pedidos arriscados ou desfavoráveis. Lábia Diplomática: Você recebe +2 em testes de Diplomacia. Argumentação Convincente: Ao realizar testes de Diplomacia para persuadir alguém, qualquer penalidade aplicada por fazer solicitações custosas, arriscadas ou desfavoráveis para o alvo é reduzida em 5."
+    "efeito": "Sua lábia refinada e postura diplomática permitem convencer alvos e contornar resistências até mesmo diante de pedidos arriscados ou desfavoráveis.\nLábia Diplomática: Você recebe +2 em testes de Diplomacia.\nArgumentação Convincente: Ao realizar testes de Diplomacia para persuadir alguém, qualquer penalidade aplicada por fazer solicitações custosas, arriscadas ou desfavoráveis para o alvo é reduzida em 2."
   },
   {
     "nome": "Pesquisador Científico",
@@ -932,7 +933,7 @@
     "prereq": "Intelecto 2, Treinado em Ciências",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu rigor metodológico e amplo conhecimento acadêmico permitem analisar tanto o mundo natural quanto o inexplicável sob uma ótica estritamente racional e empírica. Rigor Acadêmico: Você recebe +2 em testes de Ciências. Análise Empírica: Você pode realizar testes de Ciências no lugar de Ocultismo para identificar a natureza, fraquezas ou comportamentos de criaturas sobrenaturais, e no lugar de Sobrevivência para identificar espécimes da fauna silvestre e animais."
+    "efeito": "Seu rigor metodológico e amplo conhecimento acadêmico permitem analisar tanto o mundo natural quanto o inexplicável sob uma ótica estritamente racional e empírica.\nRigor Acadêmico: Você recebe +2 em testes de Ciências.\nAnálise Empírica: Você pode realizar testes de Ciências no lugar de Ocultismo para identificar a natureza, fraquezas ou comportamentos de criaturas sobrenaturais, e no lugar de Sobrevivência para identificar espécimes da fauna silvestre e animais."
   },
   {
     "nome": "Proativo",
@@ -940,15 +941,15 @@
     "prereq": "Agilidade 2, Treinado em Iniciativa",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua prontidão extrema e capacidade de resposta instantânea permitem que você tome a frente da situação no primeiro sinal de ameaça. Prontidão de Ação: Você recebe +2 em testes de Iniciativa. Arrancada Proativa: Ao realizar um teste de Iniciativa, se pelo menos um dos dados do teste explodir (atingir o valor máximo natural impresso no dado), você recebe 1 Ação Padrão adicional no seu primeiro turno daquele confronto."
+    "efeito": "Sua prontidão extrema e capacidade de resposta instantânea permitem que você tome a frente da situação no primeiro sinal de ameaça.\nProntidão de Ação: Você recebe +2 em testes de Iniciativa.\nArrancada Proativa: Ao realizar um teste de Iniciativa em um combate por blocos, você pode escolher qual inimigo vai disputar a iniciativa, caso só tenha um, você recebe Vantagem nesse teste."
   },
   {
     "nome": "Racionalidade Inflexível",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 3, Treinado em Vontade",
+    "prereq": "Presença 2, Treinado em Vontade",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Suas convicções e visão de mundo são fundamentadas em rigor lógico e análise empírica, permitindo que sua mente processe o trauma e o terror sob uma ótica estritamente racional. Convicção Lógica: Você recebe +2 em testes de Vontade. Lógica Inabalável: Você pode utilizar o seu atributo Intelecto no lugar de Presença para realizar testes da perícia Vontade."
+    "efeito": "Suas convicções e visão de mundo são fundamentadas em rigor lógico e análise empírica, permitindo que sua mente processe o trauma e o terror sob uma ótica estritamente racional.\nConvicção Lógica: Você recebe +2 em testes de Vontade.\nLógica Inabalável: Uma vez por cena, ao receber dano mental, você recebe Resistência Mental igual a sua Presença."
   },
   {
     "nome": "Rato de Computador",
@@ -956,15 +957,15 @@
     "prereq": "Intelecto 2, Treinado em Tecnologia",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua familiaridade obsessiva com sistemas virtuais, hardwares e redes permite operar terminais, invadir bancos de dados e extrair informações em tempo recorde. Fluência Digital: Você recebe +2 em testes de Tecnologia. Invasão Acelerada: Você pode hackear painéis, operar sistemas eletrônicos ou extrair arquivos virtuais utilizando 1 Ação Completa durante cenas de combate ou ação direta (em vez de despender múltiplos turnos). Varredura Instantânea: Uma vez por cena de investigação, se tiver acesso a um computador, servidor ou rede local, você pode realizar um teste de Tecnologia para procurar pistas digitais sem consumir o tempo ou a rodada da cena."
+    "efeito": "Sua familiaridade obsessiva com sistemas virtuais, hardwares e redes permite operar terminais, invadir bancos de dados e extrair informações em tempo recorde.\nFluência Digital: Você recebe +2 em testes de Tecnologia.\nVarredura Instantânea: Uma vez por cena de investigação, se tiver acesso a um computador, servidor ou rede local, você pode realizar um teste de Tecnologia para procurar pistas digitais sem consumir o tempo ou a rodada da cena."
   },
   {
     "nome": "Resposta Rápida",
     "classificacao": "Tier I",
     "prereq": "Agilidade 2, Treinado em Reflexos",
-    "custo": "Passivo / 2 SAN (Reação)",
+    "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seus reflexos motores e instinto de sobrevivência reagem à ameaça antes mesmo que sua mente consciente consiga processar a presença do perigo. Esquiva Instintiva: Você recebe +2 em testes de Reflexos. Reação Involuntária: Ao falhar em um teste de Percepção ou Intuição para notar uma emboscada (evitando a condição Desprevenido ou Surpreendido no início da cena), você pode gastar 2 SAN como Reação para refazer o teste de resistência ou detecção utilizando a perícia Reflexos no lugar da perícia original."
+    "efeito": "Seus reflexos motores e instinto de sobrevivência reagem à ameaça antes mesmo que sua mente consciente consiga processar a presença do perigo.\nEsquiva Instintiva: Você recebe +2 em testes de Reflexos.\nReação Involuntária: Uma vez por cena, você pode usar Reflexos no lugar de Percepção ou Intuição para prever o perigo, se passar recebe Vantagem no próximo teste de reflexo na cena."
   },
   {
     "nome": "Talentoso",
@@ -972,23 +973,23 @@
     "prereq": "Presença 2, Treinado em Artes",
     "custo": "Passivo",
     "alcance": "Pessoal / Curto (9m)",
-    "efeito": "Sua inclinação natural e sensibilidade para todas as formas de expressão artística fascinam e impactam o público e seus aliados. Inspiração Artística: Você recebe +2 em testes de Artes. Performance Impactante: Ao realizar um teste de Artes para impressionar, cativar ou inspirar alvos em cenas sociais ou de Interlúdio, você concede um bônus base de +2 em testes de perícias Sociais (Diplomacia, Enganação, Intimidação) ou de Vontade aos indivíduos afetados. Para cada 5 pontos que o resultado do seu teste superar a DT da ação, este bônus aumenta em +1 (limitado a um bônus máximo total equivalente ao seu valor do atributo Presença)."
+    "efeito": "Sua inclinação natural e sensibilidade para todas as formas de expressão artística fascinam e impactam o público e seus aliados.\nInspiração Artística: Você recebe +2 em testes de Artes.\nPerformance Impactante: Ao realizar um teste de Artes para impressionar, cativar e inspirar alvos em cenas sociais ou de Interlúdio, você concede um bônus base de +2 em testes de perícias Sociais (Diplomacia, Enganação, Intimidação) ou de Vontade aos indivíduos afetados. Para cada 2 pontos que o resultado do seu teste superar a DT da ação, este bônus aumenta em +1 (limitado a um bônus adicional máximo equivalente ao seu valor do atributo Presença)."
   },
   {
     "nome": "Teimosia Obstinada",
     "classificacao": "Tier I",
     "prereq": "Presença 2, Treinado em Vontade",
-    "custo": "Passivo / 2 SAN (Declaração)",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua inflexibilidade comportamental e apego irrestrito às suas próprias convicções tornam sua mente uma fortaleza extremamente difícil de ser manipulada ou dobrada por forças externas. Espírito Indomável: Você recebe +2 em testes de Vontade. Resistência Inflexível: Ao realizar um teste de Vontade para resistir a qualquer efeito, ritual ou habilidade que inflija uma condição mental (como Apavorado, Confuso, Fascinado, Paralisado, Perturbado) ou tente alterar sua atitude e controle consciente (como rituais de coerção, dominação ou fascínio), você pode gastar 2 SAN para receber Vantagem (+1d12) naquele teste de resistência."
+    "efeito": "Sua inflexibilidade comportamental e apego irrestrito às suas próprias convicções tornam sua mente uma fortaleza extremamente difícil de ser manipulada ou dobrada por forças externas.\nEspírito Indomável: Você recebe +2 em testes de Vontade.\nResistência Inflexível: Ao realizar um teste de Vontade para resistir a qualquer efeito, ritual ou habilidade que inflige uma condição mental ou tente alterar sua atitude e controle consciente, você pode gastar 1 SAN para receber Vantagem naquele teste de resistência."
   },
   {
     "nome": "Tenacidade",
     "classificacao": "Tier I",
     "prereq": "Vigor 2, Treinado em Fortitude",
-    "custo": "Passivo / 2 SAN (Reação)",
+    "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu corpo desenvolveu uma resiliência biológica fora do comum, capaz de suportar impactos destrutivos e reter a consciência no limite da vida. Físico Calejado: Você recebe +2 em testes de Fortitude. Resistência Inextremis: Quando sofrer um golpe ou efeito que reduziria seus Pontos de Vida a 0 PV (entrando na condição Morrendo), você pode gastar 2 SAN como Reação para realizar um teste de Fortitude (DT igual ao dano sofrido no ataque ou DT 10+5 para cada uso anterior na mesma cena). Se for bem-sucedido, você ignora o excesso de dano e permanece firme com 1 PV, evitando cair inconsciente ou entrar no estado Morrendo."
+    "efeito": "Seu corpo desenvolveu uma resiliência biológica fora do comum, capaz de suportar impactos destrutivos e reter a consciência no limite da vida.\nFísico Calejado: Você recebe +2 em testes de Fortitude.\nResistência Inextremis: Uma vez por cena, quando sofrer um golpe ou efeito que reduziria seus Pontos de Vida a 0 PV, você pode permanecer firme com 1 PV, evitando cair inconsciente ou entrar no estado Morrendo."
   },
   {
     "nome": "Sentidos Aguçados",
@@ -996,7 +997,7 @@
     "prereq": "Presença 2, Treinado em Percepção",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Suas capacidades sensoriais (visão periférica, audição, olfato e tato) são extraordinariamente desenvolvidas, permitindo captar estímulos imperceptíveis para pessoas comuns. Percepção Apurada: Você recebe +2 em testes de Percepção. Alerta Sensorial: Você não fica a condição Desprevenido contra ataques de inimigos que não possa ver (como alvos invisíveis, ocultos em escuridão total ou camuflados). Foco Apurado: Sempre que errar um ataque devido à chance de falha decorrente de Camuflagem ou Ocultação do alvo (fumaça, penumbra, invisibilidade parcial), você pode rolar novamente o dado de verificação de camuflagem uma vez por ataque."
+    "efeito": "Suas capacidades sensoriais (visão periférica, audição, olfato e tato) são extraordinariamente desenvolvidas, permitindo captar estímulos imperceptíveis para pessoas comuns.\nPercepção Apurada: Você recebe +2 em testes de Percepção.\nAlerta Sensorial: Uma vez por sessão você não fica desprevenido ao ser pego de surpresa."
   },
   {
     "nome": "Sobrevivencialista",
@@ -1004,7 +1005,7 @@
     "prereq": "Intelecto 2, Treinado em Sobrevivência",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua vivência e treinamento em ambientes selvagens ou hostis ensinaram você a adaptar seu corpo e mente aos rigores da natureza extrema. Instinto Selvagem: Você recebe +2 em testes de Sobrevivência. Resistência Climática: Você recebe +2 em testes de resistência (Fortitude ou Vontade) para resistir a perigos ambientais e efeitos de clima extremo (como calor sufocante, frio congelante, fumaça, altitude e privação de água ou alimento). Passo Firme: Terreno difícil de origem natural (lama, neve, vegetação densa, pântano ou cascalho) não reduz seu deslocamento e não impede que você realize investidas ou ações de movimento acelerado."
+    "efeito": "Sua vivência e treinamento em ambientes selvagens ou hostis ensinaram você a adaptar seu corpo e mente aos rigores da natureza extrema.\nInstinto Selvagem: Você recebe +2 em testes de Sobrevivência.\nPasso Firme: Terreno difícil de origem natural (lama, neve, vegetação densa, pântano ou cascalho) não reduz seu deslocamento e não impede que você realize investidas ou ações de movimento acelerado."
   },
   {
     "nome": "Sorrateiro",
@@ -1012,7 +1013,7 @@
     "prereq": "Agilidade 2, Treinado em Furtividade",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua facilidade em mover-se sem ruído e utilizar sombras e pontos cegos permite que você permaneça invisível mesmo em movimento contínuo ou cenários desfavoráveis. Passo Silencioso: Você recebe +2 em testes de Furtividade. Mobilidade Discreta: Você não sofre as penalidades padrão em testes de Furtividade ao mover-se com seu deslocamento normal. Além disso, você pode perseguir ou vigiar alvos em ambientes com pouca cobertura ou espaço aberto sem sofrer penalidades no teste por falta de esconderijos diretos."
+    "efeito": "Sua facilidade em mover-se sem ruído e utilizar sombras e pontos cegos permite que você permaneça invisível mesmo em movimento contínuo ou cenários desfavoráveis.\nPasso Silencioso: Você recebe +2 em testes de Furtividade.\nMobilidade Discreta: Uma vez por cena, permite ignorar a penalidade de -1d4 ao realizar uma ação normal em uma cena de furtividade."
   },
   {
     "nome": "Vitalidade Reforçada",
@@ -1020,7 +1021,7 @@
     "prereq": "Vigor 2, Treinado em Fortitude",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu vigor biológico e constituição física permitem que você resista a traumas e ferimentos graves que derrubariam um indivíduo comum. Vigor Aprimorado: Você recebe +2 em testes de Fortitude. Reserva Vital: Seu limite máximo de Pontos de Vida (PV) aumenta em +1 PV para cada Nível de agente (este ganho é retroativo e se aplica automaticamente a cada novo nível alcançado)."
+    "efeito": "Seu vigor biológico e constituição física permitem que você resista a traumas e ferimentos graves que derrubariam um indivíduo comum.\nVigor Aprimorado: Você recebe +2 em testes de Fortitude.\nReserva Vital: Seu limite máximo de Pontos de Vida (PV) aumenta em +1 PV para cada Nível de agente (este ganho é retroativo e se aplica automaticamente a cada novo nível alcançado)."
   },
   {
     "nome": "Vontade Inabalável",
@@ -1028,54 +1029,55 @@
     "prereq": "Presença 2, Treinado em Vontade",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua mente e disciplina psíquica foram temperadas para suportar a dor existencial, o terror e os traumas mais profundos sem se quebrar. Mente Temperada: Você recebe +2 em testes de Vontade. Reserva Psíquica: Seu limite máximo de Sanidade (SAN) aumenta em +1 SAN para cada Nível de agente (este ganho é retroativo e se aplica automaticamente a cada novo nível alcançado)."
+    "efeito": "Sua mente e disciplina psíquica foram temperadas para suportar a dor existencial, o terror e os traumas mais profundos sem se quebrar.\nMente Temperada: Você recebe +2 em testes de Vontade.\nReserva Psíquica: Seu limite máximo de Sanidade (SAN) aumenta em +1 SAN para cada Nível de agente (este ganho é retroativo e se aplica automaticamente a cada novo nível alcançado)."
   },
   {
     "nome": "Cicatrizes Expostas",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2 ou Presença 2",
-    "custo": "1 Ação de Movimento",
+    "prereq": "Força 2, Treinado em Luta",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Suas marcas do passado, sejam marcas físicas no corpo ou traumas psicológicos profundos, alimentam uma raiva incontida quando trazidas à tona.Ira Despertada: Você pode gastar 1 Ação de Movimento para expor voluntariamente suas cicatrizes. Ao fazê-lo, você entra em um estado de ira até o fim da cena.Fúria Agressiva: Sempre que você causar dano com um ataque ou habilidade ofensiva, você causa +1d4 de dano adicional do mesmo tipo do ataque original.Perda de Autocontrole: Enquanto a ira estiver ativa, a sua mente fica focada exclusivamente na agressão, fazendo com que você sofra Desvantagem em testes de Vontade e em qualquer teste de perícia que exija calma, paciência ou concentração (como Furtividade, Tecnologia, Medicina, Crime ou Procurar)."  },
+    "efeito": "Suas marcas do passado, sejam marcas físicas no corpo ou traumas psicológicos profundos, alimentam uma raiva incontida quando trazidas à tona.\nIra Despertada: Você pode gastar 1 Ação de Movimento para expor voluntariamente suas cicatrizes. Ao fazê-lo, você entra em um estado de ira até o fim da cena.\nFúria Agressiva: Sempre que você causar dano com um ataque você causa 1 dado de dano adicional do mesmo tipo do ataque original.\nPerda de Autocontrole: Enquanto a ira estiver ativa, a sua mente fica focada exclusivamente na agressão, fazendo com que você sofra Desvantagem em testes de Vontade e em qualquer teste de perícia que exija calma, paciência ou concentração (como Furtividade, Tecnologia, Medicina, Crime ou Procurar)."
+  },
   {
     "nome": "Curiosidade Oculta",
     "classificacao": "Tier I",
     "prereq": "Intelecto 2, Treinado em Ocultismo",
-    "custo": "Passivo / 2 SAN (Declaração)",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Seu fascínio obsessivo pelos mistérios do Paranormal e pela lógica por trás do inexplicável abriu novos caminhos em sua mente, permitindo utilizar seu conhecimento teórico para racionalizar e absorver o impacto do desconhecido. Mente Aberta: Você recebe +2 em testes de Ocultismo. Racionalização do Horror: Ao realizar um teste da perícia Vontade para resistir a um efeito, ritual, presença perturbadora ou entidade paranormal, você pode gastar 2 SAN para realizar a rolagem utilizando a perícia Ocultismo no lugar de Vontade."
+    "efeito": "Seu fascínio obsessivo pelos mistérios do Paranormal e pela lógica por trás do inexplicável abriu novos caminhos em sua mente, permitindo utilizar seu conhecimento teórico para racionalizar e absorver o impacto do desconhecido.\nMente Aberta: Você recebe +2 em testes de Ocultismo.\nRacionalização do Horror: Ao realizar um teste da perícia Vontade para resistir a um efeito, ritual, presença perturbadora ou entidade paranormal, você pode gastar 1 SAN para realizar a rolagem utilizando a perícia Ocultismo no lugar de Vontade."
   },
   {
     "nome": "Habilidade Aprimorada",
     "classificacao": "Tier I",
-    "prereq": "Atributo-chave 2 do efeito/ritual escolhido, Treinado na perícia relacionada",
+    "prereq": "Atributo-chave 2, Treinado na perícia relacionada",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Você refinou a execução de uma técnica, ritual ou truque específico, tornando extremamente difícil para seus alvos resistirem aos seus efeitos. Especialização de Efeito: Escolha uma habilidade ou ritual que possua Dificuldade de Resistência (DT). A DT para que alvos resistam a essa habilidade ou ritual específico aumenta em +2. Acúmulo e Foco: Você pode escolher esta habilidade múltiplas vezes, aplicando-a a habilidades ou rituais diferentes. Se escolher esta habilidade duas vezes para a mesma habilidade ou ritual, o bônus na DT daquele efeito aumenta para +5 no total (limite máximo de duas escolhas para o mesmo efeito)."
+    "efeito": "Você refinou a execução de uma técnica, ritual ou truque específico, tornando extremamente difícil para seus alvos resistirem aos seus efeitos.\nEspecialização de Efeito: Escolha uma habilidade ou ritual que possua Dificuldade de Resistência (DT). A DT para que alvos resistam a essa habilidade ou ritual específico aumenta em +2.\nAcúmulo e Foco: Você pode escolher esta habilidade múltiplas vezes, aplicando-a a habilidades ou rituais diferentes."
   },
   {
     "nome": "Instintos Urbanos",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2, Treinado em Crime",
+    "prereq": "Presença 2, Treinado em Percepção",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua vivência na selva de concreto ensinou você a ler o ambiente urbano, antecipar rotas de fuga e reagir com malícia antes que a armadilha se feche. Instinto da Quebrada: Você recebe +2 em testes de Crime. Mapeamento de Saída: Ao entrar em uma cena em ambiente fechado, recinto ou área urbana restrita, você pode realizar um teste de Crime (DT 10) para analisar a estrutura topográfica do local. Rota Identificada: Se passar e o local possuir pontos de saída, você identifica a rota de fuga ideal. Caso decida abandonar a cena/combate, você recebe +1 Ação de Movimento extra na primeira rodada da fuga e +2 na Defesa Passiva e Esquiva até concluir a retirada da zona de perigo. Local Encurralado: Se passar e o ambiente não possuir saídas viáveis (ou for uma sala trancada/sem escapatória), a consciência de estar encurralado ativa sua postura defensiva de acossamento, concedendo +2 na Defesa Passiva e Esquiva enquanto permanecer combatendo naquele recinto."
+    "efeito": "Sua vivência na selva de concreto ensinou você a ler o ambiente urbano, antecipar rotas de fuga e reagir com malícia antes que a armadilha se feche.\nInstinto da Quebrada: Você recebe +2 em testes de Percepção.\nMapeamento de Saída: Ao entrar em uma cena em ambiente fechado, recinto ou área urbana restrita, você pode realizar um teste de Percepção (DT 10) para analisar a estrutura topográfica do local.\nRota Identificada: Se passar e o local possuir pontos de saída, você identifica a rota de fuga ideal. Caso decida abandonar a cena, você recebe +2 em Atletismo na primeira rodada da Perseguição ou caso permaneça por escolha ou o local não possuir pontos de fuga, recebe +2 na Defesa até sair do local."
   },
   {
     "nome": "Palpite Confiante",
     "classificacao": "Tier I",
     "prereq": "Intelecto 2",
-    "custo": "2 SAN (Declaração)",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Há momentos em que você sente uma certeza absoluta sobre um fato, dedução ou leitura social, conectando pistas de forma subconsciente sem conseguir explicar a origem exata da sua intuição. Dedução Intuitiva: Ao realizar um teste de perícia baseado em Intelecto (como Investigação, Ocultismo, Tecnologia, Medicina) ou Presença (como Intuição, Diplomacia, Enganação, Vontade), você pode gastar 2 SAN para somar o seu valor de Intelecto ao resultado do teste (até o máximo de +5)."
+    "efeito": "Há momentos em que você sente uma certeza absoluta sobre um fato, dedução ou leitura social, conectando pistas de forma subconsciente sem conseguir explicar a origem exata da sua intuição.\nDedução Intuitiva: Ao realizar um teste de perícia baseado em Intelecto (como Procurar, Ocultismo, Tecnologia, Medicina), você pode gastar 1 SAN para somar o seu valor de Intelecto ao resultado do teste."
   },
   {
     "nome": "Especialista em Correntes",
     "classificacao": "Tier I",
     "prereq": "Agilidade 2, Treinado em Luta",
-    "custo": "Passivo / 1 Ação Padrão (para prender/soltar um item)",
+    "custo": "Passivo",
     "alcance": "Pessoal ou Toque",
-    "efeito": "Você domina o uso tático e a amarração de correntes, cabos e tiras reforçadas para travar seus equipamentos ao corpo e estender o alcance de suas investidas. Fixação Inviolável: Você pode gastar 1 Ação Padrão para prender firmemente um item ou arma em uma corrente acoplada ao seu corpo (ou ao corpo de um aliado voluntário em alcance de toque). Um item acorrentado não pode ser desarmado ou tomado por manobras normais; a única forma de removê-lo à força é destruindo a corrente (sofrer dano equivalente à estrutura do objeto) ou cortando suas amarras. Alcance Extensivo: Ao realizar ataques corpo a corpo empunhando correntes, chicotes, manguais ou armas modificadas com correntes, seu alcance natural de ataque aumenta em +3m. Empunhadura Tática: Você recebe +2 em testes de Manobras de Combate (como Derrubar, Desarmar e Agarrar) realizadas com essas armas ou correntes. Penalidade de Estorvo: O peso e o balanço de itens acorrentados ao corpo causam desconforto físico. Para cada item preso dessa forma além do primeiro, você sofre uma penalidade acumulativa de -1 em testes de perícias afetadas por carga (Acrobacia, Atletismo, Furtividade e Crime)."
+    "efeito": "Você domina o uso tático e a amarração de correntes, cabos e tiras reforçadas para travar seus equipamentos ao corpo e estender o alcance de suas investidas.\nFixação Inviolável: Você pode gastar 1 Ação Padrão para prender firmemente um item ou arma em uma corrente acoplada ao seu corpo (ou ao corpo de um aliado voluntário em alcance de toque). Um item acorrentado não pode ser desarmado ou tomado por manobras normais; a única forma de removê-lo à força é destruindo a corrente.\nAlcance Extensivo: Ao realizar ataques corpo a corpo empunhando correntes, chicotes, manguais ou armas modificadas com correntes, seu alcance natural de ataque aumenta em +3m.\nEmpunhadura Tática: Você recebe +2 em testes de Manobras de Combate (como Derrubar, Desarmar e Agarrar) realizadas com essas armas ou correntes.\nPenalidade de Estorvo: O peso e o balanço de itens acorrentados ao corpo causam desconforto físico. Para cada item preso dessa forma, você sofre uma penalidade acumulativa de -1 em testes de perícias afetadas por carga (Acrobacia, Atletismo, Furtividade e Crime)."
   },
   {
     "nome": "Prática com Materiais Ritualísticos",
@@ -1083,31 +1085,31 @@
     "prereq": "Intelecto 2, Treinado em Ocultismo",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu conhecimento prático e manuseio cirúrgico de focos, componentes arcanos e reagentes esotéricos permitem manipular materiais ritualísticos complexos sem hesitação ou falhas de canalização. Ancoragem Acelerada: Uma vez por rodada, você pode traçar ou ativar um símbolo ritualístico como uma Ação Livre, em vez de gastar uma Ação de Movimento. "
+    "efeito": "Seu conhecimento prático e manuseio cirúrgico de focos, componentes arcanos e reagentes esotéricos permitem manipular materiais ritualísticos complexos sem hesitação ou falhas de canalização.\nFoco Universal: Você pode preparar um Estojo de Catalisadores Mistos (ocupa 1 Espaço) que substitui os componentes ritualísticos de todos os 4 Elementos (Conhecimento, Energia, Morte e Sangue) simultaneamente, eliminando a necessidade de carregar bolsas separadas.\nPotencialização de Reagente: Sempre que utilizar um catalisador consumível ao conjurar um ritual, você recebe +1 na DT do ritual."
   },
   {
     "nome": "Estágio Terminal",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2, Treinado em Atletismo ou Reflexos",
-    "custo": "2 SAN (No seu turno)",
+    "prereq": "Agilidade 2, Treinado em Iniciativa",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "A proximidade do colapso físico acelera seus batimentos e dispara surtos de adrenalina em seus músculos, permitindo reposicionamentos ágeis quando sob risco de vida. Arrancada Desesperada: Sempre que você estiver na condição Machucado (com metade ou menos dos seus Pontos de Vida totais), você pode gastar 2 SAN no seu turno para receber 1 Ação de Movimento extra. Esta habilidade pode ser ativada no máximo uma vez por rodada."
+    "efeito": "A proximidade do colapso físico acelera seus batimentos e dispara surtos de adrenalina em seus músculos, permitindo reposicionamentos ágeis quando sob risco de vida.\nArrancada Desesperada: Uma vez por cena, que você estiver na condição de Machucado, você pode gastar 1 SAN no seu turno para receber 1 Ação de Movimento extra."
   },
   {
     "nome": "Tratamento de Emergência",
     "classificacao": "Tier I",
     "prereq": "Intelecto 2, Treinado em Medicina",
-    "custo": "2 SAN",
+    "custo": "1 SAN",
     "alcance": "Toque",
-    "efeito": "Você domina procedimentos invasivos e injeções de adrenalina de campo, capazes de manter um aliado combatendo à custa de uma sobrecarga física posterior. Estabilização Adrenalínica: Gastando 1 Ação Padrão e 2 SAN, você aplica um tratamento emergencial em um ser em alcance de toque, concedendo a ele 1d8+Intelecto Pontos de Vida (PV) temporários. Reação Biológica: Quando todos os PVs temporários concedidos por esta habilidade forem consumidos por dano (ou ao fim da cena, quando expiram), estresse celular deixa o alvo na condição Fraco até o fim da cena. Trava de Tolerância: Um mesmo indivíduo só pode ser beneficiado por esta habilidade uma única vez por cena."
+    "efeito": "Você domina procedimentos invasivos e injeções de adrenalina de campo, capazes de manter um aliado combatendo à custa de uma sobrecarga física posterior.\nEstabilização Adrenalínica: Gastando 1 Ação Padrão e 1 SAN, você aplica um tratamento emergencial em um ser em alcance de toque, concedendo a ele 2d8 + Intelecto Pontos de Vida (PV) temporários.\nReação Biológica: Quando todos os PVs temporários concedidos por esta habilidade forem consumidos ou ao fim da cena, o estresse celular deixa o alvo na condição Fraco até o fim da próxima cena.\nTrava de Tolerância: Um mesmo indivíduo só pode ser beneficiado por esta habilidade uma única vez por cena."
   },
   {
     "nome": "Arte da Música Macabra",
     "classificacao": "Tier I",
     "prereq": "Presença 2, Treinado em Artes e Ocultismo",
-    "custo": "2 SAN (Ação Padrão)",
+    "custo": "1 SAN",
     "alcance": "Curto (9m)",
-    "efeito": "Você utiliza sua arte performática como veículo para distorcer a Realidade, canalizando ressonâncias esotéricas através do som. Ao gastar 1 Ação Padrão e 2 SAN, você toca ou canta uma melodia perturbadora, concedendo um dos seguintes benefícios à próxima ação de 1 ser em alcance curto que possa ouvi-lo: Ressonância de Impacto: O próximo dano causado pelo alvo recebe +2 de bônus. Nota Harmonizada: O próximo teste de ataque do alvo recebe +2 de bônus. Sintonia Arcana: A Dificuldade de Resistência (DT) do próximo ritual ou habilidade usada pelo alvo aumenta em +2. Eco Distorcido: O alcance do próximo ataque, ritual ou habilidade ativada pelo alvo aumenta em +3m."
+    "efeito": "Você utiliza sua arte performática como veículo para distorcer a Realidade, canalizando ressonâncias esotéricas através do som. Ao gastar 1 Ação Padrão e 1 SAN, você toca ou canta uma melodia perturbadora, concedendo um dos seguintes benefícios à próxima ação de 1 ser em alcance curto que possa ouvi-lo:\nRessonância de Impacto: O próximo dano causado pelo alvo recebe +2 de bônus.\nNota Harmonizada: O próximo teste de ataque do alvo recebe +2 de bônus.\nSintonia Arcana: A Dificuldade de Resistência (DT) do próximo ritual ou habilidade usada pelo alvo aumenta em +2."
   },
   {
     "nome": "Sintonização Mental com Arma",
@@ -1115,119 +1117,119 @@
     "prereq": "Intelecto 2 ou Presença 2, Treinado em Ocultismo",
     "custo": "3 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você canaliza o Paranormal para vincular sua consciência à essência de uma arma, permitindo guiá-la através da sua percepção psíquica em vez de exclusivamente na força física ou coordenação motora. Vínculo Paranormal: Durante uma cena de Interlúdio, você pode gastar 1 Ação de Interlúdio e 3 SAN para se sintonizar com uma arma específica que esteja empunhando. Substituição de Atributo: Até o início da próxima cena de Interlúdio (ou até você sintonizar uma nova arma), enquanto estiver empunhando a arma sintonizada, você pode utilizar um Atributo à sua escolha (como Intelecto ou Presença) para realizar os testes de ataque, em vez do atributo padrão da arma (Força ou Agilidade). Exclusividade: A sintonização é estritamente pessoal e se desfaz temporariamente caso a arma saia das suas mãos ou seja empunhada por outro ser."
+    "efeito": "Você canaliza o Paranormal para vincular sua consciência à essência de uma arma, permitindo guiá-la através da sua percepção psíquica em vez de exclusivamente na força física ou coordenação motora.\nVínculo Paranormal: Durante uma cena de Interlúdio, você pode gastar 1 Ação de Interlúdio e 3 SAN para se sintonizar com uma arma específica que esteja empunhando.\nSubstituição de Atributo: Até o início da próxima cena de Interlúdio (ou até você sintonizar uma nova arma), enquanto estiver empunhando a arma sintonizada, você pode utilizar um Atributo à sua escolha para realizar os testes de ataque com ela, em vez do atributo padrão da arma.\nExclusividade: A sintonização é estritamente pessoal e se desfaz temporariamente caso a arma saia das suas mãos ou seja empunhada por outro ser."
   },
   {
     "nome": "Sintonização Mental com Proteção",
-    "classificacao": "Tier II",
-    "prereq": "Intelecto 2 ou Presença 2, Veterano em Ocultismo",
+    "classificacao": "Tier I",
+    "prereq": "Intelecto 2 ou Presença 2, Treinado em Ocultismo",
     "custo": "3 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você canaliza o Paranormal para harmonizar o fluxo místico do Outro Lado com a estrutura de sua proteção, permitindo que sua percepção psíquica antecipe trajetórias e guie sua defesa sem restringir suas conjurações. Vínculo Protetor: Durante uma cena de Interlúdio, você pode gastar 1 Ação de Interlúdio e 3 SAN para se sintonizar com uma proteção que esteja vestindo. Substituição de Atributo na Defesa: Até o início da próxima cena de Interlúdio (ou até você sintonizar uma nova proteção), enquanto estiver vestindo a proteção sintonizada, você pode utilizar um Atributo à sua escolha (como Intelecto ou Presença) para o cálculo da sua Defesa Passiva, em vez da Agilidade. Fluidez Arcana: A proteção sintonizada deixa de travar seus movimentos ritualísticos: você não sofre penalidades ou agravantes para conjurar rituais por estar vestindo essa proteção (ignora a condição ruim ou terrível para conjurar). Exclusividade: A sintonização é estritamente pessoal e seus efeitos funcionam apenas enquanto a proteção estiver sendo vestida por você."
+    "efeito": "Você canaliza o Paranormal para harmonizar o fluxo místico do Outro Lado com a estrutura de sua proteção, permitindo que sua percepção psíquica antecipe trajetórias e guie sua defesa sem restringir suas conjurações.\nVínculo Protetor: Durante uma cena de Interlúdio, você pode gastar 1 Ação de Interlúdio e 3 SAN para se sintonizar com uma proteção que esteja vestindo.\nSubstituição de Atributo na Defesa: Até o início da próxima cena de Interlúdio (ou até você sintonizar uma nova proteção), enquanto estiver vestindo a proteção sintonizada, você pode utilizar um Atributo à sua escolha para o cálculo da sua Defesa Passiva, em vez da Agilidade.\nExclusividade: A sintonização é estritamente pessoal e seus efeitos funcionam apenas enquanto a proteção estiver sendo vestida por você."
   },
   {
     "nome": "Investida Tática",
     "classificacao": "Tier I",
-    "prereq": "Força 2, Treinado em Atletismo e Tática",
-    "custo": "2 SAN (Ao se deslocar)",
+    "prereq": "Força 2, Treinado em Atletismo",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "O combate dinâmico é instintivo para você, permitindo-lhe realizar disparadas breves e direcionadas para fechar a distância com o perigo ou buscar proteção sob fogo cruzado. Disparada Direcionada: Ao realizar uma Ação de Movimento para se deslocar diretamente em direção a uma cobertura ou em direção a um inimigo, você pode gastar 2 SAN para dobrar o seu deslocamento base durante aquele movimento (ex: de 9m para 18m)."
+    "efeito": "O combate dinâmico é instintivo para você, permitindo-lhe realizar disparadas breves e direcionadas para fechar a distância com o perigo ou buscar proteção sob fogo cruzado.\nDisparada Direcionada: Ao realizar uma Ação de Movimento para se deslocar diretamente em direção a uma cobertura ou em direção a um inimigo, você pode gastar 1 SAN para dobrar o seu deslocamento base durante aquele movimento (ex: de 9m para 18m)."
   },
   {
     "nome": "Instintos Táticos",
     "classificacao": "Tier I",
     "prereq": "Presença 2, Treinado em Percepção",
-    "custo": "2 SAN",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Seu treinamento militar e leitura de campo mantêm seus sentidos em alerta constante, permitindo antecipar emboscadas e rastrear alvos marcados em combate. Alerta Permanente: Você se torna imune à condição Desprevenido (impede que inimigos se aproveitem de sua guarda baixa em emboscadas ou rodadas de surpresa). Marcação de Combate: Sempre que causar dano a um alvo, você pode gastar 2 SAN para fixar sua atenção nele. Até o início do seu próximo turno (1 rodada), o alvo não pode utilizar a perícia Furtividade para se esconder de você, falhando automaticamente em qualquer tentativa de ocultação contra a sua Percepção."
+    "efeito": "Seu treinamento militar e leitura de campo mantêm seus sentidos em alerta constante, permitindo antecipar emboscadas e rastrear alvos marcados em combate.\nAlerta Permanente: Você se torna imune à condição Desprevenido (impede que inimigos se aproveitem de sua guarda baixa em emboscadas ou rodadas de surpresa).\nMarcação de Combate: Sempre que causar dano a um alvo, você pode gastar 1 SAN para fixar sua atenção nele. Até o início do seu próximo turno, o alvo não pode utilizar a perícia Furtividade para se esconder de você, falhando automaticamente em qualquer tentativa de ocultação contra a sua percepção."
   },
   {
     "nome": "Ambidestria",
     "classificacao": "Tier I",
     "prereq": "Força 2 ou Agilidade 2, Treinado em Luta",
-    "custo": "2 SAN (Gatilho ao realizar a Ação Agredir)",
-    "alcance": "Pessoal / Alcance da Arma",
-    "efeito": "Seu treino na empunhadura simultânea de armas permite desferir golpes rápidos em sequência utilizando ambas as mãos. Golpe Secundário: Ao realizar a ação Agredir enquanto estiver empunhando duas armas (sendo pelo menos uma delas uma Arma Leve), você pode gastar 2 SAN para realizar um ataque adicional com a segunda arma como parte da mesma ação. Penalidade de Coordenação: Se optar por realizar esse ataque adicional, todas as suas rolagens de ataque até o início do seu próximo turno sofrem Desvantagem (-1d). Mestria com Armas de Uma Mão: Caso você também possua o poder Combater com Duas Armas, passa a poder empunhar duas armas de uma mão (eliminando a exigência de que uma delas seja leve) e deixa de sofrer a penalidade de Desvantagem (-1d) ao utilizar esta habilidade."
+    "custo": "1 SAN",
+    "alcance": "Pessoal",
+    "efeito": "Seu treino na empunhadura simultânea de armas permite desferir golpes rápidos em sequência utilizando ambas as mãos.\nGolpe Secundário: Ao realizar a ação Agredir enquanto estiver empunhando duas armas (sendo pelo menos uma delas uma Arma Leve), você pode gastar 1 SAN para realizar um ataque adicional com a segunda arma como parte da mesma ação.\nPenalidade de Coordenação: Se optar por realizar esse ataque adicional, todas as suas rolagens de ataque até o início do seu próximo turno sofrem Desvantagem.\nMestria com Armas de Uma Mão: Caso você também possua o poder Combater com Duas Armas, passa a poder empunhar duas armas de uma mão (eliminando a exigência de que uma delas seja leve)."
   },
   {
     "nome": "Entrada Triunfal",
     "classificacao": "Tier I",
     "prereq": "Presença 2",
-    "custo": "2 SAN (Livre ao entrar em um ambiente / 1x por sessão)",
+    "custo": "1 SAN",
     "alcance": "Pessoal ou Longo (18m)",
-    "efeito": "Você sabe como atrair os olhares e dominar a atenção de um local no momento exato em que coloca os pés nele. Anúncio Ostensivo: Ao entrar em um novo ambiente ou cena, você pode gastar 2 SAN para anunciar sua presença de forma marcante e audível para todos no local. Ao fazer isso, você recebe Vantagem (+2d) no primeiro teste que realizar naquele ambiente (com exceção de testes da perícia Furtividade). Inspiração Compartilhada: Se preferir, você pode gastar uma Reação no mesmo instante para transferir essa Vantagem (+2d) para o primeiro teste de um aliado em alcance longo presente no mesmo ambiente. Frequência: Esta habilidade pode ser ativada no máximo uma vez por sessão."
+    "efeito": "Você sabe como atrair os olhares e dominar a atenção de um local no momento exato em que coloca os pés nele.\nAnúncio Ostensivo: Ao entrar em um novo ambiente ou cena, você pode gastar 1 SAN para anunciar sua presença de forma marcante e audível para todos no local. Ao fazer isso, você recebe Vantagem no primeiro teste que realizar naquele ambiente (com exceção de testes da perícia Furtividade).\nInspiração Compartilhada: Se preferir, você pode gastar uma Reação no mesmo instante para transferir essa Vantagem para o primeiro teste de um aliado em alcance longo presente no mesmo ambiente.\nFrequência: Esta habilidade pode ser ativada no máximo uma vez por sessão."
   },
   {
     "nome": "Papinho Sedutor",
     "classificacao": "Tier I",
-    "prereq": "Presença 2",
-    "custo": "2 SAN (Declaração)",
+    "prereq": "Presença 2, Treinado em Diplomacia",
+    "custo": "1 SAN",
     "alcance": "Curto (9m)",
-    "efeito": "Você domina o uso do charme, do tom de voz e da linguagem corporal para despertar atração e fascínio imediato em seus alvos. Lábia Magnética: Ao realizar um teste de perícia baseado em Presença (como Diplomacia ou Enganação) com o intuito de seduzir ou encantar um indivíduo, você pode gastar 2 SAN para receber +2 de bônus na rolagem. Fascínio Obcecado: Se for bem-sucedido, o alvo fica Apaixonado por você durante a cena (ou enquanto durar a interação social). No entanto, o apego emocional gerado é instável: a critério do Mestre, esse indivíduo pode se tornar um problema recorrente na vida do agente (desenvolvendo comportamentos obsessivos, ciúmes ou aparecendo em momentos inoportunos durante missões)."
+    "efeito": "Você domina o uso do charme, do tom de voz e da linguagem corporal para despertar atração e fascínio imediato em seus alvos.\nLábia Magnética: Ao realizar um teste de Diplomacia com o intuito de seduzir e encantar um indivíduo, você pode gastar 2 SAN para receber +2 de bônus na rolagem.\nFascínio Obcecado: Se for bem-sucedido, o alvo fica Apaixonado por você durante a cena (ou enquanto durar a interação social). No entanto, o apego emocional gerado é instável: a critério do Mestre, esse indivíduo pode se tornar um problema recorrente na vida do agente (desenvolvendo comportamentos obsessivos, ciúmes ou aparecendo em momentos inoportunos durante missões)."
   },
   {
     "nome": "Gororoba",
     "classificacao": "Tier I",
-    "prereq": "Vigor2, Treinado em Sobrevivência",
+    "prereq": "Vigor 2, Treinado em Sobrevivência",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu paladar exótico e estômago de ferro permitem extrair sustento das combinações mais bizarras ou de restos improvisados no ambiente. Nutrição Improvisada: Durante uma cena de Interlúdio, você pode realizar a atividade de Alimentar-se uma vez como uma Ação Livre (sem consumir uma de suas ações padrão de Interlúdio) e sem a necessidade de possuir rações de viagem ou refeições em seu inventário, improvisando a refeição com os insumos que encontrar ao seu redor."
+    "efeito": "Seu paladar exótico e estômago de ferro permitem extrair sustento das combinações mais bizarras ou de restos improvisados no ambiente.\nNutrição Improvisada: Durante uma cena de Interlúdio, você pode realizar a atividade de Alimentar-se uma vez sem consumir uma de suas ações padrão de Interlúdio e sem a necessidade de possuir rações de viagem ou refeições em seu inventário, improvisando a refeição com os insumos que encontrar ao seu redor."
   },
   {
     "nome": "Ruído Branco",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 3, Treinado em Investigação ou Percepção",
-    "custo": "Passivo / 2 SAN (Ação Livre, 1x por cena)",
+    "prereq": "Intelecto 2, Treinado em Procurar ou Percepção",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "O ruído de ambientes caóticos funciona como um pano de fundo que estimula sua concentração, permitindo-lhe filtrar informações visuais e auditivas em locais movimentados. Foco no Caos: Enquanto estiver em um ambiente movimentado, barulhento ou com muitas conversas paralelas, você recebe Vantagem (+1d) em testes de Investigação e Percepção. Filtro Auditivo: Uma vez por cena, você pode gastar 2 SAN para isolar vozes específicas na multidão. A critério do Mestre, você consegue escutar claramente uma conversa distante que forneça uma pista ou informação útil para a missão."
+    "efeito": "O ruído de ambientes caóticos funciona como um pano de fundo que estimula sua concentração, permitindo-lhe filtrar informações visuais e auditivas em locais movimentados.\nFoco no Caos: Enquanto estiver em um ambiente movimentado, barulhento ou com muitas conversas paralelas, você recebe Vantagem em testes de Procurar e Percepção.\nFiltro Auditivo: Uma vez por cena, você pode gastar 1 SAN para isolar vozes específicas na multidão. A critério do Mestre, você consegue escutar claramente uma conversa distante que forneça uma pista ou informação útil para a missão."
   },
   {
     "nome": "Uma Última Olhada",
     "classificacao": "Tier I",
-    "prereq": "Intelecto 2, Treinado em Investigação",
-    "custo": "2 SAN (Gatilho na última rodada da cena, 1x por cena)",
-    "alcance": "Pessoal / Grupo",
-    "efeito": "É melhor prevenir do que remediar. Ao perceber que o tempo para examinar uma área está no fim, você coordena um esforço final de busca com sua equipe. Tempo Extra de Análise: Na última rodada de uma cena de Investigação com limite de tempo, você pode gastar 2 SAN para extrair mais alguns minutos de análise antes que a situação mude. Em termos de regras, o limite de rodadas disponíveis para a cena aumenta em +1 rodada. Esta habilidade só pode ser ativada uma única vez por cena."
+    "prereq": "Intelecto 2, Treinado em Procurar",
+    "custo": "1 SAN",
+    "alcance": "Pessoal",
+    "efeito": "É melhor prevenir do que remediar. Ao perceber que o tempo para examinar uma área está no fim, você coordena um esforço final de busca com sua equipe.\nTempo Extra de Análise: Na última rodada de uma cena de Investigação com limite de tempo, você pode gastar 1 SAN para extrair mais alguns minutos de análise antes que a situação mude. Em termos de regras, o limite de rodadas disponíveis para a cena aumenta em +1 rodada. Esta habilidade só pode ser ativada uma única vez por cena."
   },
   {
     "nome": "Apaixonado por Veículos",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2",
+    "prereq": "Agilidade 2, Treinado em Pilotagem",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu entusiasmo e domínio técnico sobre máquinas e automóveis transformam sua relação com veículos e pilotagem. Especialização em Pilotagem: Você recebe +2 de bônus nos seus testes de Pilotagem. Direção Defensiva: Qualquer teste realizado com o objetivo direto de garantir a integridade física ou a segurança do veículo sob seu comando (a critério do Mestre) recebe +2 de bônus. Regalia Adicional: Se estiver utilizando as regras de Veículos Operacionais, você pode adicionar 1 Regalia extra ao seu veículo principal. Esta regalia não conta para o limite máximo de regalias do veículo."
+    "efeito": "Seu entusiasmo e domínio técnico sobre máquinas e automóveis transformam sua relação com veículos e pilotagem.\nEspecialização em Pilotagem: Você recebe +2 de bônus nos seus testes de Pilotagem.\nDireção Defensiva: Qualquer teste realizado com o objetivo direto de garantir a integridade física ou a segurança do veículo sob seu comando (a critério do Mestre) recebe +2 de bônus.\nRegalia Adicional: Você pode adicionar 1 Regalia extra ao seu veículo principal. Esta regalia não conta para o limite máximo de regalias do veículo."
   },
   {
     "nome": "Desafiar o Ego",
     "classificacao": "Tier I",
     "prereq": "Presença 2",
-    "custo": "2 SAN (Reação / 1x por rodada)",
+    "custo": "1 SAN",
     "alcance": "Curto (9m)",
-    "efeito": "Você utiliza palavras afiadas seja por provação ou incentivo ostensivo para atiçar o orgulho de um companheiro no exato momento em que ele desfere um golpe. Esporão Psíquico: Uma vez por rodada, quando presenciar um aliado realizando um ataque contra um alvo que você possa ver, você pode gastar uma Reação e 2 SAN para gritar uma provocação ou incentivo a ele. Resultado do Ataque: Se o ataque acertar: O aliado adiciona um bônus de dano extra ao golpe igual ao seu valor de Presença. Se o ataque errar: O foco do aliado não foi afetado e você recupera os 2 SAN gastos na reação."
+    "efeito": "Você utiliza palavras afiadas — seja por provação ou incentivo ostensivo — para atiçar o orgulho de um companheiro no exato momento em que ele desfere um golpe.\nEsporão Psíquico: Uma vez por rodada, quando presenciar um aliado realizando um ataque contra um alvo que você possa ver, você pode gastar uma Reação e 1 SAN para gritar uma provocação ou incentivo a ele, o aliado adiciona um bônus de dano ao golpe igual ao seu valor de Presença."
   },
   {
     "nome": "Direção Defensiva",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2 ou Treinado em Pilotagem",
+    "prereq": "Agilidade 2, Treinado em Pilotagem",
     "custo": "Passivo",
-    "alcance": "Pessoal / Veículo sob seu comando",
-    "efeito": "Seu senso de preservação e domínio ao volante garantem manobras evasivas que protegem o veículo e seus ocupantes durante perseguições e tiroteios. Treinamento Veicular: Você se torna Treinado na perícia Pilotagem. Se já for Treinado nesta perícia, recebe +2 de bônus nos seus testes de Pilotagem. Escudo Evasivo: Enquanto você estiver dirigindo um veículo, você e todos os passageiros a bordo recebem +2 de bônus na Defesa e +2 em todos os testes de resistência contra ameaças externas. Proteção Veicular: Se estiver utilizando as regras de Veículos Operacionais, o próprio veículo sob sua direção também recebe +2 de bônus na Defesa."
+    "alcance": "Pessoal",
+    "efeito": "Seu senso de preservação e domínio ao volante garantem manobras evasivas que protegem o veículo e seus ocupantes durante perseguições e tiroteios.\nTreinamento Veicular: Você recebe +2 de bônus nos seus testes de Pilotagem.\nEscudo Evasivo: Enquanto você estiver dirigindo um veículo, você e todos os passageiros a bordo recebem +2 de bônus na Defesa e +2 em todos os testes de resistência contra ameaças externas ao veículo.\nProteção Veicular: O veículo sob sua direção também recebe +5 de RD."
   },
   {
     "nome": "Adaptação Climática",
     "classificacao": "Tier I",
-    "prereq": "Vigor 2",
+    "prereq": "Vigor 2, Treinado em Fortitude",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Através de condicionamento físico rigoroso e exposição controlada a temperaturas extremas, seu organismo desenvolveu alta tolerância ao estresse térmico ambiental. Resistência Física: Você recebe +2 de bônus em testes da perícia Fortitude. Imunidade Ambiental: Você se torna completamente imune a danos, penalidades e desgastes decorrentes de exposições a clima muito quente, muito frio, calor extremo ou frio extremo."
+    "efeito": "Através de condicionamento físico rigoroso e exposição controlada a temperaturas extremas, seu organismo desenvolveu alta tolerância ao estresse térmico ambiental.\nResistência Física: Você recebe +2 de bônus em testes da perícia Fortitude.\nImunidade Ambiental: Você se torna completamente imune a danos, penalidades e desgastes decorrentes de exposições a clima muito quente, muito frio, calor extremo ou frio extremo."
   },
   {
     "nome": "Especialista em Armas Improvisadas",
     "classificacao": "Tier I",
     "prereq": "Força 2 ou Agilidade 2, Treinado em Luta",
     "custo": "Passivo",
-    "alcance": "Pessoal / Alcance do Objeto",
-    "efeito": "Você transformou o ambiente ao seu redor em um arsenal. Qualquer objeto ao seu alcance pode ser empunhado com eficácia mortal. Empunhadura Versátil: Você não sofre a penalidade padrão em testes de ataque ao utilizar armas improvisadas (como garrafas quebradas, cadeiras, tubulações ou ferramentas). Impacto Brutal: Suas rolagens de dano com armas improvisadas recebem +1 dado de dano adicional do mesmo tipo do objeto utilizado (por exemplo, um cano de ferro ou cadeira que causaria 1d6 de dano de impacto passa a causar 2d6)."
+    "alcance": "Pessoal",
+    "efeito": "Você transformou o ambiente ao seu redor em um arsenal. Qualquer objeto ao seu alcance pode ser empunhado com eficácia mortal.\nImpacto Brutal: Suas rolagens de dano com armas improvisadas recebem +1 dado de dano adicional do mesmo tipo do objeto utilizado (por exemplo, um cano de ferro ou cadeira que causaria 1d6 de dano de impacto passa a causar 2d6).\nAbrir o Arsenal: Você recebe +2 nos testes de Percepção que tenham como objetivo encontrar armas improvisadas."
   },
   {
     "nome": "Muito Sorrateiro",
@@ -1523,7 +1525,8 @@
     "prereq": "Luta ou Pontaria, Ocultismo",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você entrelaça a execução de golpes físicos com a canalização mística, utilizando a trajetória da sua arma para traçar os sigilos do ritual no ar. Ataque Catalisador: Ao realizar uma Ação Padrão para Atacar, você pode gastar 1 SAN para que o próprio golpe substitua e cumpra o 1º Turno de um ritual que pretenda conjurar." },
+    "efeito": "Você entrelaça a execução de golpes físicos com a canalização mística, utilizando a trajetória da sua arma para traçar os sigilos do ritual no ar. Ataque Catalisador: Ao realizar uma Ação Padrão para Atacar, você pode gastar 1 SAN para que o próprio golpe substitua e cumpra o 1º Turno de um ritual que pretenda conjurar."
+  },
   {
     "nome": "Domínio Esotérico",
     "classificacao": "Tier II",
@@ -1881,7 +1884,7 @@
     "classificacao": "Tier III",
     "prereq": "Expert em Ocultismo e Afinidade com o Elemento Escolhido",
     "custo": "Nenhum",
-    "alcance":"Nenhum",
+    "alcance": "Nenhum",
     "efeito": "Sua compreensão teórica fundiu-se à sua essência elementar, permitindo canalizar anomalias supremas. \nAcesso ao 4º Círculo: Você desbloqueia a capacidade de aprender e conjurar rituais de 4º Círculo pertencentes ao elemento da sua Afinidade. \nAprendizado Imediato: Ao adquirir esta habilidade, você aprende automaticamente 1 Ritual de 4º Círculo do seu elemento de Afinidade (contando normalmente no seu Limite de Rituais Conhecidos), sem precisar avançar uma casa adicional na Trilha por este aprendizado."
   },
   {
@@ -2015,81 +2018,82 @@
   {
     "nome": "Técnica Letal",
     "classificacao": "Tier I",
-    "prereq": "Forca 2, Treinado em Luta",
+    "prereq": "Força 2, Treinado em Luta",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Você tem golpes mais poderosos que o normal. GOLPE DEVASTADOR: Você recebe +2 na Rolagem de Dano em todos os seus ataques corpo a corpo."
+    "efeito": "Você tem golpes mais poderosos que o normal.\nGolpe Devastador: Você recebe +2 na Rolagem de Dano em todos os seus ataques corpo a corpo."
   },
   {
     "nome": "Adepto do Escuro",
     "classificacao": "Tier I",
-    "prereq": "Agilidade 2, Treinado em Furtividade",
+    "prereq": "Presença 2, Treinado em Percepção",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seus olhos e sentidos são altamente adaptados a locais com pouca iluminação, permitindo que você note detalhes e navegue no escuro onde outros só veem sombras. VISÃO NAS SOMBRAS: Você ignora as penalidades e os efeitos de Camuflagem (Leve ou Total) causados por escuridão natural ou penumbra. ATENÇÃO NO ESCURO: Você recebe +2 em testes de Percepção e Procurar realizados em ambientes com iluminação reduzida ou precária (como penumbra, salas iluminadas apenas por velas/lanternas, ao crepúsculo, etc.)."
+    "efeito": "Seus olhos e sentidos são altamente adaptados a locais com pouca iluminação, permitindo que você note detalhes e navegue no escuro onde outros só veem sombras.\nVisão nas Sombras: Você ignora as penalidades e os efeitos de camuflagem causados por escuridão natural ou penumbra.\nAtenção no Escuro: Você recebe +2 em testes de Percepção e Procurar realizados em ambientes com iluminação reduzida ou precária."
   },
   {
     "nome": "Aura de Confiança",
     "classificacao": "Tier I",
-    "prereq": "Presenca 2, Treinado em Diplomacia",
+    "prereq": "Presença 2, Treinado em Diplomacia",
     "custo": "Passivo",
     "alcance": "Médio",
-    "efeito": "Todos os seus aliados em alcance médio recebem +2 em testes de Iniciativa e +2 em testes de resistência contra Presença Perturbadora e efeitos de medo ou insanidade. Este bônus não afeta você."
+    "efeito": "Todos os seus aliados em alcance médio recebem +2 em testes de resistência contra Presença Perturbadora e efeitos de medo ou insanidade. Este bônus não afeta você."
   },
   {
     "nome": "Paramédico",
     "classificacao": "Tier I",
     "prereq": "Intelecto 2, Treinado em Medicina",
-    "custo": "1 SAN (escalonável)",
+    "custo": "1 SAN",
     "alcance": "Adjacente ou Pessoal",
-    "efeito": "Com uma Ação Padrão, você aplica curativos rápidos, torniquetes ou estimulantes de emergência em campo. Você gasta 1 SAN para restaurar 1d6 + Intelecto Pontos de Vida (PV) de si mesmo ou de um aliado adjacente. \nTrava de Tolerância: Um mesmo indivíduo só pode recuperar PV por meio desta habilidade uma vez por cena (aplicações repetidas no mesmo alvo durante a mesma cena não surtem efeito). \nEvolução por Nível: A eficiência da sua intervenção aumenta conforme o seu nível, permitindo gastar +1 SAN adicional por dado extra de cura: \nVeterano: Até 3d6 + Intelecto PV; \nExpert: Até 5d6 + Intelecto PV." },
+    "efeito": "Com uma Ação Padrão, você aplica curativos rápidos, torniquetes ou estimulantes de emergência em campo. Você gasta 1 SAN para restaurar 1d6 + Intelecto Pontos de Vida (PV) de si mesmo ou de um aliado adjacente.\nTrava de Tolerância: Um mesmo indivíduo só pode recuperar PV por meio desta habilidade uma vez por cena (aplicações repetidas no mesmo alvo durante a mesma cena não surtem efeito).\nEvolução por Nível: A eficiência da sua intervenção aumenta conforme o seu nível, permitindo gastar +1 SAN adicional por dado extra de cura:\nVeterano: Até 3d6 + Intelecto PV;\nExpert: Até 5d6 + Intelecto PV."
+  },
   {
     "nome": "Ataque Furtivo",
     "classificacao": "Tier I",
     "prereq": "Agilidade 2, Treinado em Furtividade",
     "custo": "1 SAN (escalonável)",
     "alcance": "Adjacente ou Curto",
-    "efeito": "Uma vez por rodada, ao acertar um ataque corpo a corpo ou em alcance curto com uma arma de disparo contra um alvo desprevenido ou que você esteja flanqueando, você pode gastar 1 SAN para causar +1d6 adicional do mesmo tipo da arma. Evolução por Treinamento: O limite de dano adicional aumenta conforme o seu treinamento, permitindo gastar +1 SAN adicional por dado de dano: Treinado em Furtividade: +1d6 de dano (Custo: 1 SAN). Veterano em Furtividade: Até +2d6 de dano (Custo máximo: 2 SAN). Expert em Furtividade: Até +3d6 de dano (Custo máximo: 3 SAN)."
+    "efeito": "Uma vez por rodada, ao acertar um ataque corpo a corpo ou em alcance curto com uma arma de disparo contra um alvo desprevenido ou que você esteja flanqueando, você pode gastar 1 SAN para causar +1d6 adicional do mesmo tipo da arma.\nEvolução por Treinamento: O limite de dano adicional aumenta conforme o seu treinamento, permitindo gastar +1 SAN adicional por dado de dano:\nTreinado em Furtividade: +1d6 de dano (Custo: 1 SAN).\nVeterano em Furtividade: Até +2d6 de dano (Custo máximo: 2 SAN).\nExpert em Furtividade: Até +3d6 de dano (Custo máximo: 3 SAN)."
   },
   {
     "nome": "Valentão",
     "classificacao": "Tier I",
-    "prereq": "Forca 2, Treinado em Intimidação",
+    "prereq": "Força 2, Treinado em Intimidação",
     "custo": "1 SAN",
-    "alcance": "Curto",
-    "efeito": "Uso de intimidação física e presença opressora. IMPOSIÇÃO FÍSICA: Você pode usar seu atributo Força no lugar de Presença para realizar testes da perícia Intimidação. GRITO DE AMEAÇA: Uma vez por cena, você pode gastar 1 SAN para realizar um teste de Intimidação para assustar ou abalar um inimigo em alcance curto como uma Ação Livre durante o seu turno."
+    "alcance": null,
+    "efeito": "Imposição Física: Você pode usar seu atributo Força no lugar de Presença para realizar testes da perícia Intimidação.\nGrito de Ameaça: Uma vez por cena, você pode gastar 1 SAN para realizar um teste de Intimidação para assustar ou abalar um inimigo em alcance curto como uma Ação de Movimento durante o seu turno."
   },
   {
     "nome": "Estudar Fraquezas",
     "classificacao": "Tier I",
     "prereq": "Intelecto 2, Treinado em Sobrevivência ou Luta",
-    "custo": "Variável",
-    "alcance": "Variável",
-    "efeito": "Análise tática e dedução de pontos fracos de alvos. ANÁLISE BREVE: Ao estudar uma pista ligada a um ser, culto ou criatura específica durante um tempo de descanso ou preparação, o Mestre revela 1 informação vital sobre o alvo (como seu Elemento/Origem, Vulnerabilidade, RD, Fraqueza ou Habilidade Chave). VANTAGEM TÁTICA: Você e seus aliados que ouvirem o seu relatório recebem +2 em testes de perícia e testes de resistência diretamente relacionados àquele alvo até o final da missão."
+    "custo": null,
+    "alcance": null,
+    "efeito": "Análise Breve: Ao estudar uma pista ligada a um ser, culto ou criatura específica durante um tempo de descanso ou preparação, o Mestre revela 1 informação vital sobre o alvo (como seu Elemento/Origem, Vulnerabilidade, RD, Fraqueza ou Habilidade Chave).\nVantagem Tática: Você e seus aliados que ouvirem o seu relatório recebem +2 em testes de perícia e testes de resistência diretamente relacionados àquele alvo até o final da missão."
   },
   {
     "nome": "Sombra Fugaz",
     "classificacao": "Tier I",
     "prereq": "Agilidade 2, Treinado em Furtividade",
     "custo": "1 SAN",
-    "alcance": "Pessoal",
-    "efeito": "Ao realizar um ataque ou executar uma ação chamativa/ruidosa, você pode gastar 1 SAN para realizar um teste de Furtividade imediatamente para tentar se esconder (ou permanecer escondido) sem sofrer las penalidades normais por ter revelado sua posição."
+    "alcance": null,
+    "efeito": "Ao realizar um ataque ou executar uma ação chamativa/ruidosa, você pode gastar 1 SAN para realizar um teste de Furtividade imediatamente para tentar se esconder (ou permanecer escondido) sem sofrer as penalidades normais por ter revelado sua posição."
   },
   {
     "nome": "Camuflar Ocultismo",
     "classificacao": "Tier I",
     "prereq": "Intelecto 2, Treinado em Ocultismo",
     "custo": "1 SAN",
-    "alcance": "Pessoal",
-    "efeito": "Você oculta suas marcas rituais e canaliza o Paranormal sem denunciar sua presença. SIGILOS OCULTOS: Como uma Ação Livre, você torna seus símbolos e marcas invisíveis para outras pessoas. CONJURAÇÃO DISCRETA: Gastando 1 SAN ao conjurar um ritual, você ignora a necessidade de voz, gestos e componentes (podendo conjurar mesmo amordaçado ou preso), isso não diminui ações na hora de conjurar o ritual, só torna ele discreto. INFILTRAÇÃO MÍSTICA: O aumento de visibilidade ou a penalidade na Furtividade por conjurar um ritual durante uma cena de furtividade é reduzido em 1 nível."
+    "alcance": null,
+    "efeito": "Você oculta suas marcas rituais e canaliza o Paranormal sem denunciar sua presença.\nSigilos Ocultos: Como uma Ação Livre, você torna seus símbolos e marcas invisíveis para outras pessoas.\nConjuração Discreta: Gastando 1 SAN ao conjurar um ritual, você ignora a necessidade de voz, gestos e componentes (podendo conjurar mesmo amordaçado ou preso), isso não diminui ações na hora de conjurar o ritual, só torna ele discreto.\nInfiltração Mística: O aumento de visibilidade ou a penalidade na Furtividade por conjurar um ritual durante uma cena de furtividade é reduzido em 1 nível."
   },
   {
     "nome": "Saber Ampliado",
     "classificacao": "Tier I",
     "prereq": "Intelecto 2, Treinado em Ocultismo",
-    "custo": "Variável",
-    "alcance": "Pessoal",
-    "efeito": "Sua dedicação aos estudos do Paranormal expande sua mente, permitindo memorizar e canalizar mais manifestações do que a maioria dos praticantes. CRESCIMENTO MÍSTICO: Sempre que você passar a ter acesso a um novo Círculo de rituais, você aprende imediatamente 1 ritual adicional daquele novo Círculo. FORA DO LIMITE: Os rituais aprendidos por meio desta habilidade não contam no seu limite total de rituais conhecidos."
+    "custo": null,
+    "alcance": null,
+    "efeito": "Sua dedicação aos estudos do Paranormal expande sua mente, permitindo memorizar e canalizar mais manifestações do que a maioria dos praticantes.\nCrescimento Místico: Sempre que você passar a ter acesso a um novo Círculo de rituais, você aprende imediatamente 1 ritual adicional daquele novo Círculo.\nFora do Limite: Os rituais aprendidos por meio desta habilidade não contam no seu limite total de rituais conhecidos."
   },
   {
     "nome": "Revidar",
@@ -2161,7 +2165,8 @@
     "prereq": "Intelecto 4, Expert em Ocultismo",
     "custo": "2 SAN",
     "alcance": "Pessoal",
-    "efeito": "Sua velocidade e precisão ao traçar sigilos e manipular insumos reduzem drasticamente o tempo necessário para manifestar o paranormal. Aceleração Mística: Quando você pagar +2 de SAN para acelerar o tempo de um ritual, você acelera 2 turnos ao invés de 1."  },
+    "efeito": "Sua velocidade e precisão ao traçar sigilos e manipular insumos reduzem drasticamente o tempo necessário para manifestar o paranormal. Aceleração Mística: Quando você pagar +2 de SAN para acelerar o tempo de um ritual, você acelera 2 turnos ao invés de 1."
+  },
   {
     "nome": "Grimório Ritualístico",
     "classificacao": "Tier II",
@@ -2321,5 +2326,5 @@
     "custo": "3 SAN",
     "alcance": "Toque",
     "efeito": "Você utiliza técnicas de hipnose avançada, gatilhos psicológicos e indução mental para reescrever temporariamente os bloqueios e memórias de um aliado, despertando aptidões latentes. CONDICIONAMENTO NEURAL: Durante uma Cena de Interlúdio, você pode gastar 3 SAN e a Ação de Interlúdio de um aliado voluntário para reprogramar os padrões mentais do alvo. APTIDÃO ENXERTADA: Até a próxima Cena de Interlúdio (ou fim da missão), o aliado afetado ganha temporariamente o uso de 1 Habilidade de Tier I ou Tier II à escolha dele, acreditando genuinamente que sempre dominou aquela técnica. O aliado deve cumprir todos os pré-requisitos do poder escolhido. LIMITE PSÍQUICO: Um personagem só pode manter 1 habilidade temporária proveniente desta reprogramação por vez."
-  } 
+  }
 ]

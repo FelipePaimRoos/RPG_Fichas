@@ -12,7 +12,7 @@ import 'package:app_flutter/shared/widgets/section_card.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// 2. Atributos Base — cinco caixas com dados (d4…d20) e DT.
+/// 2. Atributos Base — cinco controles compactos de dado e DT.
 class AttributesSection extends ConsumerWidget {
   /// Cria a seção.
   const AttributesSection({required this.characterId, super.key});
@@ -22,8 +22,7 @@ class AttributesSection extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final character =
-        ref.watch(sheetProvider(characterId)).requireValue;
+    final character = ref.watch(sheetProvider(characterId)).requireValue;
     final vm = ref.read(sheetProvider(characterId).notifier);
     final progressao =
         ref.watch(progressaoProvider).value ?? <ProgressionRow>[];
@@ -32,19 +31,19 @@ class AttributesSection extends ConsumerWidget {
     final restantes = derived.pontosAtributoRestantes;
     final (statusText, statusColor) = switch (true) {
       _ when restantes > 0 => (
-          'Você tem $restantes ponto${restantes == 1 ? '' : 's'} de atributo '
-              'não gasto${restantes == 1 ? '' : 's'}.',
-          AppColors.accentCyan,
-        ),
+        'Você tem $restantes ponto${restantes == 1 ? '' : 's'} de atributo '
+            'não gasto${restantes == 1 ? '' : 's'}.',
+        AppColors.accentCyan,
+      ),
       _ when restantes < 0 => (
-          'Atributos excedem o limite em ${restantes.abs()} '
-              'ponto${restantes == -1 ? '' : 's'}.',
-          AppColors.accentRed,
-        ),
+        'Atributos excedem o limite em ${restantes.abs()} '
+            'ponto${restantes == -1 ? '' : 's'}.',
+        AppColors.accentRed,
+      ),
       _ => (
-          'Todos os pontos de atributo foram distribuídos.',
-          AppColors.textMuted,
-        ),
+        'Todos os pontos de atributo foram distribuídos.',
+        AppColors.textMuted,
+      ),
     };
 
     return SectionCard(
@@ -52,15 +51,18 @@ class AttributesSection extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          AutoGrid.grid5([
-            for (final attribute in AttributeId.values)
-              _AttributeBox(
-                characterId: characterId,
-                attribute: attribute,
-                vm: vm,
-                character: character,
-              ),
-          ]),
+          AutoGrid(
+            minItemWidth: 110,
+            gap: AppSpacing.grid5,
+            children: [
+              for (final attribute in AttributeId.values)
+                _AttributeBox(
+                  attribute: attribute,
+                  vm: vm,
+                  character: character,
+                ),
+            ],
+          ),
           const SizedBox(height: 12),
           Text(
             statusText,
@@ -74,28 +76,26 @@ class AttributesSection extends ConsumerWidget {
 
 class _AttributeBox extends StatelessWidget {
   const _AttributeBox({
-    required this.characterId,
     required this.attribute,
     required this.vm,
     required this.character,
   });
 
-  final String characterId;
   final AttributeId attribute;
   final SheetViewModel vm;
   final Character character;
 
   @override
   Widget build(BuildContext context) {
-    final state = character.atributos
-        .firstWhere((a) => a.nome == attribute.jsonName);
+    final state = character.atributos.firstWhere(
+      (a) => a.nome == attribute.jsonName,
+    );
     return DiceShapeBox(
       label: attribute.label,
       shape: diceShapeForValue(state.valor),
       value: state.valor,
       dt: AttributeRules.dt(state.valor, character.nivel),
-      onChanged: (value) =>
-          vm.setAtributo(attribute.jsonName, valor: value),
+      onChanged: (value) => vm.setAtributo(attribute.jsonName, valor: value),
     );
   }
 }

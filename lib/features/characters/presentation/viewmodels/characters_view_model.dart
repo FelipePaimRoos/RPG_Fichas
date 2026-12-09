@@ -37,7 +37,7 @@ class CharactersViewModel extends AsyncNotifier<List<CharacterSummary>> {
       ..vidaAtual = comAuto.vidaMax
       ..sanidadeAtual = comAuto.sanidadeMax;
     await repository.save(comAuto);
-    await refresh();
+    refresh();
     return id;
   }
 
@@ -79,14 +79,14 @@ class CharactersViewModel extends AsyncNotifier<List<CharacterSummary>> {
       catalogos: catalogos,
     );
     await repository.save(character);
-    await refresh();
+    refresh();
     return id;
   }
 
   /// Exclui a ficha após confirmação (a confirmação é da tela).
   Future<void> deleteCharacter(String id) async {
     await ref.watch(characterRepositoryProvider).delete(id);
-    await refresh();
+    refresh();
   }
 
   /// Exporta a ficha como JSON (envelope do web). Retorna mensagem para o
@@ -134,8 +134,8 @@ class CharactersViewModel extends AsyncNotifier<List<CharacterSummary>> {
   }
 
   /// Recarrega a lista.
-  Future<void> refresh() async {
-    ref.invalidate(charactersProvider);
+  void refresh() {
+    ref.invalidateSelf();
   }
 }
 

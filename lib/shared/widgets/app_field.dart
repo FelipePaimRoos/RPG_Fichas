@@ -29,6 +29,7 @@ class FieldLabel extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Row(
+          mainAxisSize: MainAxisSize.min,
           children: [
             Flexible(
               child: Text(
@@ -39,10 +40,7 @@ class FieldLabel extends StatelessWidget {
                 ),
               ),
             ),
-            if (trailing != null) ...[
-              const SizedBox(width: 8),
-              trailing!,
-            ],
+            if (trailing != null) ...[const SizedBox(width: 8), trailing!],
           ],
         ),
         const SizedBox(height: 4),
@@ -156,19 +154,19 @@ class _BoundTextFieldState extends State<BoundTextField> {
 
   @override
   Widget build(BuildContext context) {
-    final field = TextField(      controller: _controller,
+    final field = TextField(
+      controller: _controller,
       focusNode: _focus,
       readOnly: widget.readOnly,
       textAlign: widget.textAlign,
       maxLines: widget.maxLines,
       minLines: widget.minLines,
-      keyboardType:
-          widget.numeric ? TextInputType.number : null,
+      keyboardType: widget.numeric ? TextInputType.number : null,
       inputFormatters: widget.numeric
           ? [FilteringTextInputFormatter.allow(RegExp('-?[0-9]'))]
           : null,
-      style: widget.style ??
-          const TextStyle(color: Colors.white, fontSize: 15.2),
+      style:
+          widget.style ?? const TextStyle(color: Colors.white, fontSize: 15.2),
       onChanged: widget.onChanged,
       decoration: InputDecoration(
         hintText: widget.hint,
@@ -188,8 +186,9 @@ class _BoundTextFieldState extends State<BoundTextField> {
         contentPadding: widget.padding,
       ),
     );
-    final wrapped =
-        widget.expanded ? SizedBox(width: double.infinity, child: field) : field;
+    final wrapped = widget.expanded
+        ? SizedBox(width: double.infinity, child: field)
+        : field;
     return widget.width == null
         ? wrapped
         : SizedBox(width: widget.width, child: field);
@@ -310,8 +309,7 @@ class AppDropdown extends StatelessWidget {
           borderRadius: BorderRadius.circular(AppRadii.input),
           borderSide: const BorderSide(color: AppColors.primary),
         ),
-        contentPadding:
-            const EdgeInsets.symmetric(horizontal: 8, vertical: 10),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 8, vertical: 10),
       ),
     );
     return expanded ? dropdown : SizedBox(width: 160, child: dropdown);

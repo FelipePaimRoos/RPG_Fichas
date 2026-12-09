@@ -28,9 +28,7 @@ class _CombatSectionState extends ConsumerState<CombatSection> {
 
   @override
   Widget build(BuildContext context) {
-    final character = ref
-        .watch(sheetProvider(widget.characterId))
-        .requireValue;
+    final character = ref.watch(sheetProvider(widget.characterId)).requireValue;
 
     return SectionCard(
       title: 'Combate / Testes de Ataque',
@@ -82,8 +80,9 @@ class _AttackCard extends StatelessWidget {
     final valorAtributo = character.atributos
         .firstWhere((a) => a.nome == entry.atributo)
         .valor;
-    final indexPericia =
-        character.pericias.indexWhere((p) => p.nome == entry.periciaNome);
+    final indexPericia = character.pericias.indexWhere(
+      (p) => p.nome == entry.periciaNome,
+    );
     final treinoPericia = indexPericia >= 0
         ? character.pericias[indexPericia].treinamento
         : 'Destreinado';
@@ -95,6 +94,7 @@ class _AttackCard extends StatelessWidget {
       bonusDado: entry.bonusDado,
       bonusFixo: entry.bonusFixo,
       acaoArriscada: entry.acaoArriscada,
+      critico: entry.critico,
       arma: armaSelecionada,
     );
 
@@ -156,10 +156,7 @@ class _AttackCard extends StatelessWidget {
                           value: entry.atributo,
                           items: [
                             for (final attribute in AttributeId.values)
-                              (
-                                attribute.jsonName,
-                                attribute.label,
-                              ),
+                              (attribute.jsonName, attribute.label),
                           ],
                           onChanged: (value) {
                             entry.atributo = value;
@@ -305,10 +302,7 @@ class _ResultColumn extends StatelessWidget {
         children: [
           Text(
             label,
-            style: const TextStyle(
-              color: AppColors.textMuted,
-              fontSize: 12.8,
-            ),
+            style: const TextStyle(color: AppColors.textMuted, fontSize: 12.8),
           ),
           Text(
             value,

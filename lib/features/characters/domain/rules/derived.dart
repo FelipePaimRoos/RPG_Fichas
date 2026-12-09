@@ -43,8 +43,9 @@ DerivedStats computeDerived(
     return Dice.averageRoll(faces) + state.bonus;
   }
 
-  final bloqueio = mediaDe('Fortitude');
-  final esquiva = character.defesaAtual + mediaDe('Reflexos');
+  final bloqueio = character.bloqueioManual ?? mediaDe('Fortitude');
+  final esquiva =
+      character.esquivaManual ?? character.defesaAtual + mediaDe('Reflexos');
 
   // Deslocamento: penalidade de carga em pares de excesso.
   final baseM = character.deslocamentoBase;
@@ -83,8 +84,8 @@ DerivedStats computeDerived(
     cargaAtual: cargaAtual,
     bloqueio: bloqueio,
     esquiva: esquiva,
-    deslocamentoMetros: efetivoM,
-    deslocamentoQuadrados: efetivoQ,
+    deslocamentoMetros: character.deslocamentoMetrosManual ?? efetivoM,
+    deslocamentoQuadrados: character.deslocamentoQuadradosManual ?? efetivoQ,
     pontosAtributoRestantes: disponiveis - distribuidos,
   );
 }
@@ -118,22 +119,24 @@ double calculateCurrentLoad(Character character) {
 /// Reaplica os valores automáticos respeitando as flags
 /// `autoVida`/`autoSanidade`/`autoDefesa` (`applyAutoStats` do doc).
 Character applyAutoStats(Character character, List<ProgressionRow> progressao) {
-  final derived = computeDerived(character, progressao);
   final next = character.copy();
-  if (next.autoVida) {
-    next.vidaMax = derived.vidaMaxAuto;
-    if (next.vidaAtual > next.vidaMax) {
-      next.vidaAtual = next.vidaMax;
-    }
-  }
-  if (next.autoSanidade) {
-    next.sanidadeMax = derived.sanidadeMaxAuto;
-    if (next.sanidadeAtual > next.sanidadeMax) {
-      next.sanidadeAtual = next.sanidadeMax;
-    }
-  }
-  if (next.autoDefesa) {
-    next.defesaAtual = derived.defesaAuto;
-  }
+  applyAutoStatsInPlace(next, progressao);
   return next;
+}
+
+/// Recalcula os valores automáticos da ficha sem criar outra cópia.
+void applyAutoStatsInPlace(
+  Character character,
+  List<ProgressionRow> progressao,
+) {
+  final derived = computeDerived(character, progressao);
+  if (character.autoVida) {
+    character.vidaMax = derived.vidaMaxAuto;
+  }
+  if (character.autoSanidade) {
+    character.sanidadeMax = derived.sanidadeMaxAuto;
+  }
+  if (character.autoDefesa) {
+    character.defesaAtual = derived.defesaAuto;
+  }
 }

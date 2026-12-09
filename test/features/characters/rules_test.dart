@@ -37,6 +37,18 @@ void main() {
       expect(SkillRules.limiteTreinadas(3), 6);
     });
 
+    test('perícias concedidas pela origem não consomem vagas', () {
+      final pericias = SkillRules.defaultStates()
+        ..[0] = const SkillState(
+          nome: 'Acrobacia',
+          treinamento: 'Treinado',
+          automaticoOrigem: true,
+        )
+        ..[1] = const SkillState(nome: 'Atletismo', treinamento: 'Treinado');
+
+      expect(SkillRules.contar(pericias).treinadas, 1);
+    });
+
     test('contador inclui regras de nível para veterano/expert', () {
       final texto = SkillRules.contadorTexto(
         nivel: 1,
@@ -133,6 +145,22 @@ void main() {
       expect(derived.deslocamentoMetros, 6);
       expect(derived.deslocamentoQuadrados, 4);
     });
+
+    test('valores manuais substituem os cálculos automáticos', () {
+      final character = Character(
+        id: 'manual',
+        bloqueioManual: 18,
+        esquivaManual: 21,
+        deslocamentoMetrosManual: 12,
+        deslocamentoQuadradosManual: 8,
+      );
+      final derived = computeDerived(character, progressao);
+
+      expect(derived.bloqueio, 18);
+      expect(derived.esquiva, 21);
+      expect(derived.deslocamentoMetros, 12);
+      expect(derived.deslocamentoQuadrados, 8);
+    });
   });
 
   group('ProgressionRules', () {
@@ -158,6 +186,22 @@ void main() {
       expect(result.critico, '2d6');
     });
 
+    test('crítico multiplica os dados base da arma', () {
+      const weapon = Weapon(danoBase: '2d8 + d6 + 3', critico: '19/x3');
+      final result = CombatRules.calcular(
+        valorAtributo: 2,
+        nomePericia: '',
+        treinamentoPericia: 'Destreinado',
+        bonusDado: '',
+        bonusFixo: 0,
+        acaoArriscada: 'normal',
+        critico: weapon.critico,
+        arma: weapon,
+      );
+
+      expect(result.critico, '2d6 · Arma: 6d8 + 3d6 + 3');
+    });
+
     test('ação arriscada dobra dano e penaliza o dado', () {
       final result = CombatRules.calcular(
         valorAtributo: 2,
@@ -175,22 +219,31 @@ void main() {
 
   group('Character JSON', () {
     test('round-trip preserva campos', () {
-      final character = Character(id: 'abc', nome: 'Ana', nivel: 3)
-        ..conceito = 'Detetive'
-        ..atributos[0] = const AttributeValue(
-          nome: 'forca',
-          valor: 3,
-          debilitado: false,
-        )
-        ..armas.add(
-          const Weapon(
-            nome: 'Pistola',
-            proficiencia: 'Tática',
-            danoBase: '1d6',
-            critico: 'x3',
-            tipoDano: 'Balístico',
-          ),
-        );
+      final character =
+          Character(
+              id: 'abc',
+              nome: 'Ana',
+              nivel: 3,
+              bloqueioManual: 9,
+              esquivaManual: 12,
+              deslocamentoMetrosManual: 8,
+              deslocamentoQuadradosManual: 5,
+            )
+            ..conceito = 'Detetive'
+            ..atributos[0] = const AttributeValue(
+              nome: 'forca',
+              valor: 3,
+              debilitado: false,
+            )
+            ..armas.add(
+              const Weapon(
+                nome: 'Pistola',
+                proficiencia: 'Tática',
+                danoBase: '1d6',
+                critico: 'x3',
+                tipoDano: 'Balístico',
+              ),
+            );
       final json = character.toJson();
       final restored = Character.fromJson('abc', json);
       expect(restored.nome, 'Ana');

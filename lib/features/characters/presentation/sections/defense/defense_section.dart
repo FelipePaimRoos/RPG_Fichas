@@ -1,4 +1,5 @@
 import 'package:app_flutter/app/providers.dart';
+import 'package:app_flutter/app/theme/tokens.dart';
 import 'package:app_flutter/features/catalog/catalog.dart' show ProgressionRow;
 import 'package:app_flutter/features/characters/domain/rules/derived.dart';
 import 'package:app_flutter/features/characters/presentation/viewmodels/sheet_view_model.dart';
@@ -18,30 +19,47 @@ class DefenseSection extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final character =
-        ref.watch(sheetProvider(characterId)).requireValue;
+    final character = ref.watch(sheetProvider(characterId)).requireValue;
     final vm = ref.read(sheetProvider(characterId).notifier);
     final progressao =
         ref.watch(progressaoProvider).value ?? <ProgressionRow>[];
     final derived = computeDerived(character, progressao);
+    final bloqueioAutomatico = character.bloqueioManual == null;
+    final esquivaAutomatica = character.esquivaManual == null;
 
     return SectionCard(
       title: 'Defesa e Proteções',
       child: AutoGrid.grid3([
         FieldLabel(
           label: 'Valor de Bloqueio',
+          trailing: WebCheckbox(
+            value: bloqueioAutomatico,
+            label: 'Auto',
+            labelStyle: const TextStyle(
+              color: AppColors.textMuted,
+              fontSize: 12,
+            ),
+            onChanged: (value) => vm.setAutoBloqueio(value: value),
+          ),
           child: BoundNumberField(
             value: derived.bloqueio,
-            readOnly: true,
-            onChanged: (_) {},
+            onChanged: vm.setBloqueioManual,
           ),
         ),
         FieldLabel(
           label: 'Valor de Esquiva',
+          trailing: WebCheckbox(
+            value: esquivaAutomatica,
+            label: 'Auto',
+            labelStyle: const TextStyle(
+              color: AppColors.textMuted,
+              fontSize: 12,
+            ),
+            onChanged: (value) => vm.setAutoEsquiva(value: value),
+          ),
           child: BoundNumberField(
             value: derived.esquiva,
-            readOnly: true,
-            onChanged: (_) {},
+            onChanged: vm.setEsquivaManual,
           ),
         ),
         FieldLabel(

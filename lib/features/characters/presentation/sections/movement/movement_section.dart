@@ -19,18 +19,14 @@ class MovementSection extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final character =
-        ref.watch(sheetProvider(characterId)).requireValue;
+    final character = ref.watch(sheetProvider(characterId)).requireValue;
     final vm = ref.read(sheetProvider(characterId).notifier);
     final progressao =
         ref.watch(progressaoProvider).value ?? <ProgressionRow>[];
     final derived = computeDerived(character, progressao);
-
-    const readOnlyStyle = TextStyle(
-      color: AppColors.primary,
-      fontSize: 15.2,
-      fontWeight: FontWeight.w700,
-    );
+    final deslocamentoAutomatico =
+        character.deslocamentoMetrosManual == null &&
+        character.deslocamentoQuadradosManual == null;
 
     return SectionCard(
       title: 'Deslocamento',
@@ -44,22 +40,25 @@ class MovementSection extends ConsumerWidget {
         ),
         FieldLabel(
           label: 'Deslocamento Efetivo (m)',
+          trailing: WebCheckbox(
+            value: deslocamentoAutomatico,
+            label: 'Auto',
+            labelStyle: const TextStyle(
+              color: AppColors.textMuted,
+              fontSize: 12,
+            ),
+            onChanged: (value) => vm.setAutoDeslocamento(value: value),
+          ),
           child: BoundNumberField(
             value: derived.deslocamentoMetros,
-            readOnly: true,
-            fillColor: AppColors.readOnlyBox,
-            onChanged: (_) {},
-            style: readOnlyStyle,
+            onChanged: vm.setDeslocamentoMetrosManual,
           ),
         ),
         FieldLabel(
           label: 'Deslocamento (Quadrados)',
           child: BoundNumberField(
             value: derived.deslocamentoQuadrados,
-            readOnly: true,
-            fillColor: AppColors.readOnlyBox,
-            onChanged: (_) {},
-            style: readOnlyStyle,
+            onChanged: vm.setDeslocamentoQuadradosManual,
           ),
         ),
       ]),

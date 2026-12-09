@@ -76,6 +76,7 @@ abstract final class CombatRules {
     required String bonusDado,
     required int bonusFixo,
     required String acaoArriscada,
+    String critico = 'x2',
     Weapon? arma,
   }) {
     final dadoAtr = dadoAtributo(valorAtributo);
@@ -109,8 +110,9 @@ abstract final class CombatRules {
     }
     if (bonusFixo != 0) {
       final bonusAjustado = bonusFixo * multDano;
-      danoStr +=
-          bonusAjustado > 0 ? ' + $bonusAjustado' : ' - ${bonusAjustado.abs()}';
+      danoStr += bonusAjustado > 0
+          ? ' + $bonusAjustado'
+          : ' - ${bonusAjustado.abs()}';
     }
 
     final multCrit = multDano * 2;
@@ -121,6 +123,12 @@ abstract final class CombatRules {
         critStr += ' + $bonusCrit';
       }
     }
+    final armaDanoCritico = arma?.danoBase.trim() ?? '';
+    if (armaDanoCritico.isNotEmpty) {
+      final multiplicadorCritico = _multiplicadorCritico(critico);
+      critStr +=
+          ' · Arma: ${_multiplicarDados(armaDanoCritico, multiplicadorCritico)}';
+    }
 
     return AttackResult(
       dadoAtaque: dadoFinalStr,
@@ -128,4 +136,16 @@ abstract final class CombatRules {
       critico: critStr,
     );
   }
+
+  static int _multiplicadorCritico(String critico) {
+    final match = RegExp(r'[xX]\s*(\d+)').firstMatch(critico);
+    final multiplicador = int.tryParse(match?.group(1) ?? '');
+    return multiplicador == null ? 2 : multiplicador.clamp(1, 100);
+  }
+
+  static String _multiplicarDados(String dano, int multiplicador) => dano
+      .replaceAllMapped(RegExp(r'(\d*)d(\d+)', caseSensitive: false), (match) {
+        final quantidade = int.tryParse(match.group(1) ?? '') ?? 1;
+        return '${quantidade * multiplicador}d${match.group(2)}';
+      });
 }

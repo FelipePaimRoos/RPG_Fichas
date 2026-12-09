@@ -2,8 +2,7 @@ import 'dart:async';
 
 import 'package:app_flutter/app/providers.dart';
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:app_flutter/features/catalog/catalog.dart'
-    show Ability;
+import 'package:app_flutter/features/catalog/catalog.dart' show Ability;
 import 'package:app_flutter/features/catalog/presentation/pickers/ability_picker.dart';
 import 'package:app_flutter/features/characters/presentation/viewmodels/sheet_view_model.dart';
 import 'package:app_flutter/shared/widgets/app_button.dart';
@@ -13,6 +12,7 @@ import 'package:app_flutter/shared/widgets/delete_card_button.dart';
 import 'package:app_flutter/shared/widgets/section_card.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
+
 /// 10. Habilidades — contador de slots + lista de cards em linha
 /// (manuais + automáticas de origem/perfil).
 class AbilitiesSection extends ConsumerWidget {
@@ -24,14 +24,15 @@ class AbilitiesSection extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final character =
-        ref.watch(sheetProvider(characterId)).requireValue;
+    final character = ref.watch(sheetProvider(characterId)).requireValue;
     final vm = ref.read(sheetProvider(characterId).notifier);
-    final progressao =
-        ref.watch(progressaoProvider).value ?? const [];
+    final progressao = ref.watch(progressaoProvider).value ?? const [];
 
     final slotsLiberados = progressao
-        .where((row) => row.categoria == 'Habilidade' && row.nivel <= character.nivel)
+        .where(
+          (row) =>
+              row.categoria == 'Habilidade' && row.nivel <= character.nivel,
+        )
         .length;
     final slotsUsados = character.habilidades
         .where((habilidade) => !habilidade.automatico)
@@ -91,16 +92,13 @@ class AbilitiesSection extends ConsumerWidget {
   }) {
     final character = vm.current;
     final isEdit = index != null;
-    final initial = isEdit ? character.habilidades[index] : null;
-    if (!isEdit && inicial != null) {
-      // Fluxo do catálogo: pré-preencher e deixar o usuário salvar.
-    }
+    final initial = isEdit ? character.habilidades[index] : inicial;
     final readOnly = initial != null && initial.automatico;
     final titulo = !isEdit
         ? 'Nova Habilidade'
         : readOnly
-            ? _tituloAutomatica(initial)
-            : 'Editar Habilidade';
+        ? _tituloAutomatica(initial)
+        : 'Editar Habilidade';
     unawaited(
       showAppModal(
         context: context,
@@ -225,8 +223,7 @@ class _AbilityCard extends StatelessWidget {
                           ),
                           decoration: BoxDecoration(
                             color: AppColors.detailBg,
-                            borderRadius:
-                                BorderRadius.circular(AppRadii.input),
+                            borderRadius: BorderRadius.circular(AppRadii.input),
                           ),
                           child: Text(
                             detalhe,
@@ -308,8 +305,7 @@ class _AbilityFormState extends State<_AbilityForm> {
     super.initState();
     final initial = widget.initial;
     _nome = TextEditingController(text: initial?.nome ?? '');
-    _classificacao =
-        TextEditingController(text: initial?.classificacao ?? '');
+    _classificacao = TextEditingController(text: initial?.classificacao ?? '');
     _prereq = TextEditingController(text: initial?.prereq ?? '');
     _custo = TextEditingController(text: initial?.custo ?? '');
     _alcance = TextEditingController(text: initial?.alcance ?? '');
@@ -324,9 +320,7 @@ class _AbilityFormState extends State<_AbilityForm> {
       children: [
         Row(
           children: [
-            Expanded(
-              child: _labeled('Nome', _nome, readOnly),
-            ),
+            Expanded(child: _labeled('Nome', _nome, readOnly)),
             const SizedBox(width: 15),
             Expanded(
               child: _labeled('Classificação', _classificacao, readOnly),

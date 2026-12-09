@@ -280,6 +280,9 @@ abstract final class SkillRules {
     var veteranas = 0;
     var experts = 0;
     for (final pericia in pericias) {
+      if (pericia.automaticoOrigem) {
+        continue;
+      }
       switch (pericia.treinamento) {
         case 'Treinado':
           treinadas += 1;

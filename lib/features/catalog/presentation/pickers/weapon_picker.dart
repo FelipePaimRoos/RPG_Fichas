@@ -7,7 +7,6 @@ import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-
 /// Modal "Adicionar Arma": filtros do web (proficiência, tipo, busca),
 /// lista do catálogo e formulário de criação manual.
 class WeaponPicker extends ConsumerStatefulWidget {
@@ -36,8 +35,7 @@ class _WeaponPickerState extends ConsumerState<WeaponPicker> {
           const EmptyCatalogMessage(mensagem: 'Erro ao carregar o catálogo.'),
       data: (armas) {
         final filtradas = armas.where((arma) {
-          if (_proficiencia.isNotEmpty &&
-              arma.proficiencia != _proficiencia) {
+          if (_proficiencia.isNotEmpty && arma.proficiencia != _proficiencia) {
             return false;
           }
           if (_tipo.isNotEmpty &&
@@ -96,7 +94,9 @@ class _WeaponPickerState extends ConsumerState<WeaponPicker> {
             CatalogListArea(
               children: [
                 if (filtradas.isEmpty)
-                  const EmptyCatalogMessage(mensagem: 'Nenhuma arma encontrada.')
+                  const EmptyCatalogMessage(
+                    mensagem: 'Nenhuma arma encontrada.',
+                  )
                 else
                   for (final arma in filtradas)
                     CatalogResultRow(
@@ -111,14 +111,16 @@ class _WeaponPickerState extends ConsumerState<WeaponPicker> {
                       description: arma.habilidades.isEmpty
                           ? null
                           : arma.habilidades,
-                      onSelect: () => widget.onSelect(
-                        arma.copyWith(personalizada: false),
-                      ),
+                      onSelect: () =>
+                          widget.onSelect(arma.copyWith(personalizada: false)),
                     ),
               ],
             ),
             const Divider(
-                color: AppColors.cardBorder, height: 32, thickness: 1),
+              color: AppColors.cardBorder,
+              height: 32,
+              thickness: 1,
+            ),
             const Text(
               'Criar Nova Arma (só nesta ficha)',
               style: TextStyle(
@@ -182,15 +184,15 @@ class _WeaponFormState extends State<WeaponForm> {
   @override
   Widget build(BuildContext context) {
     Widget field(String label, String key, {String? hint}) => Expanded(
-          child: FieldLabel(
-            label: label,
-            child: TextField(
-              controller: _text[key],
-              style: const TextStyle(color: Colors.white, fontSize: 15.2),
-              decoration: InputDecoration(hintText: hint),
-            ),
-          ),
-        );
+      child: FieldLabel(
+        label: label,
+        child: TextField(
+          controller: _text[key],
+          style: const TextStyle(color: Colors.white, fontSize: 15.2),
+          decoration: InputDecoration(hintText: hint),
+        ),
+      ),
+    );
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -199,18 +201,20 @@ class _WeaponFormState extends State<WeaponForm> {
           children: [
             field('Nome', 'nome', hint: 'Ex: Lâmina Voraz'),
             const SizedBox(width: 15),
-            FieldLabel(
-              label: 'Proficiência',
-              child: AppDropdown(
-                value: _proficiencia,
-                items: const [
-                  ('Simples', 'Simples'),
-                  ('Tática', 'Tática'),
-                  ('Pesada', 'Pesada'),
-                  ('Exótica', 'Exótica'),
-                  ('Nenhuma', 'Nenhuma'),
-                ],
-                onChanged: (value) => setState(() => _proficiencia = value),
+            Expanded(
+              child: FieldLabel(
+                label: 'Proficiência',
+                child: AppDropdown(
+                  value: _proficiencia,
+                  items: const [
+                    ('Simples', 'Simples'),
+                    ('Tática', 'Tática'),
+                    ('Pesada', 'Pesada'),
+                    ('Exótica', 'Exótica'),
+                    ('Nenhuma', 'Nenhuma'),
+                  ],
+                  onChanged: (value) => setState(() => _proficiencia = value),
+                ),
               ),
             ),
           ],
@@ -218,29 +222,33 @@ class _WeaponFormState extends State<WeaponForm> {
         const SizedBox(height: 15),
         Row(
           children: [
-            FieldLabel(
-              label: 'Tipo',
-              child: AppDropdown(
-                value: _tipo,
-                items: const [
-                  ('Corpo a Corpo', 'Corpo a Corpo'),
-                  ('Arremesso', 'Arremesso'),
-                  ('Disparo', 'Disparo'),
-                  ('Fogo', 'Fogo'),
-                ],
-                onChanged: (value) => setState(() => _tipo = value),
+            Expanded(
+              child: FieldLabel(
+                label: 'Tipo',
+                child: AppDropdown(
+                  value: _tipo,
+                  items: const [
+                    ('Corpo a Corpo', 'Corpo a Corpo'),
+                    ('Arremesso', 'Arremesso'),
+                    ('Disparo', 'Disparo'),
+                    ('Fogo', 'Fogo'),
+                  ],
+                  onChanged: (value) => setState(() => _tipo = value),
+                ),
               ),
             ),
             const SizedBox(width: 15),
-            FieldLabel(
-              label: 'Empunhadura',
-              child: AppDropdown(
-                value: _empunhadura,
-                items: const [
-                  ('Uma Mão', 'Uma Mão'),
-                  ('Duas Mãos', 'Duas Mãos'),
-                ],
-                onChanged: (value) => setState(() => _empunhadura = value),
+            Expanded(
+              child: FieldLabel(
+                label: 'Empunhadura',
+                child: AppDropdown(
+                  value: _empunhadura,
+                  items: const [
+                    ('Uma Mão', 'Uma Mão'),
+                    ('Duas Mãos', 'Duas Mãos'),
+                  ],
+                  onChanged: (value) => setState(() => _empunhadura = value),
+                ),
               ),
             ),
           ],
