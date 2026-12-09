@@ -15,11 +15,14 @@ do repositório, junto da infraestrutura de git (`.git/`, `.github/`,
 Implementação funcional da experiência desktop (réplica do app web):
 
 - Dashboard "Minhas fichas" — criar, acessar, exportar (JSON) e excluir.
+- Geração aleatória de ficha por nível e exportação para PDF.
 - Ficha completa com as 15 seções + barras de vida/sanidade, escudo de
   defesa, dados de atributo, trilha paranormal e sumário lateral flutuante.
 - Catálogos carregados de `json/` com pickers (armas, proteções, rituais,
   poderes, habilidades e itens), com os mesmos filtros do web.
 - Persistência em SQLite via Drift; autosave com debounce de 600 ms.
+- Vida e sanidade máximas acompanham o nível; capacidade de carga pode ser
+  ajustada na ficha.
 
 ## Como rodar
 

@@ -1,7 +1,6 @@
 import 'package:app_flutter/app/providers.dart';
 import 'package:app_flutter/app/theme/tokens.dart';
-import 'package:app_flutter/features/catalog/catalog.dart'
-    show ProgressionRow;
+import 'package:app_flutter/features/catalog/catalog.dart' show ProgressionRow;
 import 'package:app_flutter/features/characters/presentation/viewmodels/sheet_view_model.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:app_flutter/shared/widgets/auto_grid.dart';
@@ -19,8 +18,7 @@ class GeneralSection extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final character =
-        ref.watch(sheetProvider(characterId)).requireValue;
+    final character = ref.watch(sheetProvider(characterId)).requireValue;
     final vm = ref.read(sheetProvider(characterId).notifier);
     final origens = ref.watch(origensProvider).value ?? const [];
     final perfis = ref.watch(perfisProvider).value ?? const [];
@@ -50,8 +48,7 @@ class GeneralSection extends ConsumerWidget {
               label: 'Nível',
               child: BoundNumberField(
                 value: character.nivel,
-                onChanged: (value) =>
-                    vm.set((c) => c.nivel = value.clamp(1, 20)),
+                onChanged: vm.setNivel,
               ),
             ),
             FieldLabel(
@@ -112,9 +109,8 @@ class GeneralSection extends ConsumerWidget {
                 label: 'Marcadores de Análise (0 a 4)',
                 child: BoundNumberField(
                   value: character.marcadoresAnalise,
-                  onChanged: (value) => vm.set(
-                    (c) => c.marcadoresAnalise = value.clamp(0, 4),
-                  ),
+                  onChanged: (value) =>
+                      vm.set((c) => c.marcadoresAnalise = value.clamp(0, 4)),
                 ),
               ),
             if (character.perfil == 'Executor')
@@ -123,10 +119,7 @@ class GeneralSection extends ConsumerWidget {
                 onChanged: (value) => vm.set((c) => c.impeto = value),
               ),
           ]),
-          _ProgressaoNiveis(
-            nivel: character.nivel,
-            progressao: progressao,
-          ),
+          _ProgressaoNiveis(nivel: character.nivel, progressao: progressao),
         ],
       ),
     );
@@ -196,7 +189,9 @@ class _ImpetoSegment extends StatelessWidget {
           decoration: BoxDecoration(
             color: active ? AppColors.impetoActive : AppColors.impetoBg,
             border: Border.all(
-              color: active ? AppColors.impetoActiveBorder : AppColors.impetoBorder,
+              color: active
+                  ? AppColors.impetoActiveBorder
+                  : AppColors.impetoBorder,
             ),
           ),
           child: Text(
@@ -269,8 +264,7 @@ class _ProgressaoNiveisState extends State<_ProgressaoNiveis> {
                   defaultVerticalAlignment: TableCellVerticalAlignment.middle,
                   children: [
                     const TableRow(
-                      decoration:
-                          BoxDecoration(color: AppColors.inputBg),
+                      decoration: BoxDecoration(color: AppColors.inputBg),
                       children: [
                         _ThCell('Nível'),
                         _ThCell('Categoria do recurso'),
@@ -285,8 +279,14 @@ class _ProgressaoNiveisState extends State<_ProgressaoNiveis> {
                               : Colors.transparent,
                         ),
                         children: [
-                          _TdCell('${row.nivel}', bold: row.nivel == widget.nivel),
-                          _TdCell(row.categoria, bold: row.nivel == widget.nivel),
+                          _TdCell(
+                            '${row.nivel}',
+                            bold: row.nivel == widget.nivel,
+                          ),
+                          _TdCell(
+                            row.categoria,
+                            bold: row.nivel == widget.nivel,
+                          ),
                           _TdCell(row.recurso, bold: row.nivel == widget.nivel),
                         ],
                       ),

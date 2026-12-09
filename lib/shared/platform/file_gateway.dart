@@ -1,10 +1,12 @@
-/// Porta de arquivos — esconde a diferença entre plataformas
-/// (file_selector no desktop; depois, file_picker/share_plus no mobile).
+import 'dart:typed_data';
+
+/// Porta de arquivos — esconde as diferenças dos diálogos nativos.
 abstract interface class FileGateway {
-  /// Pergunta ao usuário onde salvar e grava o conteúdo.
+  /// Pergunta ao usuário onde salvar e grava os bytes com o tipo informado.
   /// Retorna o caminho gravado ou null quando cancelado.
   Future<String?> saveFile({
     required String fileName,
-    required String content,
+    required Uint8List bytes,
+    required String mimeType,
   });
 }

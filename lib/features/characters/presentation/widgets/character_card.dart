@@ -11,6 +11,7 @@ class CharacterCard extends StatelessWidget {
     required this.character,
     required this.onOpen,
     required this.onExport,
+    required this.onExportPdf,
     required this.onDelete,
     super.key,
   });
@@ -23,6 +24,9 @@ class CharacterCard extends StatelessWidget {
 
   /// Exportar JSON.
   final VoidCallback onExport;
+
+  /// Exportar PDF.
+  final VoidCallback onExportPdf;
 
   /// Excluir (a tela confirma antes).
   final VoidCallback onDelete;
@@ -66,6 +70,8 @@ class CharacterCard extends StatelessWidget {
               AppButton(label: 'Acessar', onPressed: onOpen),
               const SizedBox(width: 8),
               AppButton(label: 'Exportar', onPressed: onExport),
+              const SizedBox(width: 8),
+              AppButton(label: 'Exportar PDF', onPressed: onExportPdf),
               const SizedBox(width: 8),
               DangerButton(label: 'Excluir', onPressed: onDelete),
             ],

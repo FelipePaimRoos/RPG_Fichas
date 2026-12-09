@@ -106,9 +106,11 @@ class _CharactersScreenState extends ConsumerState<CharactersScreen> {
                       ),
                     ),
                     const SizedBox(width: 16),
+                    AppButton(label: 'Criar ficha', onPressed: _criarFicha),
+                    const SizedBox(width: 8),
                     AppButton(
-                      label: 'Criar ficha',
-                      onPressed: _criarFicha,
+                      label: 'Ficha rápida',
+                      onPressed: _criarFichaRapida,
                     ),
                   ],
                 ),
@@ -159,6 +161,7 @@ class _CharactersScreenState extends ConsumerState<CharactersScreen> {
                             character: ficha,
                             onOpen: () => context.push('/ficha/${ficha.id}'),
                             onExport: () => _exportar(ficha),
+                            onExportPdf: () => _exportarPdf(ficha),
                             onDelete: () => _excluir(ficha),
                           ),
                       ],
@@ -192,10 +195,106 @@ class _CharactersScreenState extends ConsumerState<CharactersScreen> {
           .read(charactersProvider.notifier)
           .exportCharacter(ficha.id);
       setState(() {
-        _mensagem = caminho == null ? '' : 'Ficha "${ficha.displayName}" exportada.';
+        _mensagem = caminho == null
+            ? ''
+            : 'Ficha "${ficha.displayName}" exportada.';
       });
     } on Exception catch (error) {
       setState(() => _mensagem = '$error');
+    }
+  }
+
+  Future<void> _exportarPdf(CharacterSummary ficha) async {
+    try {
+      final caminho = await ref
+          .read(charactersProvider.notifier)
+          .exportCharacterPdf(ficha.id);
+      if (mounted) {
+        setState(() {
+          _mensagem = caminho == null
+              ? ''
+              : 'PDF da ficha "${ficha.displayName}" exportado.';
+        });
+      }
+    } on Exception catch (error) {
+      if (mounted) setState(() => _mensagem = '$error');
+    }
+  }
+
+  Future<void> _criarFichaRapida() async {
+    final controller = TextEditingController(text: '1');
+    var erro = '';
+    final nivel = await showDialog<int>(
+      context: context,
+      builder: (dialogContext) => StatefulBuilder(
+        builder: (dialogContext, setDialogState) => AlertDialog(
+          backgroundColor: AppColors.card,
+          title: const Text('Criar ficha rápida'),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Text('Informe o nível da ficha (1 a 20).'),
+              const SizedBox(height: 12),
+              TextField(
+                controller: controller,
+                autofocus: true,
+                keyboardType: TextInputType.number,
+                decoration: InputDecoration(
+                  labelText: 'Nível',
+                  errorText: erro.isEmpty ? null : erro,
+                ),
+                onSubmitted: (value) {
+                  final parsed = int.tryParse(value);
+                  if (parsed == null || parsed < 1 || parsed > 20) {
+                    setDialogState(
+                      () => erro = 'Informe um nível inteiro entre 1 e 20.',
+                    );
+                  } else {
+                    Navigator.of(dialogContext).pop(parsed);
+                  }
+                },
+              ),
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(dialogContext).pop(),
+              child: const Text('Cancelar'),
+            ),
+            ElevatedButton(
+              onPressed: () {
+                final parsed = int.tryParse(controller.text);
+                if (parsed == null || parsed < 1 || parsed > 20) {
+                  setDialogState(
+                    () => erro = 'Informe um nível inteiro entre 1 e 20.',
+                  );
+                } else {
+                  Navigator.of(dialogContext).pop(parsed);
+                }
+              },
+              child: const Text('Gerar ficha'),
+            ),
+          ],
+        ),
+      ),
+    );
+    controller.dispose();
+    if (nivel == null || !mounted) return;
+
+    try {
+      setState(() => _mensagem = 'Sorteando e validando a ficha...');
+      final id = await ref
+          .read(charactersProvider.notifier)
+          .createQuickCharacter(nivel);
+      if (mounted) {
+        setState(() => _mensagem = '');
+        await context.push('/ficha/$id');
+      }
+    } on Exception catch (error) {
+      if (mounted) {
+        setState(() => _mensagem = 'Não foi possível gerar a ficha: $error');
+      }
     }
   }
 
@@ -214,9 +313,7 @@ class _CharactersScreenState extends ConsumerState<CharactersScreen> {
             child: const Text('Cancelar'),
           ),
           ElevatedButton(
-            style: ElevatedButton.styleFrom(
-              backgroundColor: AppColors.danger,
-            ),
+            style: ElevatedButton.styleFrom(backgroundColor: AppColors.danger),
             onPressed: () => Navigator.of(dialogContext).pop(true),
             child: const Text('Excluir'),
           ),

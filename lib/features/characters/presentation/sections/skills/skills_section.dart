@@ -27,15 +27,10 @@ class _SkillsSectionState extends ConsumerState<SkillsSection> {
 
   @override
   Widget build(BuildContext context) {
-    final character = ref
-        .watch(sheetProvider(widget.characterId))
-        .requireValue;
+    final character = ref.watch(sheetProvider(widget.characterId)).requireValue;
     final vm = ref.read(sheetProvider(widget.characterId).notifier);
     final progressao =
         ref.watch(progressaoProvider).value ?? <ProgressionRow>[];
-    final rows = progressao
-        .map((r) => (nivel: r.nivel, categoria: r.categoria))
-        .toList(growable: false);
 
     final intelecto = character.atributos
         .firstWhere((a) => a.nome == 'intelecto')
@@ -43,13 +38,13 @@ class _SkillsSectionState extends ConsumerState<SkillsSection> {
     final contador = SkillRules.contadorTexto(
       nivel: character.nivel,
       intelecto: intelecto,
-      progressao: rows,
+      progressao: progressao,
       pericias: character.pericias,
     );
     final problemas = SkillRules.problemas(
       nivel: character.nivel,
       intelecto: intelecto,
-      progressao: rows,
+      progressao: progressao,
       pericias: character.pericias,
     );
 
@@ -86,8 +81,7 @@ class _SkillsSectionState extends ConsumerState<SkillsSection> {
               definition: periciasBase[i],
               state: character.pericias[i],
               ajudado: _ajudadas.contains(i),
-              onTreinamento: (value) =>
-                  vm.setPericiaTreinamento(i, value),
+              onTreinamento: (value) => vm.setPericiaTreinamento(i, value),
               onBonus: (value) => vm.setPericiaBonus(i, value),
               onAjudado: (checked) => setState(() {
                 if (checked) {
@@ -208,8 +202,10 @@ class _SkillRow extends StatelessWidget {
                 const SizedBox(width: 8),
                 Container(
                   constraints: const BoxConstraints(minWidth: 32),
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 6,
+                    vertical: 2,
+                  ),
                   decoration: BoxDecoration(
                     color: AppColors.inputBorder,
                     borderRadius: BorderRadius.circular(AppRadii.input),
@@ -235,10 +231,7 @@ class _SkillRow extends StatelessWidget {
               children: [
                 const Text(
                   'Bônus:',
-                  style: TextStyle(
-                    color: AppColors.text,
-                    fontSize: 14.4,
-                  ),
+                  style: TextStyle(color: AppColors.text, fontSize: 14.4),
                 ),
                 const SizedBox(width: 6),
                 BoundNumberField(

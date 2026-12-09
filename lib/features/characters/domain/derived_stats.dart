@@ -16,16 +16,16 @@ class DerivedStats {
     required this.pontosAtributoRestantes,
   });
 
-  /// Vida máxima calculada (10 + Vigor).
+  /// Vida máxima calculada (10 + Vigor × nível).
   final int vidaMaxAuto;
 
-  /// Sanidade máxima calculada (10 + Presença).
+  /// Sanidade máxima calculada (10 + Presença × nível).
   final int sanidadeMaxAuto;
 
   /// Defesa calculada (5 + Agilidade + bônus de proteções).
   final int defesaAuto;
 
-  /// Carga máxima (Força × 5).
+  /// Carga máxima configurada na ficha.
   final int cargaMaxima;
 
   /// Carga máxima efetiva (metade se Força debilitada).

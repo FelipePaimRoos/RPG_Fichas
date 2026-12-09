@@ -3,11 +3,10 @@ import 'package:app_flutter/features/catalog/data/asset_catalog_repository.dart'
 import 'package:app_flutter/features/characters/data/drift/character_database.dart';
 import 'package:app_flutter/features/characters/data/drift/drift_character_repository.dart';
 import 'package:app_flutter/features/characters/domain/repositories/character_repository.dart';
-import 'package:app_flutter/shared/platform/desktop_file_gateway.dart';
 import 'package:app_flutter/shared/platform/file_gateway.dart';
+import 'package:app_flutter/shared/platform/platform_file_gateway.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart';
-
 
 /// Banco SQLite (Drift). Único lugar (composition root) que conhece a
 /// implementação concreta da persistência.
@@ -30,7 +29,7 @@ final catalogRepositoryProvider = Provider<CatalogRepository>((ref) {
 
 /// Porta de arquivos (diálogos nativos no desktop).
 final fileGatewayProvider = Provider<FileGateway>((ref) {
-  return DesktopFileGateway();
+  return PlatformFileGateway();
 });
 
 /// Catálogo de origens.
@@ -76,8 +75,9 @@ final rituaisCatalogoProvider = FutureProvider<List<Ritual>>(
 /// Itens de inventário por categoria do seletor.
 final FutureProviderFamily<List<CatalogItem>, String> itensCatalogoProvider =
     FutureProvider.family<List<CatalogItem>, String>(
-  (ref, categoria) => ref.watch(catalogRepositoryProvider).loadItens(categoria),
-);
+      (ref, categoria) =>
+          ref.watch(catalogRepositoryProvider).loadItens(categoria),
+    );
 
 /// Modificações de armas.
 final modificacoesArmasProvider = FutureProvider<List<CatalogModification>>(

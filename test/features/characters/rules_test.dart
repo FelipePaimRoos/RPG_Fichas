@@ -17,6 +17,10 @@ void main() {
   });
 
   group('SkillRules', () {
+    test('ficha padrão contém todas as perícias base', () {
+      expect(Character.defaultSkills(), hasLength(periciasBase.length));
+    });
+
     test('dado por treinamento e ajudado', () {
       const destreinada = SkillState(nome: 'Luta', treinamento: 'Destreinado');
       const treinada = SkillState(nome: 'Luta', treinamento: 'Treinado');
@@ -42,7 +46,7 @@ void main() {
       );
       expect(texto, contains('Treinado: 0/4'));
       expect(texto, contains('Veterano: disponível no nível 7'));
-      expect(texto, contains('Expert: disponível no nível 14'));
+      expect(texto, contains('Expert: disponível no nível 13'));
     });
 
     test('problemas avisam, mas não lançam', () {
@@ -55,10 +59,7 @@ void main() {
         pericias: pericias,
       );
       expect(problemas, isNotEmpty);
-      expect(
-        problemas,
-        contains('Veterano só é liberado a partir do nível 7.'),
-      );
+      expect(problemas, contains('Expert só é liberado a partir do nível 13.'));
     });
   });
 
@@ -66,7 +67,16 @@ void main() {
     final progressao = <ProgressionRow>[
       const ProgressionRow(nivel: 4, categoria: 'Atributo', recurso: '+1'),
       const ProgressionRow(nivel: 2, categoria: 'Habilidade', recurso: 'x'),
-      const ProgressionRow(nivel: 7, categoria: 'Perícia & Proficiência', recurso: 'y'),
+      const ProgressionRow(
+        nivel: 7,
+        categoria: 'Perícia & Proficiência',
+        recurso: 'y',
+      ),
+      const ProgressionRow(
+        nivel: 13,
+        categoria: 'Perícia & Proficiência',
+        recurso: '1ª Subida de Perícia (Expert)',
+      ),
     ];
 
     test('valores automáticos de uma ficha nova', () {
@@ -77,6 +87,24 @@ void main() {
       expect(derived.defesaAuto, 6); // 5 + agilidade(1) + 0
       expect(derived.cargaMaxima, 5); // força(1) × 5
       expect(derived.pontosAtributoRestantes, 4);
+    });
+
+    test('vida e sanidade crescem por nível; carga máxima é configurável', () {
+      final character = Character(id: 'a', nivel: 5, cargaMaxima: 12);
+      final derived = computeDerived(character, progressao);
+
+      expect(derived.vidaMaxAuto, 15);
+      expect(derived.sanidadeMaxAuto, 15);
+      expect(derived.cargaMaxima, 12);
+      expect(derived.cargaMaxEfetiva, 12);
+    });
+
+    test('ignora a linha duplicada de proteção nos itens antigos', () {
+      final character = Character(id: 'a')
+        ..protecoes.add(const Protection(nome: 'Colete', espaco: 2))
+        ..inventario.add(const InventoryItem(nome: 'Colete 🛡', espaco: 1));
+
+      expect(calculateCurrentLoad(character), 2);
     });
 
     test('carga em excesso penaliza o deslocamento', () {
@@ -149,8 +177,11 @@ void main() {
     test('round-trip preserva campos', () {
       final character = Character(id: 'abc', nome: 'Ana', nivel: 3)
         ..conceito = 'Detetive'
-        ..atributos[0] =
-            const AttributeValue(nome: 'forca', valor: 3, debilitado: false)
+        ..atributos[0] = const AttributeValue(
+          nome: 'forca',
+          valor: 3,
+          debilitado: false,
+        )
         ..armas.add(
           const Weapon(
             nome: 'Pistola',
@@ -192,8 +223,9 @@ void main() {
     });
 
     test('extrai ficha de envelope e de ficha nua', () {
-      final doEnvelope =
-          ExportEnvelope.extractFichas({'ficha': {'nome': 'A'}});
+      final doEnvelope = ExportEnvelope.extractFichas({
+        'ficha': {'nome': 'A'},
+      });
       final nua = ExportEnvelope.extractFichas({'nome': 'B'});
       expect(doEnvelope.single['nome'], 'A');
       expect(nua.single['nome'], 'B');

@@ -12,9 +12,12 @@ DerivedStats computeDerived(
   List<ProgressionRow> progressao,
 ) {
   int atributo(String nome) => character.atributos
-      .firstWhere((a) => a.nome == nome, orElse: () => const AttributeValue(nome: '', valor: 1, debilitado: false))
+      .firstWhere(
+        (a) => a.nome == nome,
+        orElse: () =>
+            const AttributeValue(nome: '', valor: 1, debilitado: false),
+      )
       .valor;
-  final forca = atributo('forca');
   final agilidade = atributo('agilidade');
   final presenca = atributo('presenca');
   final vigor = atributo('vigor');
@@ -25,26 +28,13 @@ DerivedStats computeDerived(
       .firstWhere((a) => a.nome == 'agilidade')
       .debilitado;
 
-  // Carga: itens genéricos + armas + proteções.
-  var cargaAtual = 0.0;
-  for (final item in character.inventario) {
-    cargaAtual += item.espaco;
-  }
-  for (final arma in character.armas) {
-    cargaAtual += arma.espaco;
-  }
-  for (final protecao in character.protecoes) {
-    cargaAtual += protecao.espaco;
-  }
-
-  final cargaMaxima = forca * 5;
-  final cargaMaxEfetiva =
-      debForca ? (cargaMaxima / 2).floor() : cargaMaxima;
+  final cargaAtual = calculateCurrentLoad(character);
+  final cargaMaxima = character.cargaMaxima;
+  final cargaMaxEfetiva = debForca ? (cargaMaxima / 2).floor() : cargaMaxima;
 
   // Médias dos dados de Fortitude e Reflexos.
   int mediaDe(String nomePericia) {
-    final index =
-        character.pericias.indexWhere((p) => p.nome == nomePericia);
+    final index = character.pericias.indexWhere((p) => p.nome == nomePericia);
     if (index < 0) {
       return Dice.averageRoll(4);
     }
@@ -52,6 +42,7 @@ DerivedStats computeDerived(
     final faces = Dice.facesForTraining(state.treinamento);
     return Dice.averageRoll(faces) + state.bonus;
   }
+
   final bloqueio = mediaDe('Fortitude');
   final esquiva = character.defesaAtual + mediaDe('Reflexos');
 
@@ -84,8 +75,8 @@ DerivedStats computeDerived(
   );
 
   return DerivedStats(
-    vidaMaxAuto: 10 + vigor,
-    sanidadeMaxAuto: 10 + presenca,
+    vidaMaxAuto: 10 + vigor * character.nivel,
+    sanidadeMaxAuto: 10 + presenca * character.nivel,
     defesaAuto: 5 + agilidade + character.bonusProtecoes,
     cargaMaxima: cargaMaxima,
     cargaMaxEfetiva: cargaMaxEfetiva,
@@ -96,6 +87,32 @@ DerivedStats computeDerived(
     deslocamentoQuadrados: efetivoQ,
     pontosAtributoRestantes: disponiveis - distribuidos,
   );
+}
+
+/// Soma itens, armas e proteções, ignorando linhas de proteção duplicadas
+/// deixadas por versões antigas do app web.
+double calculateCurrentLoad(Character character) {
+  final protecoesComoItens = character.protecoes
+      .map((protecao) => '${protecao.nome} 🛡')
+      .toSet();
+  var carga = 0.0;
+  for (final item in character.inventario) {
+    final espacoPadrao = item.espaco == 0 ? 1 : item.espaco;
+    final duplicada =
+        protecoesComoItens.contains(item.nome) &&
+        espacoPadrao == 1 &&
+        item.descricao.trim().isEmpty;
+    if (!duplicada) {
+      carga += item.espaco;
+    }
+  }
+  for (final arma in character.armas) {
+    carga += arma.espaco;
+  }
+  for (final protecao in character.protecoes) {
+    carga += protecao.espaco;
+  }
+  return carga;
 }
 
 /// Reaplica os valores automáticos respeitando as flags
@@ -118,6 +135,5 @@ Character applyAutoStats(Character character, List<ProgressionRow> progressao) {
   if (next.autoDefesa) {
     next.defesaAtual = derived.defesaAuto;
   }
-  next.cargaMaxima = derived.cargaMaxima;
   return next;
 }

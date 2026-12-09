@@ -1,3 +1,4 @@
+import 'package:app_flutter/features/catalog/domain/progression.dart';
 import 'package:app_flutter/features/characters/domain/character.dart';
 import 'package:app_flutter/shared/domain/dice.dart';
 
@@ -28,47 +29,204 @@ class SkillDefinition {
   final String categoria;
 }
 
-/// As 26 perícias base, na ordem e categorias do web.
+/// As 27 perícias base, na ordem e categorias do web.
 const List<SkillDefinition> periciasBase = [
-  SkillDefinition(nome: 'Acrobacia', atributo: 'Agilidade', carga: true, somenteTreinado: false, categoria: '1. Perícias Físicas (Mobilidade e Operação)'),
-  SkillDefinition(nome: 'Atletismo', atributo: 'Força', carga: false, somenteTreinado: false, categoria: '1. Perícias Físicas (Mobilidade e Operação)'),
-  SkillDefinition(nome: 'Crime', atributo: 'Agilidade', carga: true, somenteTreinado: true, categoria: '1. Perícias Físicas (Mobilidade e Operação)'),
-  SkillDefinition(nome: 'Furtividade', atributo: 'Agilidade', carga: true, somenteTreinado: false, categoria: '1. Perícias Físicas (Mobilidade e Operação)'),
-  SkillDefinition(nome: 'Pilotagem', atributo: 'Agilidade', carga: false, somenteTreinado: true, categoria: '1. Perícias Físicas (Mobilidade e Operação)'),
-  SkillDefinition(nome: 'Iniciativa', atributo: 'Agilidade', carga: false, somenteTreinado: false, categoria: '2. Perícias de Combate (Ofensiva e Prontidão)'),
-  SkillDefinition(nome: 'Luta', atributo: 'Força', carga: false, somenteTreinado: false, categoria: '2. Perícias de Combate (Ofensiva e Prontidão)'),
-  SkillDefinition(nome: 'Pontaria', atributo: 'Agilidade', carga: false, somenteTreinado: false, categoria: '2. Perícias de Combate (Ofensiva e Prontidão)'),
-  SkillDefinition(nome: 'Fortitude', atributo: 'Vigor', carga: false, somenteTreinado: false, categoria: '3. Perícias de Resistência (Tríade Defensiva)'),
-  SkillDefinition(nome: 'Reflexos', atributo: 'Agilidade', carga: true, somenteTreinado: false, categoria: '3. Perícias de Resistência (Tríade Defensiva)'),
-  SkillDefinition(nome: 'Vontade', atributo: 'Presença', carga: false, somenteTreinado: false, categoria: '3. Perícias de Resistência (Tríade Defensiva)'),
-  SkillDefinition(nome: 'Atualidades', atributo: 'Intelecto', carga: false, somenteTreinado: false, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Artes', atributo: 'Intelecto', carga: false, somenteTreinado: false, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Ciências', atributo: 'Intelecto', carga: false, somenteTreinado: true, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Mecânica', atributo: 'Intelecto', carga: false, somenteTreinado: true, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Medicina', atributo: 'Intelecto', carga: false, somenteTreinado: true, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Ocultismo', atributo: 'Intelecto', carga: false, somenteTreinado: true, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Procurar', atributo: 'Intelecto', carga: false, somenteTreinado: false, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Religião', atributo: 'Intelecto', carga: false, somenteTreinado: false, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Sobrevivência', atributo: 'Intelecto', carga: false, somenteTreinado: false, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Tecnologia', atributo: 'Intelecto', carga: false, somenteTreinado: true, categoria: '4. Perícias de Investigação Analítica e Técnica'),
-  SkillDefinition(nome: 'Adestramento', atributo: 'Presença', carga: false, somenteTreinado: false, categoria: '5. Perícias de Interação e Percepção Social'),
-  SkillDefinition(nome: 'Diplomacia', atributo: 'Presença', carga: false, somenteTreinado: false, categoria: '5. Perícias de Interação e Percepção Social'),
-  SkillDefinition(nome: 'Enganação', atributo: 'Presença', carga: false, somenteTreinado: false, categoria: '5. Perícias de Interação e Percepção Social'),
-  SkillDefinition(nome: 'Intimidação', atributo: 'Presença', carga: false, somenteTreinado: false, categoria: '5. Perícias de Interação e Percepção Social'),
-  SkillDefinition(nome: 'Intuição', atributo: 'Presença', carga: false, somenteTreinado: false, categoria: '5. Perícias de Interação e Percepção Social'),
-  SkillDefinition(nome: 'Percepção', atributo: 'Presença', carga: false, somenteTreinado: false, categoria: '5. Perícias de Interação e Percepção Social'),
+  SkillDefinition(
+    nome: 'Acrobacia',
+    atributo: 'Agilidade',
+    carga: true,
+    somenteTreinado: false,
+    categoria: '1. Perícias Físicas (Mobilidade e Operação)',
+  ),
+  SkillDefinition(
+    nome: 'Atletismo',
+    atributo: 'Força',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '1. Perícias Físicas (Mobilidade e Operação)',
+  ),
+  SkillDefinition(
+    nome: 'Crime',
+    atributo: 'Agilidade',
+    carga: true,
+    somenteTreinado: true,
+    categoria: '1. Perícias Físicas (Mobilidade e Operação)',
+  ),
+  SkillDefinition(
+    nome: 'Furtividade',
+    atributo: 'Agilidade',
+    carga: true,
+    somenteTreinado: false,
+    categoria: '1. Perícias Físicas (Mobilidade e Operação)',
+  ),
+  SkillDefinition(
+    nome: 'Pilotagem',
+    atributo: 'Agilidade',
+    carga: false,
+    somenteTreinado: true,
+    categoria: '1. Perícias Físicas (Mobilidade e Operação)',
+  ),
+  SkillDefinition(
+    nome: 'Iniciativa',
+    atributo: 'Agilidade',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '2. Perícias de Combate (Ofensiva e Prontidão)',
+  ),
+  SkillDefinition(
+    nome: 'Luta',
+    atributo: 'Força',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '2. Perícias de Combate (Ofensiva e Prontidão)',
+  ),
+  SkillDefinition(
+    nome: 'Pontaria',
+    atributo: 'Agilidade',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '2. Perícias de Combate (Ofensiva e Prontidão)',
+  ),
+  SkillDefinition(
+    nome: 'Fortitude',
+    atributo: 'Vigor',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '3. Perícias de Resistência (Tríade Defensiva)',
+  ),
+  SkillDefinition(
+    nome: 'Reflexos',
+    atributo: 'Agilidade',
+    carga: true,
+    somenteTreinado: false,
+    categoria: '3. Perícias de Resistência (Tríade Defensiva)',
+  ),
+  SkillDefinition(
+    nome: 'Vontade',
+    atributo: 'Presença',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '3. Perícias de Resistência (Tríade Defensiva)',
+  ),
+  SkillDefinition(
+    nome: 'Atualidades',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Artes',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Ciências',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: true,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Mecânica',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: true,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Medicina',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: true,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Ocultismo',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: true,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Procurar',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Religião',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Sobrevivência',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Tecnologia',
+    atributo: 'Intelecto',
+    carga: false,
+    somenteTreinado: true,
+    categoria: '4. Perícias de Investigação Analítica e Técnica',
+  ),
+  SkillDefinition(
+    nome: 'Adestramento',
+    atributo: 'Presença',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '5. Perícias de Interação e Percepção Social',
+  ),
+  SkillDefinition(
+    nome: 'Diplomacia',
+    atributo: 'Presença',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '5. Perícias de Interação e Percepção Social',
+  ),
+  SkillDefinition(
+    nome: 'Enganação',
+    atributo: 'Presença',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '5. Perícias de Interação e Percepção Social',
+  ),
+  SkillDefinition(
+    nome: 'Intimidação',
+    atributo: 'Presença',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '5. Perícias de Interação e Percepção Social',
+  ),
+  SkillDefinition(
+    nome: 'Intuição',
+    atributo: 'Presença',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '5. Perícias de Interação e Percepção Social',
+  ),
+  SkillDefinition(
+    nome: 'Percepção',
+    atributo: 'Presença',
+    carga: false,
+    somenteTreinado: false,
+    categoria: '5. Perícias de Interação e Percepção Social',
+  ),
 ];
 
 /// Regras de perícia: limites, contadores e dado resultante.
 abstract final class SkillRules {
   /// Estado inicial das perícias para uma ficha nova.
   static List<SkillState> defaultStates() => periciasBase
-      .map(
-        (def) => SkillState(
-          nome: def.nome,
-          treinamento: 'Destreinado',
-        ),
-      )
+      .map((def) => SkillState(nome: def.nome, treinamento: 'Destreinado'))
       .toList(growable: false);
 
   /// Faces do dado por treinamento (`obterFacesDadoTreinamento`).
@@ -80,8 +238,10 @@ abstract final class SkillRules {
   static String diceFor(SkillState state, {bool ajudado = false}) {
     final base = Dice.facesForTraining(state.treinamento);
     final baseIndex = Dice.indexOf('d$base');
-    final index = (baseIndex + (ajudado ? 1 : 0))
-        .clamp(0, Dice.faces.length - 1);
+    final index = (baseIndex + (ajudado ? 1 : 0)).clamp(
+      0,
+      Dice.faces.length - 1,
+    );
     return Dice.faces[index];
   }
 
@@ -90,14 +250,27 @@ abstract final class SkillRules {
 
   /// Limite de perícias veterana/expert: nº de linhas de
   /// "Perícia & Proficiência" até o nível (`limitePericiasAprimoradas`).
-  static int limiteAprimoradas(
-    int nivel,
-    List<({int nivel, String categoria})> progressao,
-  ) =>
+  static int limiteAprimoradas(int nivel, List<ProgressionRow> progressao) =>
       progressao
           .where((row) => row.categoria == 'Perícia & Proficiência')
           .where((row) => row.nivel <= nivel)
           .length;
+
+  /// Nível em que a progressão libera um grau de perícia.
+  static int nivelLiberacao({
+    required String treinamento,
+    required List<ProgressionRow> progressao,
+  }) {
+    final grau = treinamento.toLowerCase();
+    final padrao = grau == 'expert' ? 13 : 7;
+    for (final row in progressao) {
+      if (row.categoria == 'Perícia & Proficiência' &&
+          row.recurso.toLowerCase().contains(grau)) {
+        return row.nivel;
+      }
+    }
+    return padrao;
+  }
 
   /// Contagem por grau (`contarPericiasPorGrau`).
   static ({int treinadas, int veteranas, int experts}) contar(
@@ -134,14 +307,10 @@ abstract final class SkillRules {
       for (final pericia in pericias)
         if (concedidas.contains(pericia.nome))
           if (pericia.treinamento == 'Destreinado')
-            pericia.copyWith(
-              treinamento: 'Treinado',
-              automaticoOrigem: true,
-            )
+            pericia.copyWith(treinamento: 'Treinado', automaticoOrigem: true)
           else
             pericia
-        else if (pericia.automaticoOrigem &&
-            pericia.treinamento == 'Treinado')
+        else if (pericia.automaticoOrigem && pericia.treinamento == 'Treinado')
           pericia.copyWith(treinamento: 'Destreinado', automaticoOrigem: false)
         else
           pericia,
@@ -152,11 +321,15 @@ abstract final class SkillRules {
   static List<String> problemas({
     required int nivel,
     required int intelecto,
-    required List<({int nivel, String categoria})> progressao,
+    required List<ProgressionRow> progressao,
     required List<SkillState> pericias,
   }) {
     final limite = limiteTreinadas(intelecto);
     final limiteApr = limiteAprimoradas(nivel, progressao);
+    final nivelExpert = nivelLiberacao(
+      treinamento: 'Expert',
+      progressao: progressao,
+    );
     final contagem = contar(pericias);
     final problemas = <String>[
       if (contagem.treinadas > limite)
@@ -167,8 +340,8 @@ abstract final class SkillRules {
         'O limite de perícias Expert é $limiteApr.',
       if (nivel < 7 && contagem.veteranas > 0)
         'Veterano só é liberado a partir do nível 7.',
-      if (nivel < 14 && contagem.experts > 0)
-        'Expert só é liberado a partir do nível 14.',
+      if (nivel < nivelExpert && contagem.experts > 0)
+        'Expert só é liberado a partir do nível $nivelExpert.',
     ];
     return problemas;
   }
@@ -177,27 +350,28 @@ abstract final class SkillRules {
   static String contadorTexto({
     required int nivel,
     required int intelecto,
-    required List<({int nivel, String categoria})> progressao,
+    required List<ProgressionRow> progressao,
     required List<SkillState> pericias,
   }) {
     final limite = limiteTreinadas(intelecto);
     final limiteApr = limiteAprimoradas(nivel, progressao);
+    final nivelExpert = nivelLiberacao(
+      treinamento: 'Expert',
+      progressao: progressao,
+    );
     final contagem = contar(pericias);
-    final vagasTreinadas =
-        (limite - contagem.treinadas).clamp(0, limite);
-    final vagasVeteranas =
-        (limiteApr - contagem.veteranas).clamp(0, limiteApr);
-    final vagasExpert =
-        (limiteApr - contagem.experts).clamp(0, limiteApr);
+    final vagasTreinadas = (limite - contagem.treinadas).clamp(0, limite);
+    final vagasVeteranas = (limiteApr - contagem.veteranas).clamp(0, limiteApr);
+    final vagasExpert = (limiteApr - contagem.experts).clamp(0, limiteApr);
     String plural(int n) => n == 1 ? '' : 's';
     final linhaTreinado =
         'Treinado: ${contagem.treinadas}/$limite ($vagasTreinadas não gasta${plural(vagasTreinadas)})';
     final linhaVeterano = nivel >= 7
         ? 'Veterano: ${contagem.veteranas}/$limiteApr ($vagasVeteranas não gasta${plural(vagasVeteranas)})'
         : 'Veterano: disponível no nível 7 (até $limiteApr perícias)';
-    final linhaExpert = nivel >= 14
+    final linhaExpert = nivel >= nivelExpert
         ? 'Expert: ${contagem.experts}/$limiteApr ($vagasExpert não gasta${plural(vagasExpert)})'
-        : 'Expert: disponível no nível 14 (até $limiteApr perícias)';
+        : 'Expert: disponível no nível $nivelExpert (até $limiteApr perícias)';
     return [linhaTreinado, linhaVeterano, linhaExpert].join('\n');
   }
 }

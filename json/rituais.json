@@ -426,7 +426,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Seus sentidos biológicos são levados ao limite perceptivo. Você recebe +1 etapa de dado em testes de Investigação, Luta, Percepção e Pontaria.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos do ritual base, seus reflexos biológicos antecipam os movimentos adversários: inimigos sofrem -1 etapa de dado nos testes de ataque contra você. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Além do normal, seus sentidos alcançam um estado de presciência biológica total. Você se torna imune às condições Surpreendido e Desprevenido, além de receber +2 na Defesa Passiva e +2 etapas de dado em testes de Reflexos. Requer 3º Círculo e Afinidade."
+    "efeito": "Seus sentidos biológicos são levados ao limite perceptivo. Você recebe +1 etapa de dado em testes de Procurar, Luta, Percepção e Pontaria.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos do ritual base, seus reflexos biológicos antecipam os movimentos adversários: inimigos sofrem -1 etapa de dado nos testes de ataque contra você. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Além do normal, seus sentidos alcançam um estado de presciência biológica total. Você se torna imune às condições Surpreendido e Desprevenido, além de receber +2 na Defesa Passiva e +2 etapas de dado em testes de Reflexos. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Ódio Incontrolável",
@@ -985,7 +985,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você imbui um acessório ou arma de fogo com correntes instáveis de Energia[cite: 65]. O item recebe 1 modificação à sua escolha[cite: 65].\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O alvo recebe 2 modificações à sua escolha até o final da cena[cite: 66]. Requer 2º Círculo[cite: 66].\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O alvo recebe 3 modificações à sua escolha até o final da cena[cite: 66]. Requer 3º Círculo e Afinidade[cite: 66]."
+    "efeito": "Você imbui um acessório ou arma de fogo com correntes instáveis de Energia. O item recebe 1 modificação à sua escolha.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O alvo recebe 2 modificações à sua escolha até o final da cena. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O alvo recebe 3 modificações à sua escolha até o final da cena. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Coincidência Forçada",
@@ -998,7 +998,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você altera sutilmente as probabilidades ao redor do alvo[cite: 66]. O alvo recebe +1 etapa de dado em testes de perícias durante a cena[cite: 66].\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para aliados à sua escolha em Alcance Curto[cite: 66]. Cada aliado afetado recebe +1 etapa de dado em testes de perícias[cite: 66]. Requer 2º Círculo[cite: 66].\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para aliados à sua escolha em Alcance Curto[cite: 66]. Concede +2 etapas de dado em testes de perícias para todos os alvos selecionados[cite: 66]. Requer 3º Círculo e Afinidade[cite: 66]."
+    "efeito": "Você altera sutilmente as probabilidades ao redor do alvo. O alvo recebe +1 etapa de dado em testes de perícias durante a cena.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para aliados à sua escolha em Alcance Curto. Cada aliado afetado recebe +1 etapa de dado em testes de perícias. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para aliados à sua escolha em Alcance Curto. Concede +2 etapas de dado em testes de perícias para todos os alvos selecionados. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Eletrocussão",
@@ -1011,7 +1011,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Dispara uma descarga elétrica contra o alvo, causando 2d6+2 de dano de Energia e deixando-o Vulnerável por 1 rodada (Fortitude reduz à metade e ignora a condição)[cite: 67]. Contra objetos eletrônicos, causa o dobro de dano e ignora RD[cite: 67].\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para Área: linha de 30m[cite: 67]. Causa 4d6+4 de dano de Energia na área[cite: 67]. Requer 2º Círculo[cite: 67].\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para alvos escolhidos no alcance[cite: 67]. Causa 6d6+6 de dano de Energia a cada alvo[cite: 67]. Requer 3º Círculo e Afinidade[cite: 67]."
+    "efeito": "Dispara uma descarga elétrica contra o alvo, causando 2d6+2 de dano de Energia e deixando-o Vulnerável por 1 rodada (Fortitude reduz à metade e ignora a condição). Contra objetos eletrônicos, causa o dobro de dano e ignora RD.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para Área: linha de 30m. Causa 4d6+4 de dano de Energia na área. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para alvos escolhidos no alcance. Causa 6d6+6 de dano de Energia a cada alvo. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Embaralhar",
@@ -1024,7 +1024,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Projeta 3 duplicatas ilusórias ao seu redor[cite: 67]. Recebe +1 etapa de dado na Defesa enquanto houver pelo menos uma cópia ativa[cite: 68]. Cada ataque que erra destrói uma cópia[cite: 68].\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O número de ilusões aumenta para 5 cópias, concedendo +2 etapas de dado na Defesa (reduz para +1 etapa quando restarem 3 cópias)[cite: 68]. Requer 2º Círculo[cite: 68].\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Aumenta para 8 cópias (+2 etapas na Defesa)[cite: 68]. Sempre que uma cópia é destruída, ela explode em um clarão deixando o atacante Ofuscado por 1 rodada[cite: 68]. Requer 3º Círculo e Afinidade[cite: 68]."
+    "efeito": "Projeta 3 duplicatas ilusórias ao seu redor. Recebe +1 etapa de dado na Defesa enquanto houver pelo menos uma cópia ativa. Cada ataque que erra destrói uma cópia.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O número de ilusões aumenta para 5 cópias, concedendo +2 etapas de dado na Defesa (reduz para +1 etapa quando restarem 3 cópias). Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Aumenta para 8 cópias (+2 etapas na Defesa). Sempre que uma cópia é destruída, ela explode em um clarão deixando o atacante Ofuscado por 1 rodada. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Luz",
@@ -1037,7 +1037,7 @@
     "duracao": "Cena",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Faz o objeto emitir uma luz de cores alternadas que ilumina um raio de 9m ao seu redor[cite: 68].\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Longo (30m) e cria 4 esferas brilhantes flutuantes[cite: 69]. Cada esfera ilumina raio de 6m[cite: 69]. Se mover para o espaço de um ser, ele fica Ofuscado e revela sua silhueta[cite: 69]. Requer 2º Círculo[cite: 69].\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Dentro do raio de iluminação, aliados recebem +1 etapa de dado em Vontade e inimigos ficam Ofuscados[cite: 69]. Requer 3º Círculo e Afinidade[cite: 69]."
+    "efeito": "Faz o objeto emitir uma luz de cores alternadas que ilumina um raio de 9m ao seu redor.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Longo (30m) e cria 4 esferas brilhantes flutuantes. Cada esfera ilumina raio de 6m. Se mover para o espaço de um ser, ele fica Ofuscado e revela sua silhueta. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Dentro do raio de iluminação, aliados recebem +1 etapa de dado em Vontade e inimigos ficam Ofuscados. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Polarização Caótica",
@@ -1050,7 +1050,7 @@
     "duracao": "Sustentada",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Escolha entre Atrair (puxa objeto metálico livre de tamanho Pequeno para suas mãos) ou Repelir (concede RD 5 contra Balístico, Corte, Impacto e Perfuração)[cite: 69].\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Duração muda para Instantânea[cite: 70]. Dispara até 10 objetos metálicos contra alvos a até 9m, causando dano com base no Espaço[cite: 70]. Requer 2º Círculo[cite: 70].\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Alcance muda para Médio (18m) e Duração para Instantânea[cite: 70]. Levita e desloca um ser ou objeto de tamanho até Grande por até 9m[cite: 70]. Requer 3º Círculo e Afinidade[cite: 70]."
+    "efeito": "Escolha entre Atrair (puxa objeto metálico livre de tamanho Pequeno para suas mãos) ou Repelir (concede RD 5 contra Balístico, Corte, Impacto e Perfuração).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Duração muda para Instantânea. Dispara até 10 objetos metálicos contra alvos a até 9m, causando dano com base no Espaço. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Alcance muda para Médio (18m) e Duração para Instantânea. Levita e desloca um ser ou objeto de tamanho até Grande por até 9m. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Overclock",
@@ -1063,7 +1063,7 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Força um dispositivo eletrônico a processar dados além do limite durante um teste de Tecnologia[cite: 70]. Exige a realização do minigame \"Jogo da Estátua\"[cite: 71]. Independentemente do resultado, a sobrecarga inutiliza o dispositivo permanentemente[cite: 71].\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O jogador só falha na extração se cometer 2 erros durante o desafio[cite: 71]. Requer 2º Círculo[cite: 71].\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O jogador só falha se cometer 3 erros durante o desafio[cite: 71]. Requer 3º Círculo e Afinidade[cite: 71]."
+    "efeito": "Força um dispositivo eletrônico a processar dados além do limite durante um teste de Tecnologia. Exige a realização do minigame \"Jogo da Estátua\". Independentemente do resultado, a sobrecarga inutiliza o dispositivo permanentemente.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O jogador só falha na extração se cometer 2 erros durante o desafio. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O jogador só falha se cometer 3 erros durante o desafio. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Chamas do Caos",
@@ -1076,7 +1076,7 @@
     "duracao": "Cena (ou Sustentada no Discente/Verdadeiro)",
     "resistencia": "Nenhuma (ou Reflexos reduz à metade no Discente/Verdadeiro)",
     "custo": "3 SAN",
-    "efeito": "Escolha entre Chamejar (+1d6 de dano de Fogo na arma), Esquentar (causa 1d6 de dano de Fogo por rodada em quem segura o objeto), Extinguir (suprime chamas até Grandes) ou Modelar (move chamas causando 3d6 de Fogo)[cite: 72].\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Duração muda para Sustentada[cite: 72]. Projetar labareda concentrada causando 4d6+4 de dano de Fogo (Reflexos reduz à metade)[cite: 72]. Requer 3º Círculo[cite: 72].\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O dano da labareda aumenta para 8d6+8 de dano de Fogo (Reflexos reduz à metade)[cite: 72]. Requer 3º Círculo e Afinidade[cite: 72]."
+    "efeito": "Escolha entre Chamejar (+1d6 de dano de Fogo na arma), Esquentar (causa 1d6 de dano de Fogo por rodada em quem segura o objeto), Extinguir (suprime chamas até Grandes) ou Modelar (move chamas causando 3d6 de Fogo).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Duração muda para Sustentada. Projetar labareda concentrada causando 4d6+4 de dano de Fogo (Reflexos reduz à metade). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O dano da labareda aumenta para 8d6+8 de dano de Fogo (Reflexos reduz à metade). Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Contenção Fantasmagórica",
@@ -1089,7 +1089,7 @@
     "duracao": "Cena",
     "resistencia": "Reflexos anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Três laços luminosos emergem e deixam o alvo Agarrado em caso de falha em Reflexos[cite: 73]. Cada laço possui Defesa 10, 10 PV e RD 5[cite: 73]. Afecta seres incorpóreos[cite: 73].\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A manifestação expande-se para 6 laços distribuíveis entre múltiplos alvos (no mínimo 2 laços por alvo)[cite: 73]. Requer 3º Círculo[cite: 73].\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Como no Discente, mas sempre que um laço é destruído ele causa 2d6+2 de dano de Energia ao ser preso[cite: 73]. Requer 3º Círculo e Afinidade[cite: 73]."
+    "efeito": "Três laços luminosos emergem e deixam o alvo Agarrado em caso de falha em Reflexos. Cada laço possui Defesa 10, 10 PV e RD 5. Afecta seres incorpóreos.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A manifestação expande-se para 6 laços distribuíveis entre múltiplos alvos (no mínimo 2 laços por alvo). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Como no Discente, mas sempre que um laço é destruído ele causa 2d6+2 de dano de Energia ao ser preso. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Dissonância Acústica",
@@ -1102,7 +1102,7 @@
     "duracao": "Sustentada",
     "resistencia": "Nenhuma (ou Vontade anula no Discente)",
     "custo": "3 SAN",
-    "efeito": "Anula a propagação de som na área[cite: 74]. Todos os seres ficam Surdos e ficam impossibilitados de conjurar rituais[cite: 74].\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a área para Alvo: 1 objeto, emanando uma esfera de silêncio de 3m de raio que se move com ele[cite: 74]. Requer 2º Círculo[cite: 74].\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Duração muda para Cena[cite: 74]. Atua como barreira unidirecional: nenhum som sai da esfera, mas quem está dentro consegue ouvir e conjurar rituais normalmente[cite: 74]. Requer 3º Círculo e Afinidade[cite: 74]."
+    "efeito": "Anula a propagação de som na área. Todos os seres ficam Surdos e ficam impossibilitados de conjurar rituais.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a área para Alvo: 1 objeto, emanando uma esfera de silêncio de 3m de raio que se move com ele. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Duração muda para Cena. Atua como barreira unidirecional: nenhum som sai da esfera, mas quem está dentro consegue ouvir e conjurar rituais normalmente. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Sopro do Caos",
@@ -1115,7 +1115,7 @@
     "duracao": "Sustentada",
     "resistencia": "Fortitude parcial / Opostos (veja texto)",
     "custo": "3 SAN",
-    "efeito": "Escolha entre Ascender (coluna de ar faz alvo Médio flutuar, deixando-o Vulnerável), Sopro (cone de 4,5m realiza manobra Empurrar e dispersa gases) ou Vento (cria zona de Vento Forte)[cite: 74, 75].\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O ritual passa a afetar alvos e criaturas de tamanho até Grande em todas as opções[cite: 75]. Requer 3º Círculo[cite: 75].\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O ritual passa a afetar alvos e criaturas de tamanho até Enorme[cite: 75]. Requer 4º Círculo e Afinidade[cite: 75]."
+    "efeito": "Escolha entre Ascender (coluna de ar faz alvo Médio flutuar, deixando-o Vulnerável), Sopro (cone de 4,5m realiza manobra Empurrar e dispersa gases) ou Vento (cria zona de Vento Forte).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O ritual passa a afetar alvos e criaturas de tamanho até Grande em todas as opções. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O ritual passa a afetar alvos e criaturas de tamanho até Enorme. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Tela de Ruído",
@@ -1128,7 +1128,7 @@
     "duracao": "Cena (ou Instantânea em Reação)",
     "resistencia": "Nenhuma (ou Reflexos anula no Verdadeiro)",
     "custo": "3 SAN",
-    "efeito": "Conjuração Padrão: Recebe 15 PV temporários contra danos físicos[cite: 76]. Conjuração Reação: Concede RD 10 contra um único ataque de dano físico recebido[cite: 76].\n\nDiscente (+2 SAN / Custo Total: 5 SAN): PV temporários aumentam para 25 e a reação concede RD 15[cite: 76]. Requer 3º Círculo[cite: 76].\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Alcance muda para Curto (9m) e Alvo para 1 ser ou objeto Enorme[cite: 76]. Projeta uma barreira esférica intransponível por onde nada atravessa (Reflexos evita)[cite: 76]. Requer 4º Círculo e Afinidade[cite: 76]."
+    "efeito": "Conjuração Padrão: Recebe 15 PV temporários contra danos físicos. Conjuração Reação: Concede RD 10 contra um único ataque de dano físico recebido.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): PV temporários aumentam para 25 e a reação concede RD 15. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Alcance muda para Curto (9m) e Alvo para 1 ser ou objeto Enorme. Projeta uma barreira esférica intransponível por onde nada atravessa (Reflexos evita). Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Tremeluzir",
@@ -1141,7 +1141,7 @@
     "duracao": "Sustentada",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Permite atravessar superfícies e objetos sólidos gastando Ação de Movimento (há 25% de chance de falhar a travessia)[cite: 76, 77]. Sofre 1d4 de dano de Energia por rodada sustentada[cite: 77].\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Alcance muda para Toque e alvo para 1 ser voluntário[cite: 77]. Requer 3º Círculo[cite: 77].\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Alcance muda para Curto (9m) e alvo para até 5 seres voluntários[cite: 77]. Requer 4º Círculo e Afinidade[cite: 77]."
+    "efeito": "Permite atravessar superfícies e objetos sólidos gastando Ação de Movimento (há 25% de chance de falhar a travessia). Sofre 1d4 de dano de Energia por rodada sustentada.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Alcance muda para Toque e alvo para 1 ser voluntário. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Alcance muda para Curto (9m) e alvo para até 5 seres voluntários. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Rajada Caótica",
@@ -1154,7 +1154,7 @@
     "duracao": "Instantânea (ou Cena no Verdadeiro)",
     "resistencia": "Reflexos reduz à metade (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Projeta um raio concentrado que causa 4d6+4 de dano de Energia (Reflexos reduz à metade)[cite: 77].\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O dano aumenta para 6d6+6 de dano de Energia[cite: 77]. Requer 3º Círculo[cite: 77].\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Duração muda para Cena[cite: 78]. Dispara um raio inicial de 8d6+8 de dano e permite disparar um novo raio com Ação Padrão em cada turno[cite: 78]. Requer 3º Círculo e Afinidade[cite: 78]."
+    "efeito": "Projeta um raio concentrado que causa 4d6+4 de dano de Energia (Reflexos reduz à metade).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O dano aumenta para 6d6+6 de dano de Energia. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Duração muda para Cena. Dispara um raio inicial de 8d6+8 de dano e permite disparar um novo raio com Ação Padrão em cada turno. Requer 3º Círculo e Afinidade."
   },
   {
     "nome": "Backup",
@@ -1167,7 +1167,7 @@
     "duracao": "1 dia (ou Permanente no Discente e Verdadeiro)",
     "resistencia": "Nenhuma (ou Reflexos reduz à metade no Verdadeiro)",
     "custo": "3 SAN",
-    "efeito": "Materializa um chamariz idêntico a você[cite: 78]. A qualquer momento a até 5km, você pode usar uma Reação para trocar de lugar com a cópia (sofrendo 2d4 SAN)[cite: 78]. O ritual encerra se a cópia sofrer dano[cite: 78].\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Duração muda para Permanente[cite: 78]. Gastando Ação Padrão, você transfere seus sentidos para a cópia (ficando Cego, Surdo e Pasmo no corpo real)[cite: 78]. Requer 3º Círculo[cite: 78].\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Permite projetar sua voz pela cópia e moldar a aparência dela[cite: 78]. Ao trocar de lugar, pode causar explosões estáticas de 6d6+6 de dano de Energia na origem e no destino[cite: 79]. Requer 4º Círculo e Afinidade[cite: 79]."
+    "efeito": "Materializa um chamariz idêntico a você. A qualquer momento a até 5km, você pode usar uma Reação para trocar de lugar com a cópia (sofrendo 2d4 SAN). O ritual encerra se a cópia sofrer dano.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Duração muda para Permanente. Gastando Ação Padrão, você transfere seus sentidos para a cópia (ficando Cego, Surdo e Pasmo no corpo real). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Permite projetar sua voz pela cópia e moldar a aparência dela. Ao trocar de lugar, pode causar explosões estáticas de 6d6+6 de dano de Energia na origem e no destino. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Convocação Instantânea",
@@ -1180,7 +1180,7 @@
     "duracao": "Instantânea",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "6 SAN",
-    "efeito": "Invoca um objeto pré-marcado por você de qualquer lugar do mundo diretamente para sua mão[cite: 79]. Se estiver com outra pessoa, ela pode fazer teste de Vontade para anular[cite: 79].\n\nDiscente (+3 SAN / Custo Total: 9 SAN): O limite de tamanho do objeto aumenta para até Espaço 10[cite: 79]. Requer 3º Círculo[cite: 79].\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Armazena um recipiente de até Espaço 10 no Outro Lado para ser convocado ou enviado de volta com Ação Padrão[cite: 79, 80]. Perde 1 Ponto de Sanidade Máxima permanentemente na primeira conjuração[cite: 80]. Requer 4º Círculo e Afinidade[cite: 80]."
+    "efeito": "Invoca um objeto pré-marcado por você de qualquer lugar do mundo diretamente para sua mão. Se estiver com outra pessoa, ela pode fazer teste de Vontade para anular.\n\nDiscente (+3 SAN / Custo Total: 9 SAN): O limite de tamanho do objeto aumenta para até Espaço 10. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Armazena um recipiente de até Espaço 10 no Outro Lado para ser convocado ou enviado de volta com Ação Padrão. Perde 1 Ponto de Sanidade Máxima permanentemente na primeira conjuração. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Salto Fantasma",
@@ -1193,7 +1193,7 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "6 SAN",
-    "efeito": "Teletransporta seu corpo instantaneamente para um local conhecido dentro do alcance[cite: 80]. A reintegração molecular consome seu tempo de reação no turno[cite: 80].\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Execução muda para Reação[cite: 80]. Realiza uma micro-esquiva de emergência para um espaço adjacente (1,5m), recebendo +2 etapas de dado na Defesa e Reflexos contra o ataque[cite: 80]. Requer 3º Círculo[cite: 80].\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Alcance muda para Longo (30m) e transporta você e até 2 seres voluntários em contato físico[cite: 81]. Requer 4º Círculo e Afinidade[cite: 81]."
+    "efeito": "Teletransporta seu corpo instantaneamente para um local conhecido dentro do alcance. A reintegração molecular consome seu tempo de reação no turno.\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Execução muda para Reação. Realiza uma micro-esquiva de emergência para um espaço adjacente (1,5m), recebendo +2 etapas de dado na Defesa e Reflexos contra o ataque. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Alcance muda para Longo (30m) e transporta você e até 2 seres voluntários em contato físico. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Transfigurar Terra",
@@ -1206,7 +1206,7 @@
     "duracao": "Instantânea",
     "resistencia": "Veja texto (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "6 SAN",
-    "efeito": "Escolha entre Amolecer (provoca desabamento de 6d6+6 de Impacto ou cria Terreno Difícil), Modelar (cria objetos/paredes de terra/pedra de tamanho até Enorme) ou Solidificar (transforma lama em pedra, deixando seres Agarrados)[cite: 81].\n\nDiscente (+3 SAN / Custo Total: 9 SAN): A área afetada aumenta para 15 cubos com 1,5m de lado[cite: 81]. Requer 3º Círculo[cite: 81].\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Passa a afetar todos os tipos de minerais e metais (como aço e estruturas de ferro)[cite: 81]. Requer 4º Círculo e Afinidade[cite: 81]."
+    "efeito": "Escolha entre Amolecer (provoca desabamento de 6d6+6 de Impacto ou cria Terreno Difícil), Modelar (cria objetos/paredes de terra/pedra de tamanho até Enorme) ou Solidificar (transforma lama em pedra, deixando seres Agarrados).\n\nDiscente (+3 SAN / Custo Total: 9 SAN): A área afetada aumenta para 15 cubos com 1,5m de lado. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Passa a afetar todos os tipos de minerais e metais (como aço e estruturas de ferro). Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Transfigurar Água",
@@ -1219,7 +1219,7 @@
     "duracao": "Cena (ou Instantânea em Derreter e Evaporar)",
     "resistencia": "Veja texto (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "6 SAN",
-    "efeito": "Escolha entre Congelar (congela água deixando nadadores Imóveis), Derreter (derrete gelo), Enchente (eleva nível da água ou dá +1 etapa de Deslocamento a barco), Evaporar (causa 5d6+5 de Energia em seres vivos) ou Partir (abre fenda ou redemoinho)[cite: 82].\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Na opção Enchente o bônus de barco sobe para +2 etapas de Deslocamento[cite: 82]. Na opção Evaporar o dano sobe para 8d6+8 de dano de Energia[cite: 82]. Requer 4º Círculo e Afinidade[cite: 82]."
+    "efeito": "Escolha entre Congelar (congela água deixando nadadores Imóveis), Derreter (derrete gelo), Enchente (eleva nível da água ou dá +1 etapa de Deslocamento a barco), Evaporar (causa 5d6+5 de Energia em seres vivos) ou Partir (abre fenda ou redemoinho).\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Na opção Enchente o bônus de barco sobe para +2 etapas de Deslocamento. Na opção Evaporar o dano sobe para 8d6+8 de dano de Energia. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Mutar",
@@ -1232,7 +1232,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "6 SAN",
-    "efeito": "Isola seu corpo completamente do espectro acústico (passos e disparos emudecidos, mas fica Surdo)[cite: 83]. Concede +2 etapas de dado em Furtividade ruidosa[cite: 83]. O jogador não pode falar verbalmente na mesa sem quebrar o ritual[cite: 83].\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Alcance muda para Toque e alvo para 1 ser voluntário[cite: 83]. Requer 3º Círculo[cite: 83].\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Alcance muda para Curto (9m) e afeta até 5 seres voluntários[cite: 83]. Requer 4º Círculo e Afinidade[cite: 83]."
+    "efeito": "Isola seu corpo completamente do espectro acústico (passos e disparos emudecidos, mas fica Surdo). Concede +2 etapas de dado em Furtividade ruidosa. O jogador não pode falar verbalmente na mesa sem quebrar o ritual.\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Alcance muda para Toque e alvo para 1 ser voluntário. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Alcance muda para Curto (9m) e afeta até 5 seres voluntários. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Milagre Ionizante",
@@ -1245,7 +1245,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude evita contaminação (DT 30)",
     "custo": "6 SAN",
-    "efeito": "Purifica o organismo do alvo removendo uma condição negativa, doença ou veneno[cite: 84]. O alvo deve passar em Fortitude (DT 30) ou será infectado pelo Vírus do Infectcídio[cite: 84].\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Muda o alvo para até 3 seres ao alcance de toque[cite: 84]. Requer 3º Círculo[cite: 84].\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Execução muda para Ação Padrão, Alcance para Curto (9m) e remove até duas condições do alvo[cite: 84]. Requer 4º Círculo e Afinidade[cite: 84]."
+    "efeito": "Purifica o organismo do alvo removendo uma condição negativa, doença ou veneno. O alvo deve passar em Fortitude (DT 30) ou será infectado pelo Vírus do Infectcídio.\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Muda o alvo para até 3 seres ao alcance de toque. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Execução muda para Ação Padrão, Alcance para Curto (9m) e remove até duas condições do alvo. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Alterar Destino",
@@ -1258,7 +1258,7 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "10 SAN",
-    "efeito": "Ao ser alvo de um ataque ou teste de resistência, recebe +2 etapas de dado na Defesa ou no teste de resistência[cite: 85].\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Alcance muda para Curto (9m) e o alvo passa a ser 1 aliado à sua escolha[cite: 85]. Requer 4º Círculo e Afinidade[cite: 85]."
+    "efeito": "Ao ser alvo de um ataque ou teste de resistência, recebe +2 etapas de dado na Defesa ou no teste de resistência.\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Alcance muda para Curto (9m) e o alvo passa a ser 1 aliado à sua escolha. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Deflagração de Energia",
@@ -1271,7 +1271,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "10 SAN",
-    "efeito": "Libera uma explosão cósmica (você é imune)[cite: 85]. Causa 12d6+12 de dano de Energia e deixa todos os itens tecnológicos na área Quebrados (sucesso reduz dano e recupera os itens em 1d4 rodadas)[cite: 85].\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Torna a explosão seletiva, afetando apenas os alvos e objetos à sua escolha[cite: 86]. Requer 4º Círculo e Afinidade[cite: 86]."
+    "efeito": "Libera uma explosão cósmica (você é imune). Causa 12d6+12 de dano de Energia e deixa todos os itens tecnológicos na área Quebrados (sucesso reduz dano e recupera os itens em 1d4 rodadas).\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Torna a explosão seletiva, afetando apenas os alvos e objetos à sua escolha. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Teletransporte",
@@ -1284,6 +1284,6 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "10 SAN",
-    "efeito": "Teletransporta os alvos para um local conhecido a até 1.000 km de distância (exige teste de Ocultismo com DT variável pelo conhecimento do local)[cite: 86].\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): O alcance vetorial expande-se para qualquer local no planeta Terra[cite: 86]. Requer 4º Círculo e Afinidade[cite: 86]."
+    "efeito": "Teletransporta os alvos para um local conhecido a até 1.000 km de distância (exige teste de Ocultismo com DT variável pelo conhecimento do local).\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): O alcance vetorial expande-se para qualquer local no planeta Terra. Requer 4º Círculo e Afinidade."
   }
 ]

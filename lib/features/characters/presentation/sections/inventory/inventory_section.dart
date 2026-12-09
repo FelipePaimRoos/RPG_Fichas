@@ -8,6 +8,7 @@ import 'package:app_flutter/features/catalog/presentation/pickers/inventory_item
 import 'package:app_flutter/features/catalog/presentation/pickers/protection_picker.dart';
 import 'package:app_flutter/features/catalog/presentation/pickers/weapon_picker.dart';
 import 'package:app_flutter/features/characters/domain/character.dart';
+import 'package:app_flutter/features/characters/domain/rules/derived.dart';
 import 'package:app_flutter/features/characters/presentation/viewmodels/sheet_view_model.dart';
 import 'package:app_flutter/shared/widgets/app_button.dart';
 import 'package:app_flutter/shared/widgets/app_field.dart';
@@ -27,23 +28,12 @@ class InventorySection extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final character =
-        ref.watch(sheetProvider(characterId)).requireValue;
+    final character = ref.watch(sheetProvider(characterId)).requireValue;
     final vm = ref.read(sheetProvider(characterId).notifier);
-    final progressao =
-        ref.watch(progressaoProvider).value ?? const [];
+    final progressao = ref.watch(progressaoProvider).value ?? const [];
 
     // Calcula carga + bônus de proteções (calcularBonusProtecoes do web).
-    var cargaAtual = 0.0;
-    for (final item in character.inventario) {
-      cargaAtual += item.espaco;
-    }
-    for (final arma in character.armas) {
-      cargaAtual += arma.espaco;
-    }
-    for (final protecao in character.protecoes) {
-      cargaAtual += protecao.espaco;
-    }
+    final cargaAtual = calculateCurrentLoad(character);
     final debForca = character.atributos
         .firstWhere((a) => a.nome == 'forca')
         .debilitado;
@@ -74,25 +64,18 @@ class InventorySection extends ConsumerWidget {
                 cargaAtual % 1 == 0
                     ? '${cargaAtual.toInt()}'
                     : cargaAtual.toStringAsFixed(1),
-                style: const TextStyle(
-                  color: AppColors.text,
-                  fontSize: 16,
-                ),
+                style: const TextStyle(color: AppColors.text, fontSize: 16),
               ),
               const SizedBox(width: 6),
               BoundNumberField(
                 value: character.cargaMaxima,
                 width: 60,
-                readOnly: true,
-                onChanged: (_) {},
+                onChanged: vm.setCargaMaxima,
               ),
               const SizedBox(width: 8),
               Text(
                 hintCarga,
-                style: const TextStyle(
-                  color: AppColors.warnText,
-                  fontSize: 12,
-                ),
+                style: const TextStyle(color: AppColors.warnText, fontSize: 12),
               ),
             ],
           ),
@@ -127,9 +110,8 @@ class InventorySection extends ConsumerWidget {
               ),
               SmallButton(
                 label: '+ Novo Item Personalizado',
-                onPressed: () => vm.addItem(
-                  const InventoryItem(nome: 'Novo item'),
-                ),
+                onPressed: () =>
+                    vm.addItem(const InventoryItem(nome: 'Novo item')),
               ),
               SmallButton(
                 label: '+ Adicionar Arma',
@@ -192,10 +174,7 @@ class _InventoryTable extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const headerStyle = TextStyle(
-      color: AppColors.textMuted,
-      fontSize: 13.6,
-    );
+    const headerStyle = TextStyle(color: AppColors.textMuted, fontSize: 13.6);
     final cells = <TableRow>[
       const TableRow(
         decoration: BoxDecoration(color: AppColors.inputBg),
@@ -217,8 +196,7 @@ class _InventoryTable extends StatelessWidget {
             _Td(
               BoundTextField(
                 value: item.nome,
-                onChanged: (value) =>
-                    vm.setItem(i, item.copyWith(nome: value)),
+                onChanged: (value) => vm.setItem(i, item.copyWith(nome: value)),
               ),
             ),
             _Td(
@@ -236,12 +214,7 @@ class _InventoryTable extends StatelessWidget {
                     vm.setItem(i, item.copyWith(descricao: value)),
               ),
             ),
-            _Td(
-              DangerButton(
-                label: 'X',
-                onPressed: () => vm.removeItem(i),
-              ),
-            ),
+            _Td(DangerButton(label: 'X', onPressed: () => vm.removeItem(i))),
           ],
         ),
       );
@@ -252,18 +225,13 @@ class _InventoryTable extends StatelessWidget {
       final arma = character.armas[i];
       cells.add(
         TableRow(
-          decoration: const BoxDecoration(
-            color: Color(0x00000000),
-          ),
+          decoration: const BoxDecoration(color: Color(0x00000000)),
           children: [
             _Td(
               BoundTextField(
                 value: '${arma.nome.isEmpty ? '(sem nome)' : arma.nome} 🗡',
                 readOnly: true,
-                style: const TextStyle(
-                  color: AppColors.gold,
-                  fontSize: 15.2,
-                ),
+                style: const TextStyle(color: AppColors.gold, fontSize: 15.2),
                 onChanged: (_) {},
               ),
             ),
@@ -271,10 +239,7 @@ class _InventoryTable extends StatelessWidget {
               Center(
                 child: Text(
                   '${arma.espaco.toInt()}',
-                  style: const TextStyle(
-                    color: AppColors.gold,
-                    fontSize: 15.2,
-                  ),
+                  style: const TextStyle(color: AppColors.gold, fontSize: 15.2),
                 ),
               ),
             ),
@@ -282,10 +247,7 @@ class _InventoryTable extends StatelessWidget {
               BoundTextField(
                 value: armaDescricao(arma),
                 readOnly: true,
-                style: const TextStyle(
-                  color: Color(0xFFCBB37A),
-                  fontSize: 12,
-                ),
+                style: const TextStyle(color: Color(0xFFCBB37A), fontSize: 12),
                 onChanged: (_) {},
               ),
             ),
@@ -342,10 +304,7 @@ class _InventoryTable extends StatelessWidget {
               BoundTextField(
                 value: protecaoDescricao(protecao),
                 readOnly: true,
-                style: const TextStyle(
-                  color: Color(0xFF9FC8E8),
-                  fontSize: 12,
-                ),
+                style: const TextStyle(color: Color(0xFF9FC8E8), fontSize: 12),
                 onChanged: (_) {},
               ),
             ),
@@ -386,17 +345,17 @@ class _InventoryTable extends StatelessWidget {
   ) {
     unawaited(
       showAppModal(
-      context: context,
-      title: 'Confirmar',
-      maxWidth: 420,
-      builder: (dialogContext) => Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            pergunta,
-            style: const TextStyle(color: AppColors.text, fontSize: 15.2),
-          ),
-          const SizedBox(height: 15),
+        context: context,
+        title: 'Confirmar',
+        maxWidth: 420,
+        builder: (dialogContext) => Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              pergunta,
+              style: const TextStyle(color: AppColors.text, fontSize: 15.2),
+            ),
+            const SizedBox(height: 15),
             Row(
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
@@ -460,8 +419,7 @@ String protecaoDescricao(Protection protecao) {
     'Bônus de Defesa: ${protecao.bonusDefesa.isEmpty ? '—' : protecao.bonusDefesa}',
     'RD: ${protecao.resistenciaDano.isEmpty ? '—' : protecao.resistenciaDano}',
     'Penalidade: ${protecao.penalidade.isEmpty ? 'Nenhuma' : protecao.penalidade}',
-    if (protecao.empunhadura.isNotEmpty)
-      'Empunhadura: ${protecao.empunhadura}',
+    if (protecao.empunhadura.isNotEmpty) 'Empunhadura: ${protecao.empunhadura}',
     if (protecao.regrasEspeciais.isNotEmpty) protecao.regrasEspeciais,
     if (protecao.descricao.isNotEmpty) protecao.descricao,
   ];
