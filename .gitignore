@@ -4,6 +4,8 @@
 *.pyc
 *.swp
 .DS_Store
+.venv/
+rpg_fichas.db
 .atom/
 .build/
 .buildlog/
