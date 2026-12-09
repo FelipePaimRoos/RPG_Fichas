@@ -85,7 +85,7 @@
       "pericias_treinadas": ["Luta", "Reflexos"],
       "habilidade": {
         "nome": "Mão Pesada",
-        "descricao": "Ao realizar um teste de Luta (para desferir ataques corpo a corpo, agarrar, imobilizar ou derrubar um alvo), você pode gastar 2 SAN para receber 2 Vantagens (+1d6) nesse teste."
+        "descricao": "Ao realizar um teste de Luta (para desferir ataques corpo a corpo), você pode gastar 2 SAN para receber 2 Vantagens (+1d6) nesse teste."
       }
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "nome": "Trabalhador Rural",
-      "pericias_treinadas": ["Fortitude", "Sobrevivência"],
+      "pericias_treinadas": ["Fortitude", "Atletismo"],
       "habilidade": {
         "nome": "Lida Rústica",
         "descricao": "Ao realizar um teste de Fortitude para resistir ao cansaço por trabalho físico pesado, suportar longas jornadas sob intempéries severas ou exercer força rústica no ambiente rural, você pode gastar 2 SAN para receber 2 Vantagens (+1d6) nesse teste."
@@ -269,7 +269,7 @@
       "pericias_treinadas": ["Ciências", "Tecnologia"],
       "habilidade": {
         "nome": "Leitura Compulsiva",
-        "descricao": "Durante uma Cena de Interlúdio, ao escolher a Ação de Ler, você pode gastar 2 SAN para receber 1 Vantagem adicional no teste de conhecimento."
+        "descricao": "Durante uma Cena de Interlúdio, ao escolher a Ação de Ler, você recebe 1 Vantagem adicional no teste de conhecimento."
       }
     },
     {
@@ -317,7 +317,7 @@
       "pericias_treinadas": ["Ciências", "Ocultismo"],
       "habilidade": {
         "nome": "Teoria Alienígena",
-        "descricao": "Durante uma Cena de Interlúdio, ao escolher a ação de Revisar o Caso (ou debater os eventos anômalos ocorridos com a equipe), você pode gastar 2 SAN para expor uma teoria sobre a origem dos fatos. Se fizer isso, você e até dois aliados presentes recebem 1d4 de Sanidade Temporária até o fim da sessão."
+        "descricao": "Durante uma Cena de Interlúdio, ao escolher a ação de Revisar o Caso (ou debater os eventos anômalos ocorridos com a equipe), você pode expor uma teoria sobre a origem dos fatos. Se fizer isso, você e até dois aliados presentes recebem 1d4 de Sanidade Temporária até o fim da sessão."
       }
     },
     {
@@ -329,7 +329,7 @@
       }
     },
     {
-      "nome": "Cobaia Sobrevivente (Reformulação Total)",
+      "nome": "Cobaia Sobrevivente",
       "pericias_treinadas": ["Fortitude", "Vontade"],
       "habilidade": {
         "nome": "Resistência Condicionada",
