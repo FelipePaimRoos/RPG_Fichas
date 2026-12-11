@@ -1713,11 +1713,11 @@
   },
   {
     "nome": "Decifrar à Distância",
-    "classificacao": "Tier II",
-    "prereq": "Intelecto 2, Ocultismo",
+    "classificacao": "Tier III",
+    "prereq": "Intelecto 4, Caligrafia Eficiente",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua conexão com a simbologia do Paranormal permite que você processe e ative glifos e inscrições sem a necessidade de contato físico ou vocalização. Ativação Remota: Você não precisa empunhar nem ler em voz alta um Selo Paranormal para ativá-lo. Basta que o selo esteja em alcance curto e dentro do seu campo de visão para que você o ative mentalmente. Decifração Arcana: Sua facilidade em interpretar padrões arcanos concede +2 em testes de Ocultismo ou Investigação para ler, traduzir e extrair informações de sigilos, marcas e escritas do Outro Lado."
+    "efeito": "Sua conexão com a simbologia do Paranormal permite que você processe e ative glifos e inscrições sem a necessidade de contato físico ou vocalização.\nAtivação Remota: Você não precisa empunhar nem ler em voz alta um Selo Paranormal para ativá-lo. Basta que o selo esteja em alcance curto e dentro do seu campo de visão para que você o ative mentalmente.\nDecifração Arcana: Sua facilidade em interpretar padrões arcanos permite que você faça selos para rituais de 3° Círculo."
   },
   {
     "nome": "Barreira do Oculto",
@@ -1761,11 +1761,11 @@
   },
   {
     "nome": "Revidar Violento",
-    "classificacao": "Tier II",
-    "prereq": "Força 2 ou Agilidade 2, Treinado em Luta",
-    "custo": "2 SAN (Reação)",
+    "classificacao": "Tier III",
+    "prereq": "Força 4 ou Agilidade 4, Expert em Luta, Habilidade Revidar",
+    "custo": "2 SAN",
     "alcance": "Pessoal",
-    "efeito": "Seu treinamento reflexivo permite converter a guarda em uma resposta agressiva imediata, aproveitando a brecha do oponente sem comprometer a sua capacidade de reagir na rodada. Retaliação Instantânea: Ao ser alvo de um ataque corpo a corpo, você pode gastar 2 SAN como Reação para realizar um Contra-Ataque contra o agressor. Você pode ativar esta habilidade mesmo que já tenha realizado outra Reação nesta rodada (como uma Esquiva, Bloqueio ou uso de habilidade reativa)."
+    "efeito": "Seu treinamento reflexivo permite converter a guarda em uma resposta agressiva imediata, aproveitando a brecha do oponente sem comprometer a sua capacidade de reagir na rodada.\nRetaliação Instantânea: Ao conseguir usar a Habilidade Revidar com sucesso, pode gastar 2 SAN para realizar um segundo contra-ataque."
   },
   {
     "nome": "Corpo Fechado",
@@ -1802,15 +1802,15 @@
   {
     "nome": "Segurar o Gatilho",
     "classificacao": "Tier III",
-    "prereq": "Agilidade 3",
-    "custo": "1 SAN (escalonado)",
+    "prereq": "Agilidade 4, Expert em Pontaria",
+    "custo": "2 SAN",
     "alcance": "Conforme a arma",
     "efeito": "Ao acertar um ataque com arma de fogo, você pode gastar 1 SAN para realizar imediatamente outro ataque com a mesma arma contra o mesmo alvo. A sequência continua enquanto você continuar acertando os disparos e pagando o custo escalonado de SAN (+1 SAN para cada ataque extra subsequente). A sequência encerra ao errar um disparo, decidir não gastar SAN ou atingir o limite de ataques extras igual ao seu atributo Agilidade na rodada."
   },
   {
     "nome": "Tanque de Guerra",
     "classificacao": "Tier III",
-    "prereq": "Vigor 3 ou Força 3",
+    "prereq": "Vigor 4, Expert em Fortitude",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Enquanto estiver vestindo uma Proteção Pesada, você recebe +2 na Defesa e +4 de Resistência a Dano (RD) física adicional."
@@ -1818,15 +1818,15 @@
   {
     "nome": "Técnica Sublime",
     "classificacao": "Tier III",
-    "prereq": "Agilidade 3 ou Força 3",
-    "custo": "1 SAN por efeito",
+    "prereq": "Agilidade 4 ou Força 4, Expert em Luta ou Pontaria, Técnica Secreta",
+    "custo": "2 SAN por efeito",
     "alcance": "Conforme a arma",
-    "efeito": "Adiciona as seguintes opções à sua Técnica Secreta (podendo combiná-las gastando +1 SAN por efeito adicional): Perfurante: O ataque ignora até 5 pontos de Resistência a Dano (RD) do alvo. Certeiro: O ataque reduz a Defesa do alvo em -5 contra este golpe."
+    "efeito": "Adiciona as seguintes opções à sua Técnica Secreta (podendo combiná-las gastando +2 SAN por efeito adicional):\nPerfurante: O ataque ignora até 5 pontos de Resistência a Dano (RD) do alvo.\nCerteiro: O ataque reduz a Defesa do alvo em -5 contra este golpe."
   },
   {
     "nome": "Oficial Comandante",
     "classificacao": "Tier III",
-    "prereq": "Presença 3",
+    "prereq": "Presença 4, Expert em Diplomacia",
     "custo": "2 SAN",
     "alcance": "Médio (18m)",
     "efeito": "Uma vez por cena, como Ação Padrão, você coordena um avanço geral. Cada aliado visível em alcance médio recebe 1 Ação Padrão adicional no próximo turno dele."
@@ -1834,15 +1834,15 @@
   {
     "nome": "Surto de Adrenalina",
     "classificacao": "Tier III",
-    "prereq": "Agilidade 3 ou Vigor 3",
-    "custo": "3 SAN",
+    "prereq": "Agilidade 4, Expert em Iniciativa",
+    "custo": "2 SAN",
     "alcance": "Pessoal",
     "efeito": "Uma vez por cena, como Ação Livre no seu turno, você pode gastar 3 SAN para receber 1 Ação Padrão ou 1 Ação de Movimento adicional."
   },
   {
     "nome": "Marteladas",
     "classificacao": "Tier III",
-    "prereq": "Força 3",
+    "prereq": "Agilidade 4 ou Força 4, Expert em Luta, Artista Marcial",
     "custo": "3 SAN",
     "alcance": "Adjacente",
     "efeito": "Como Ação Completa, você realiza 3 ataques desarmados contra um único alvo. Sumarize o dano de todos os ataques que acertarem e aplique o resultado como uma única instância de dano (a RD do alvo é aplicada apenas uma vez contra o total)."
@@ -1850,7 +1850,7 @@
   {
     "nome": "Guardião da Tropa",
     "classificacao": "Tier III",
-    "prereq": "Vigor 3",
+    "prereq": "Vigor 4, Expert em Fortitude",
     "custo": "2 SAN",
     "alcance": "Curto (9m)",
     "efeito": "Quando um aliado em alcance curto for alvo de um ataque ou habilidade de alvo único, você pode gastar 2 SAN e 1 Reação para assumir o lugar dele. Se o ataque errar sua Defesa ou você passar no teste de resistência, recupera 1 SAN imediatamente."
@@ -1858,90 +1858,90 @@
   {
     "nome": "Ser Assustador",
     "classificacao": "Tier III",
-    "prereq": "Habilidade Ser Macabro (mesmo elemento escolhido) e NEX 60% (ou patamar avançado de simbiose com a Entidade)",
-    "custo": "Nenhum (Exige a execução contínua da etapa ritualística diária do elemento)",
+    "prereq": "Habilidade Ser Macabro (mesmo elemento escolhido) e NEX 60%.",
+    "custo": "Exige a execução contínua da etapa ritualística diária do elemento",
     "alcance": "Pessoal",
-    "efeito": "Como um parasita absoluto, você sente a Entidade caminhar por cada fibra do seu corpo, transformando-se em uma morada viva para o horror. A Resistência a Dano (RD) concedida pela execução da etapa ritualística do seu elemento aumenta de 10 para 15, mas a erosão da sua humanidade cobra um preço drástico: a sua Presença é reduzida permanentemente em 1. Ao executar a sua etapa ritualística diária, além dos bônus anteriores, você passa a receber os efeitos adicionais específicos do seu elemento escolhido: SANGUE: Você dilacerou seus próprios órgãos sensitivos (como olhos, nariz e orelhas) para sentir com intensidade absoluta o sabor e a dor da existência, enrolando seu corpo em arames farpados e lâminas. O conceito de recusar algo deixa de existir para você: você aceita provar e sofrer tudo. Você tem 50% de chance de ignorar o dano adicional de um acerto crítico ou ataque furtivo sofrido. Além disso, você recebe uma arma natural de mordida (dano com base em 1 etapa de dado correspondente, tipo perfuração). Uma vez por rodada, quando usa a ação Agredir para atacar com outra arma, você pode gastar 1 ponto de Sanidade para desferir um ataque corpo a corpo extra com a mordida. MORTE: O Lodo preto da Morte corrompe seu organismo, apodrecendo seus sistemas internos e mantendo-o vivo através da própria podridão. Você se torna um 'acumulador de lixo', indistinguível de um galho morto perante a estagnação. No início de cada turno em que estiver na condição Morrendo, você pode fazer um teste de Vigor (DT 7): se passar, você encerra a condição morrendo imediatamente e acorda com 1 PV. Além disso, sempre que faz um acerto crítico em combate ou reduz um inimigo a 0 PV, você recupera pontos de Sanidade equivalentes. CONHECIMENTO: Você injeta e ingere ouro líquido esporadicamente, cobrindo cada centímetro da pele restante com registros e anotações obsessivas. Você pode deixar temporariamente de ser treinado em uma de suas perícias para armazenar um número de dados de bônus igual ao seu Intelecto. Até o fim da cena, sempre que fizer um teste, você pode gastar um desses dados de bônus para adicionar etapas extras ao seu teste. Você recupera a perícia treinada sacrificada ao final do seu próximo interlúdio. ENERGIA: A intensidade dos choques aumenta vertiginosamente, complementada por tubos conectados às suas veias para gotejamento de ácido e o uso constante de máscaras com alucinógenos que tornam a realidade caótica e colorida. Sua resistência a dano passa a se aplicar também a dano químico. Além disso, você pode extrair energia de fontes elétricas gastando uma ação de movimento para tocar uma fonte: você recupera pontos de Sanidade conforme o tamanho da fonte (1d4 SAN para dispositivos portáteis como celulares, 2d4 SAN para veículos elétricos como motos ou carros, e 4d4 SAN para geradores ou redes residenciais), embora o uso descarregue e destrua completamente a fonte elétrica utilizada."
+    "efeito": "Como um parasita absoluto, você sente a Entidade caminhar por cada fibra do seu corpo, transformando-se em uma morada viva para o horror. A Resistência a Dano (RD) concedida pela execução da etapa ritualística do seu elemento aumenta de 10 para 15, mas a erosão da sua humanidade cobra um preço drástico: a sua Presença é reduzida permanentemente em 1.\nAo executar a sua etapa ritualística diária, além dos bônus anteriores, você passa a receber os efeitos adicionais específicos do seu elemento escolhido, descritos a seguir:\n🩸 SANGUE: Você dilacerou seus próprios órgãos sensitivos (como olhos, nariz e orelhas) para sentir com intensidade absoluta o sabor e a dor da existência, enrolando seu corpo em arames farpados e lâminas. O conceito de recusar algo deixa de existir para você: você aceita provar e sofrer tudo. Você ignora o dano adicional de um acerto crítico ou ataque furtivo sofrido uma vez por cena. Além disso, você recebe uma arma natural de mordida, com 1d8 de perfuração, crítico x2. Uma vez por rodada, quando usa a ação Agredir para atacar com outra arma, você pode gastar 1 ponto de Sanidade para desferir um ataque corpo a corpo extra com a mordida.\n💀 MORTE: O Lodo preto da Morte corrompe seu organismo, apodrecendo seus sistemas internos e mantendo-o vivo através da própria podridão. Você se torna um \"acumulador de lixo\", indistinguível de um galho morto perante a estagnação. No início de cada turno em que estiver na condição Morrendo, você pode fazer um teste de Vigor (DT 14): se passar, você encerra a condição morrendo imediatamente e acorda com 1 PV. Além disso, sempre que faz um acerto crítico em combate ou reduz um inimigo a 0 PV, você recupera pontos de Sanidade equivalentes a metade do dano.\n👁 CONHECIMENTO: Você injeta e ingere ouro líquido esporadicamente, cobrindo cada centímetro da pele restante com registros e anotações obsessivas. Você pode deixar temporariamente de ser treinado em uma de suas perícias para armazenar um número de dados de bônus igual ao seu Intelecto. Até o fim da cena, sempre que fizer um teste, você pode gastar um desses dados de bônus para adicionar etapas extras ao seu teste. Você recupera a perícia treinada sacrificada ao final do seu próximo interlúdio.\n⚡ ENERGIA: A intensidade dos choques aumenta vertiginosamente, complementada por tubos conectados às suas veias para gotejamento de ácido e o uso constante de máscaras com alucinógenos que tornam a realidade caótica e colorida. Sua resistência a dano passa a se aplicar também a dano químico. Além disso, você pode extrair energia de fontes elétricas gastando uma ação de movimento para tocar uma fonte: você recupera pontos de Sanidade conforme o tamanho da fonte (1d4 SAN para dispositivos portáteis como celulares, 2d4 SAN para veículos elétricos como motos ou carros, e 4d4 SAN para geradores ou redes residenciais), embora o uso descarregue e destrua completamente a fonte elétrica utilizada."
   },
   {
     "nome": "Reanimação",
     "classificacao": "Tier III",
-    "prereq": "Intelecto 3, Equipe de Trauma",
-    "custo": "3 SAN",
+    "prereq": "Intelecto 4, Expert em Medicina, Equipe de Trauma",
+    "custo": "2 SAN",
     "alcance": "Adjacente",
-    "efeito": "Uma vez por cena, você pode gastar uma Ação Completa e 3 SAN para aplicar procedimentos médicos extremos (desfibrilação, injeções de adrenalina no miocárdio ou intervenção cirúrgica de urgência) em um aliado que tenha morrido na mesma cena. Retorno à Vida: O personagem retorna à vida estabilizado com 1 PV e a condição Inconsciente (ou consciente, mas caindo para Debilitado até o fim da cena). Restrição de Causa: Esta habilidade não funciona em personagens mortos por dano massivo, desintegração ou cujos corpos tenham sido destruídos/decapitados."
+    "efeito": "Uma vez por cena, você pode gastar uma Ação Completa e 2 SAN para aplicar procedimentos médicos extremos (desfibrilação, injeções de adrenalina no miocárdio ou intervenção cirúrgica de urgência) em um aliado que tenha morrido na mesma cena.\nRetorno à Vida: O personagem retorna à vida estabilizado com 1 PV e a condição Inconsciente.\nRestrição de Causa: Esta habilidade não funciona em personagens mortos por dano massivo, desintegração ou cujos corpos tenham sido destruídos/decapitados."
   },
   {
     "nome": "Memória Muscular",
     "classificacao": "Tier III",
-    "prereq": "Meus Bebês, O Calor do Momento e Fogo Amigo",
-    "custo": "4 SAN",
+    "prereq": "Intelecto 4, Expert em Mecânica, No Calor do Momento",
+    "custo": "2 SAN",
     "alcance": "Nenhum",
-    "efeito": "Suas criações e artefatos de destruição agem de forma tão orgânica e ensaiada que parecem extensões diretas do seu próprio sistema nervoso. Você e qualquer aliado que esteja adjacente a você podem sacar qualquer explosivo autoral do inventário como uma ação livre. Além disso, o seu tempo de reação em campo de batalha se funde com a balística: você pode gastar 4 pontos de Sanidade (4 SAN) para sacar e arremessar (ou disparar por um lança-granadas) um explosivo autoral como uma única ação de movimento. O Dobro da Devastação: A engenharia dos seus engenhos explosivos atinge o ápice da sobrecarga térmica e cinética. Todos os seus explosivos autorais passam a causar o dobro dos dados de dano base (por exemplo, uma bomba que causava 6d6 passa a causar 12d6)."
+    "efeito": "Suas criações e artefatos de destruição agem de forma tão orgânica e ensaiada que parecem extensões diretas do seu próprio sistema nervoso. Você e qualquer aliado que esteja adjacente a você podem sacar qualquer explosivo do inventário como uma ação livre. Além disso, o seu tempo de reação em campo de batalha se funde com a balística: você pode gastar 2 SAN para sacar e arremessar (ou disparar por um lança-granadas) um explosivo autoral como uma única ação de movimento.\nO Dobro da Devastação: A engenharia dos seus engenhos explosivos atinge o ápice da sobrecarga térmica e cinética. Todos os seus explosivos autorais passam a causar dano crítico como dano base."
   },
   {
-    "nome": "Aprendizado de 4° Círculo",
+    "nome": "Conjuração de 4° Círculo",
     "classificacao": "Tier III",
-    "prereq": "Expert em Ocultismo e Afinidade com o Elemento Escolhido",
+    "prereq": "Intelecto 4, Expert em Ocultismo, Afinidade com o Elemento Escolhido",
     "custo": "Nenhum",
     "alcance": "Nenhum",
-    "efeito": "Sua compreensão teórica fundiu-se à sua essência elementar, permitindo canalizar anomalias supremas. \nAcesso ao 4º Círculo: Você desbloqueia a capacidade de aprender e conjurar rituais de 4º Círculo pertencentes ao elemento da sua Afinidade. \nAprendizado Imediato: Ao adquirir esta habilidade, você aprende automaticamente 1 Ritual de 4º Círculo do seu elemento de Afinidade (contando normalmente no seu Limite de Rituais Conhecidos), sem precisar avançar uma casa adicional na Trilha por este aprendizado."
+    "efeito": "Sua compreensão teórica fundiu-se à sua essência elementar, permitindo canalizar anomalias supremas.\nAcesso ao 4º Círculo: Você desbloqueia a capacidade de aprender e conjurar rituais de 4º Círculo pertencentes ao elemento da sua Afinidade.\nAprendizado Imediato: Ao adquirir esta habilidade, você aprende automaticamente 1 Ritual de 4º Círculo do seu elemento de Afinidade (contando normalmente no seu Limite de Rituais Conhecidos), sem precisar avançar uma casa adicional na Trilha por este aprendizado."
   },
   {
     "nome": "Ser Expurgado",
     "classificacao": "Tier III",
-    "prereq": "Habilidade Ser Testado (mesmo elemento escolhido) e NEX 70%",
-    "custo": "Nenhum (Exige a execução diária do experimento; sem realizá-lo, o braço paranormal fica inutilizado)",
+    "prereq": "Habilidade Ser Testado e NEX 70%",
+    "custo": "Exige a execução diária do experimento; sem realizá-lo, o braço paranormal fica inutilizado",
     "alcance": "Pessoal",
-    "efeito": "Você expurga e sacrifica um dos braços do seu corpo para que ele, pouco a pouco, se desate das amarras limitantes da Realidade, substituindo-o por algo superior: um braço paranormal alimentado por seus experimentos constantes (essa mutação drástica faz sua Presença ser reduzida permanentemente em 1). Agora, ao fazer o experimento diário, você recupera 3d8+3 PV e, até o fim do dia, também se beneficia das propriedades do braço paranormal correspondente ao seu elemento. Sem fazer o experimento, o membro residual torna-se pesado e inutilizado. SANGUE: Seu braço novo é envolto por sangue, espinhos e lâminas que alimentam a carne pulsante com dor. Você recebe +1 ponto em Força, +1d8 em testes de ataques corpo a corpo e o dano adicional fornecido por Ser Testado melhora para +1d8. Além disso, uma vez por rodada, quando ataca com outra arma, você pode gastar 1 ponto de Sanidade para desferir um ataque desarmado extra com o membro modificado. MORTE: Seu braço novo é esquelético e pútrido, formado por uma aglomeração repulsiva de madeira podre, lodo, ossos e cinzas. Você recebe +1 ponto em Vigor. Quando toca em um item pela primeira vez com essa parte, você pode gastar 3 pontos de Sanidade e escolher entre duas propriedades: Envelhecer: O item sofre 50 pontos de dano de Morte (tocar um item portado por um oponente exige um sucesso na manobra Quebrar). Interagir com o Passado: Você adquire uma visão nebulosa da última pessoa que manipulou o objeto e das ações que ela realizou com ele (a visão dura até 1 minuto). CONHECIMENTO: Seu braço novo é esculpido em ouro maldito, cravado de escrituras antigas e Sigilos vivos. Você recebe +1 ponto em Intelecto. Você pode gastar uma ação completa e 3 pontos de Sanidade para tocar a sua própria cabeça ou a de outro ser (alvos sem cabeça são imunes; tocar um ser resistente exige um teste de ataque corpo a corpo bem-sucedido): Em si mesmo: Você fica sob o efeito do ritual Detecção de Ameaças discente até o fim da cena. Em outro ser: O alvo fica sob o efeito do ritual Mergulho Mental por 3 rodadas (sem custo de sustentação em Sanidade, sem direito a teste de resistência, e o efeito encerra se o contato físico for perdido). ENERGIA: Seu braço novo é uma prótese metálica instável, energizada por cabos em sobrecarga e baterias vazadas. Você recebe +1 ponto em Agilidade. Você pode gastar uma ação de movimento e 2 pontos de Sanidade para manipular a corporeidade do braço molécula por molécula até o fim da cena, permitindo atravessar superfícies sólidas (em termos de regras, sempre que usar o braço criativamente a seu favor, a critério do Mestre, você recebe vantagem de 2 etapas extras no dado para o teste). Além disso, você pode gastar uma ação de interlúdio para acoplar permanentemente um item de uma mão ao braço, permitindo utilizá-lo livremente sem ocupar as mãos."
+    "efeito": "Você expurga e sacrifica um dos braços do seu corpo para que ele, pouco a pouco, se desate das amarras limitantes da Realidade, substituindo-o por algo superior: um braço paranormal alimentado por seus experimentos constantes, essa mutação drástica faz sua Presença ser reduzida permanentemente em 1.\nAgora, ao fazer o experimento diário, você recupera 2d8+3 PV e, até o fim do dia, também se beneficia das propriedades do braço paranormal correspondente ao seu elemento. Sem fazer o experimento, o membro residual torna-se pesado e inutilizado.\n🩸 SANGUE: Seu braço novo é envolto por sangue, espinhos e lâminas que alimentam a carne pulsante com dor. Você recebe +1 ponto em Força, +1d8 em testes de ataques corpo a corpo e o dano adicional fornecido por Ser Testado melhora para +1d8. Além disso, uma vez por rodada, quando ataca com outra arma, você pode gastar 1 ponto de Sanidade para desferir um ataque desarmado extra com o membro modificado.\n💀 MORTE: Seu braço novo é esquelético e pútrido, formado por uma aglomeração repulsiva de madeira podre, lodo, ossos e cinzas. Você recebe +1 ponto em Vigor. Quando toca em um item pela primeira vez com essa parte, você pode gastar 3 pontos de Sanidade e escolher entre duas propriedades:\nEnvelhecer: O item sofre 50 pontos de dano de Morte.\nInteragir com o Passado: Você adquire uma visão nebulosa da última pessoa que manipulou o objeto e das ações que ela realizou com ele (a visão dura até 1 minuto).\n👁 CONHECIMENTO: Seu braço novo é esculpido em ouro maldito, cravado de escrituras antigas e Sigilos vivos. Você recebe +1 ponto em Intelecto. Você pode gastar uma ação completa e 3 pontos de Sanidade para tocar a sua própria cabeça ou a de outro ser (alvos sem cabeça são imunes; tocar um ser resistente exige um teste de ataque corpo a corpo bem-sucedido):\nEm si mesmo: Você fica sob o efeito do ritual Detecção de Ameaças discente até o fim da cena.\nEm outro ser: O alvo fica sob o efeito do ritual Mergulho Mental por 3 rodadas (sem custo de sustentação em Sanidade, sem direito a teste de resistência, e o efeito encerra se o contato físico for perdido).\n⚡ ENERGIA: Seu braço novo é uma prótese metálica instável, energizada por cabos em sobrecarga e baterias vazadas. Você recebe +1 ponto em Agilidade. Você pode gastar uma ação de movimento e 2 pontos de Sanidade para manipular a corporeidade do braço molécula por molécula até o fim da cena, permitindo atravessar superfícies sólidas (em termos de regras, sempre que usar o braço criativamente a seu favor, a critério do Mestre, você recebe 2 vantagens para o teste). Além disso, você pode gastar uma ação de interlúdio para acoplar permanentemente um item de uma mão ao braço, permitindo utilizá-lo livremente sem ocupar as mãos."
   },
   {
     "nome": "Fluxo de Poder",
     "classificacao": "Tier III",
-    "prereq": "Presença 3, Ocultismo",
-    "custo": "Custo normal de manutenção dos rituais",
+    "prereq": "Presença 4, Expert em Ocultismo",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Sua mente divide o foco místico, permitindo manter múltiplos efeitos ativos sem travar suas ações em combate. Manutenção Dupla: Você pode sustentar dois rituais simultaneamente utilizando apenas uma única Ação Livre no seu turno. Você paga o custo de manutenção em SAN de cada ritual individualmente."
+    "efeito": "Sua mente divide o foco místico, permitindo manter múltiplos efeitos ativos sem travar suas ações em combate.\nManutenção Dupla: Você pode sustentar dois rituais simultaneamente utilizando apenas uma única Ação Livre no seu turno. Você paga o custo de manutenção em SAN de cada ritual individualmente."
   },
   {
     "nome": "Chagas da Resistência",
     "classificacao": "Tier III",
-    "prereq": "Vigor 2 ou Presença 3, Religião ou Ocultismo",
-    "custo": "5 PV (Reação)",
+    "prereq": "Presença 4, Expert em Vontade",
+    "custo": "5 PV",
     "alcance": "Pessoal",
-    "efeito": "Sua fé ou obstinação faz com que seu corpo absorva a ruína que destruiria sua mente, convertendo o colapso psíquico em ferimentos físicos visíveis. Martírio da Carne: Quando qualquer dano mental, teste de Vontade falho ou efeito paranormal for reduzir sua Sanidade a 0, você pode gastar 5 PV como Reação para absorver o baque na sua carne, permanecendo com 1 SAN. Limite de Sacrifício: Esta habilidade pode ser utilizada no máximo 1 vez por cena."
+    "efeito": "Sua fé ou obstinação faz com que seu corpo absorva a ruína que destruiria sua mente, convertendo o colapso psíquico em ferimentos físicos visíveis.\nMartírio da Carne: Quando qualquer dano mental, teste de Vontade falho ou efeito paranormal for reduzir sua Sanidade a 0, você pode gastar 5 PV como Reação para absorver o baque na sua carne, permanecendo com 1 SAN.\nLimite de Sacrifício: Esta habilidade pode ser utilizada no máximo 1 vez por cena."
   },
   {
     "nome": "Tornamo-nos Um",
     "classificacao": "Tier III",
-    "prereq": "As Sombras Dentro de Mim ou Ele Me Ensina, Ocultismo",
-    "custo": "3 SAN",
-    "alcance": "Pessoal (ou Médio para Energia)",
-    "efeito": "A barreira entre a sua mente e a entidade se extingue. Você atinge a simbiose total com o Paranormal, manifestando uma dádiva devastadora ligada ao seu Elemento de afinidade. Manifestação Elementar: Ao adquirir esta habilidade, escolha 1 das dádivas a seguir de acordo com o elemento da sua entidade: Presente da Obsessão (Sangue): Como uma Reação ao sofrer dano (ou estando Inconsciente), você recupera 10 PV e recebe +2 em testes físicos e Intimidação até o início do seu próximo turno, mas sofre -2 em testes de Vontade ou perícias mentais nesse período. Presente do Tempo (Morte): Uma vez por cena, ao gastar 3 SAN no início da rodada, você ganha 1 Ação Padrão adicional no seu turno. Pode ser ativado mesmo Inconsciente para recuperar a consciência e agir imediatamente. Presente do Saber (Conhecimento): Uma vez por cena, com uma Ação de Movimento, você reescreve temporariamente sua essência e ganha o uso de 1 Habilidade de Tier I ou Tier II qualquer até o final da cena (respeitando os pré-requisitos da habilidade escolhida). Presente do Espaço (Energia): Com uma Ação de Movimento (ou Reação a um ataque), você se teleporta instantaneamente para qualquer espaço desocupado em alcance médio, sem precisar de linha de visão."
+    "prereq": "Presença 4, Expert em Ocultismo, As Sombras Dentro de Mim ou Ele Me Ensina, Afinidade",
+    "custo": "2 SAN",
+    "alcance": "Pessoal",
+    "efeito": "A barreira entre a sua mente e a entidade se extingue. Você atinge a simbiose total com o Paranormal, manifestando uma dádiva devastadora ligada ao seu Elemento de afinidade.\nManifestação Elementar: Ao adquirir esta habilidade, escolha 1 das dádivas a seguir de acordo com o elemento da sua entidade:\nPresente da Obsessão (Sangue): Como uma Reação ao sofrer dano, você recupera 10 PV e recebe +2 em testes físicos até o início do seu próximo turno, mas sofre -2 em testes mentais nesse período.\nPresente do Tempo (Morte): Uma vez por cena, ao gastar 2 SAN no início da rodada, você ganha 1 Ação Padrão adicional no seu turno.\nPresente do Saber (Conhecimento): Uma vez por cena, com uma Ação de Movimento, você reescreve temporariamente sua essência e ganha o uso de 1 Habilidade de Tier I ou Tier II qualquer até o final da cena (respeitando os pré-requisitos da habilidade escolhida).\nPresente do Espaço (Energia): Com uma Ação de Movimento, você se teleporta instantaneamente para qualquer espaço desocupado em alcance médio, sem precisar de linha de visão."
   },
   {
     "nome": "Flagelo Bem Aproveitado",
     "classificacao": "Tier III",
-    "prereq": "Vigor 2, Recuperação Flagelante",
-    "custo": "Passivo",
+    "prereq": "Vigor 4, Expert em Fortitude, Recuperação Flagelante",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Seu corpo e sua mente aprenderam a extrair a máxima eficiência do próprio sofrimento físico ao canalizar a energia do Outro Lado. Eficiência de Sangue: Ao utilizar a capacidade de sacrificar vida física para suprir custos mentais (substituindo custos de SAN por PV), a taxa de conversão torna-se 1 PV para cada 1 SAN gasto (em vez de 2 PV por 1 SAN)."
+    "efeito": "Seu corpo e sua mente aprenderam a extrair a máxima eficiência do próprio sofrimento físico ao canalizar a energia do Outro Lado.\nEficiência de Sangue: Ao utilizar a capacidade de sacrificar vida física para suprir custos mentais, a taxa de conversão torna-se 1 PV para cada 1 SAN gasto (em vez de 2 PV por 1 SAN)."
   },
   {
     "nome": "Compreensão de Maldições",
     "classificacao": "Tier III",
-    "prereq": "Intelecto 3, Ocultismo",
-    "custo": "3 SAN",
+    "prereq": "Intelecto 4, Expert em Ocultismo",
+    "custo": "2 SAN",
     "alcance": "Toque",
-    "efeito": "Você domina os segredos da transferência e decodificação do Paranormal, conseguindo extrair e selar a essência de itens amaldiçoados. Análise e Extração: Durante uma Cena de Interlúdio, você pode gastar 3 SAN e sua Ação de Interlúdio para realizar um rito de extração sobre um item amaldiçoado. Faça um teste de Ocultismo (DT 7+5 por maldição no item). Se falhar, o rito falha, você sofre 2 de dano mental (SAN) adicional e não pode tentar novamente no mesmo item. Absorção de Ritual: Se o teste for bem-sucedido e o item contiver um ritual armazenado, o item é consumido/destruído e você aprende o ritual permanentemente (ele não conta para o seu limite de rituais conhecidos). Transferência / Tatuagem de Maldição: Se o item contiver maldições (e não um ritual), o item original é consumido e você pode transferir suas maldições para outro item ou selá-las na pele de um aliado voluntário adjacente (ou na sua) na forma de uma Tatuagem Paranormal. A pessoa tatuada passa a usufruir dos benefícios e efeitos da maldição sem precisar empunhar/vestir o item original. Um personagem só pode ter no máximo 1 Tatuagem Paranormal no corpo. A tatuagem pode ser dissipada e destruída com uma Ação de Interlúdio do tatuado ou do Ocultista."
+    "efeito": "Você domina os segredos da transferência e decodificação do Paranormal, conseguindo extrair e selar a essência de itens amaldiçoados.\nAnálise e Extração: Durante uma Cena de Interlúdio, você pode gastar 2 SAN e sua Ação de Interlúdio para realizar um rito de extração sobre um item amaldiçoado. Faça um teste de Ocultismo (DT 7 + 5 por maldição no item). Se falhar, o rito falha, você sofre 2 de dano mental e não pode tentar novamente no mesmo item.\nAbsorção de Ritual: Se o teste for bem-sucedido e o item contiver um ritual armazenado, o item é consumido e você aprende o ritual permanentemente (ele não conta para o seu limite de rituais conhecidos).\nTransferência / Tatuagem de Maldição: Se o item contiver maldições (e não um ritual), o item original é consumido e você pode transferir suas maldições para outro item ou selá-las na pele de um aliado voluntário adjacente (ou na sua) na forma de uma Tatuagem Paranormal.\nA pessoa tatuada passa a usufruir dos benefícios e efeitos da maldição sem precisar empunhar/vestir o item original.\nUm personagem só pode ter no máximo 1 Tatuagem Paranormal no corpo. A tatuagem pode ser dissipada e destruída com uma Ação de Interlúdio do tatuado ou do Ocultista."
   },
   {
     "nome": "Reproduzir Maldição",
     "classificacao": "Tier III",
-    "prereq": "Intelecto 3, Ocultismo, Compreensão de Maldições",
-    "custo": "3 SAN",
+    "prereq": "Intelecto 4, Expert em Ocultismo",
+    "custo": "2 SAN",
     "alcance": "Toque",
-    "efeito": "Sua obsessão e compreensão do Paranormal permitem memorizar a estrutura psíquica de uma maldição e replicá-la temporariamente em novos equipamentos. Memorização Arcana: Durante uma Cena de Interlúdio, você pode gastar 3 SAN e sua Ação de Interlúdio para analisar e gravar em sua mente a matriz de uma maldição com a qual já tenha tido contato (item estudado, utilizado ou que o tenha afetado). Você pode manter 1 maldição memorizada por vez. Aplicação Temporária: Tendo uma maldição memorizada, você pode gastar 3 SAN e uma Ação de Interlúdio em um interlúdio subsequente para forjar e canalizar essa maldição em um novo item. Faça um teste de Ocultismo (DT 7 + 5 por maldição já presente no item alvo). Resultado: Sucesso: O item alvo recebe a maldição memorizada até o fim da missão. Falha: A canalização falha, a maldição não se fixa no objeto e você sofre 2 de dano mental (SAN) adicional."
+    "efeito": "Sua obsessão e compreensão do Paranormal permitem memorizar a estrutura psíquica de uma maldição e replicá-la temporariamente em novos equipamentos.\nMemorização Arcana: Durante uma Cena de Interlúdio, você pode gastar 2 SAN e sua Ação de Interlúdio para analisar e gravar em sua mente a matriz de uma maldição com a qual já tenha tido contato. Você pode manter 1 maldição memorizada por vez.\nAplicação Temporária: Tendo uma maldição memorizada, você pode gastar 2 SAN e uma Ação de Interlúdio em um interlúdio subsequente para forjar e canalizar essa maldição em um novo item. Faça um teste de Ocultismo (DT 7 + 5 por maldição já presente no item alvo).\nResultado:\nSucesso: O item alvo recebe a maldição memorizada.\nFalha: A canalização falha, a maldição não se fixa no objeto e você sofre 2 de dano mental (SAN) adicional."
   },
   {
     "nome": "Grão-Mestre em Elemento",
@@ -1949,28 +1949,28 @@
     "prereq": "Intelecto 3 ou Presença 3, Ocultismo",
     "custo": "+1 SAN (Integrado à conjuração)",
     "alcance": "O mesmo do ritual",
-    "efeito": "Seu domínio sobre uma manifestação do Outro Lado permite extrair efeitos secundários devastadores ou altamente benéficos sempre que canaliza seus rituais. Sintonia Suprema: Ao escolher esta habilidade, selecione 1 elemento do Paranormal (Sangue, Morte, Conhecimento ou Energia). Infusão Elementar: Ao conjurar um ritual do elemento escolhido, você pode gastar +1 SAN para infundir a magia com um efeito adicional direcionado a 1 alvo (aliado ou inimigo) afetado pelo ritual: Sangue: Aliado recebe +1d6 de dano extra em suas rolagens de dano até o fim da cena; Inimigo fica Debilitado por 1 rodada. Morte: Aliado recebe 5 + Presença de PV temporários; Inimigo fica Enjoado por 1 rodada. Conhecimento: Aliado recebe +2 em testes de perícia até o fim da cena; Inimigo fica Esmorecido por 1 rodada. Energia: Aliado recebe +3m de Deslocamento até o fim da cena; Inimigo fica Desprevenido por 1 rodada. Penetração Mística: As condições aplicadas a inimigos através desta habilidade ignoram imunidades normais a condições."
+    "efeito": "Seu domínio sobre uma manifestação do Outro Lado permite extrair efeitos secundários devastadores ou altamente benéficos sempre que canaliza seus rituais.\nSintonia Suprema: Ao escolher esta habilidade, selecione 1 elemento do Paranormal (Sangue, Morte, Conhecimento ou Energia).\nInfusão Elementar: Ao conjurar um ritual do elemento escolhido, você pode gastar +1 SAN para infundir a magia com um efeito adicional direcionado a 1 alvo (aliado ou inimigo) afetado pelo ritual:\nSangue: Aliado recebe +1d6 de dano extra em suas rolagens de dano até o fim da cena; Inimigo fica Debilitado por 1 rodada.\nMorte: Aliado recebe 5 + Presença de PV temporários; Inimigo fica Enjoado por 1 rodada.\nConhecimento: Aliado recebe +2 em testes de perícia até o fim da cena; Inimigo fica Esmorecido por 1 rodada.\nEnergia: Aliado recebe +3m de Deslocamento até o fim da cena; Inimigo fica Desprevenido por 1 rodada.\nPenetração Mística: As condições aplicadas a inimigos através desta habilidade ignoram imunidades normais a condições."
   },
   {
     "nome": "Ser Rasgado",
     "classificacao": "Tier III",
-    "prereq": "Habilidade Ser Perfurado (mesmo elemento escolhido) e NEX 70%",
-    "custo": "Nenhum (Exige a execução diária e extrema da escarificação ritualística)",
+    "prereq": "Habilidade Ser Perfurado e NEX 70%",
+    "custo": "Exige a execução diária e extrema da escarificação ritualística",
     "alcance": "Pessoal",
-    "efeito": "Os símbolos precisam ir ainda mais fundo. A entidade agora não só escuta suas súplicas, mas vive dentro de você, respira através de seu corpo e o conhece melhor do que a sua própria mente. Essa simbiose absoluta faz com que a sua Presença seja reduzida permanentemente em 1. Agora, ao realizar a escarificação diária, você recupera 1d8 pontos de Sanidade (SAN) e, até o fim da cena ou do dia, também recebe os efeitos passivos e ativos descritos a seguir, conforme o seu elemento escolhido: SANGUE: A porta está pronta. Você rompe músculos anormalmente robustos e expostos para marcar os rituais na própria carne, transformando a dor excruciante em um banquete para o Sangue. Quando conjura um ritual de Sangue, você pode gastar uma ação de movimento e 2d8+2 PV para servir esse sangue a um aliado adjacente; se o alvo aceitá-lo e ingeri-lo como reação, ele recebe etapas bônus em testes baseados em Agilidade, Força e Vigor até o fim da cena. Além disso, a DT dos seus rituais de Sangue marcados na pele aumenta em +2. MORTE: A porta está pronta. Galhos e ossos atravessam sua pele por dentro, vazando lodo e formando espirais e símbolos invertidos que o tornam um com a Morte. Você aprende o ritual Cicatrização (se já o conhece, o custo para conjurá-lo diminui em -1 ponto de Sanidade, cumulativo). Quando conjura um ritual de Morte diferente de Cicatrização, você pode conjurar Cicatrização como uma ação de movimento. Além disso, a DT dos seus rituais de Morte marcados na pele aumenta em +2. CONHECIMENTO: A porta está pronta. Você substitui a tinta por ouro líquido solidificado, encontrando o Conhecimento que detém todas as respostas. Quando conjura um ritual de Conhecimento, você pode gastar uma ação de movimento e 2 pontos de Sanidade para obter revelações sobre o alvo (o Mestre deve responder a 5 perguntas sobre ficha, história ou personalidade com 'sim' ou 'não'). Se você mesmo for o alvo, ganha a capacidade de ver coisas incorpóreas, invisíveis ou ocultas pelo paranormal até o fim da cena. Além disso, a DT dos seus rituais de Conhecimento marcados na pele aumenta em +2. ENERGIA: A porta está pronta. Sua pele torna-se matéria caótica e instável; linhas se movem em faíscas e descargas contínuas fazem seus músculos reagirem antes da mente. Quando conjura um ritual de Energia, você pode gastar uma ação de movimento e 3 pontos de Sanidade para se teletransportar a 3m de distância e receber um bônus na Defesa igual ao número de pontos de Sanidade gastos no ritual (com duração de 1 rodada). Além disso, a DT dos seus rituais de Energia marcados na pele aumenta em +2."
+    "efeito": "Os símbolos precisam ir ainda mais fundo. A entidade agora não só escuta suas súplicas, mas vive dentro de você, respira através de seu corpo e o conhece melhor do que a sua própria mente. Essa simbiose absoluta faz com que a sua Presença seja reduzida permanentemente em 1.\nAgora, ao realizar a escarificação diária, você recupera 1d8 pontos de Sanidade (SAN) e, até o fim da cena ou do dia, também recebe os efeitos passivos e ativos descritos a seguir, conforme o seu elemento escolhido:\n🩸 SANGUE: A porta está pronta. Você rompe músculos anormalmente robustos e expostos para marcar os rituais na própria carne, transformando a dor excruciante em um banquete para o Sangue. Quando conjura um ritual de Sangue, você pode gastar uma ação de movimento e 2d8+2 PV para servir esse sangue a um aliado adjacente; se o alvo aceitá-lo e ingeri-lo como reação, ele recebe 1 etapa bônus em testes baseados em Agilidade, Força e Vigor até o fim da cena. Além disso, a DT dos seus rituais de Sangue marcados na pele aumenta em +2.\n💀 MORTE: A porta está pronta. Galhos e ossos atravessam sua pele por dentro, vazando lodo e formando espirais e símbolos invertidos que o tornam um com a Morte. Você aprende o ritual Cicatrização (se já o conhece, o custo para conjurá-lo diminui em –1 ponto de Sanidade, cumulativo). Quando conjura um ritual de Morte diferente de Cicatrização, você pode conjurar Cicatrização como uma ação de movimento. Além disso, a DT dos seus rituais de Morte marcados na pele aumenta em +2.\n👁 CONHECIMENTO: A porta está pronta. Você substitui a tinta por ouro líquido solidificado, encontrando o Conhecimento que detém todas as respostas. Quando conjura um ritual de Conhecimento, você pode gastar uma ação de movimento e 2 pontos de Sanidade para obter revelações sobre o alvo (o Mestre deve responder a 5 perguntas sobre ficha, história ou personalidade com \"sim\" ou \"não\"). Se você mesmo for o alvo, ganha a capacidade de ver coisas incorpóreas, invisíveis ou ocultas pelo paranormal até o fim da cena. Além disso, a DT dos seus rituais de Conhecimento marcados na pele aumenta em +2.\n⚡ ENERGIA: A porta está pronta. Sua pele torna-se matéria caótica e instável; linhas se movem em faíscas e descargas contínuas fazem seus músculos reagirem antes da mente. Quando conjura um ritual de Energia, você pode gastar uma ação de movimento e 2 pontos de Sanidade para se teletransportar a 3m de distância e receber um bônus na Defesa igual ao número de pontos de Sanidade gastos no ritual (com duração de 1 rodada). Além disso, a DT dos seus rituais de Energia marcados na pele aumenta em +2."
   },
   {
     "nome": "Máquina de Matar",
     "classificacao": "Tier IV",
-    "prereq": "Agilidade 4 ou Força 4",
-    "custo": "1 SAN por efeito",
+    "prereq": "Técnica Sublime",
+    "custo": "3 SAN por efeito",
     "alcance": "Conforme a arma",
-    "efeito": "Adiciona as seguintes opções à sua Técnica Secreta (podendo combiná-las gastando +1 SAN por efeito adicional): Perfurante: O ataque ignora até 5 pontos de Resistência a Dano (RD) do alvo. Certeiro: O ataque reduz em -5 a Defesa do alvo contra este golpe, ignorando esquivas ou proteções ágeis."
+    "efeito": "Adiciona as seguintes opções à sua Técnica Secreta (podendo combiná-las gastando +3 SAN por efeito adicional):\nAcerto Superior: Os dados de ataque sobem um passo (máximo de d12).\nDano Superior: Os dados de dano sobe um passo."
   },
   {
     "nome": "Sempre Alerta",
     "classificacao": "Tier IV",
-    "prereq": "Agilidade 4",
+    "prereq": "Surto de Adrenalina",
     "custo": "Nenhum",
     "alcance": "Pessoal",
     "efeito": "Em cada rodada de combate, você recebe 1 Ação Padrão adicional em seu turno."
@@ -1978,42 +1978,42 @@
   {
     "nome": "Ser Aterrorizante",
     "classificacao": "Tier IV",
-    "prereq": "Habilidade Ser Assustador (mesmo elemento escolhido) e NEX 90% (o ápice da simbiose e corrupção pela Entidade)",
-    "custo": "Nenhum (A execução da etapa ritualística diária torna-se permanente em seus efeitos, mas você ainda deve realizá-la para evitar as condições de fome e sede)",
+    "prereq": "Habilidade Ser Assustador e NEX 90%.",
+    "custo": "A execução da etapa ritualística diária torna-se permanente em seus efeitos, mas você ainda deve realizá-la para evitar as condições de fome e sede",
     "alcance": "Pessoal",
-    "efeito": "Você foi transformado no habitat perfeito e absoluto para a entidade que reside no interior de seu corpo e mente. Os benefícios de RD e mutações concedidos por sua etapa ritualística tornam-se permanentes (eliminando a necessidade de refazer o ritual para manter os bônus passivos, embora ele ainda seja exigido diariamente para afastar a fome e a sede paranormais), e você passa a ser classificado mecanicamente como uma criatura paranormal para efeitos de habilidades, alvos de rituais e interações com itens. Além disso, a Resistência a Dano (RD) concedida por esta trilha salta para 20, e você recebe os efeitos adicionais definitivos associados ao seu elemento: SANGUE: Você se move como uma entidade bestial; não resta empatia ou sensibilidade, apenas o instinto puro e a fome voraz. O seu Intelecto diminui permanentemente em -1, enquanto a sua Força aumenta permanentemente em +1. Sempre que causa dano com a sua mordida em um ser, você recupera 5 PV instantaneamente (valor que também é multiplicado em caso de acerto crítico). Além disso, você aprende o ritual Forma Monstruosa. No entanto, o seu desejo primordial de consumir toma o controle: sempre que sofre dano, você deve fazer um teste de Vontade (DT 10+o dano sofrido). Se falhar e não estiver sob o efeito de Forma Monstruosa, a sua próxima ação padrão deve ser obrigatoriamente conjurar esse ritual (caso não possua os recursos, você perde a ação em um frenesi irracional). MORTE: Você está morto, mas a Entidade o força a continuar existindo em um estado de caducidade perpétua. Seus órgãos foram consumidos pelo Lodo e você atingiu a imortalidade. A sua Presença diminui permanentemente em -1, enquanto o seu Vigor aumenta permanentemente em +1. Você recebe imunidade total a dano de Morte e se torna imortal (se morrer, o seu corpo é restaurado pelo Lodo e você retorna à vida no dia seguinte). Contudo, há uma falha na estagnação: se você for reduzido a 0 PV por dano de fogo ou Energia, o seu Lodo é completamente desintegrado e você morre de vez, sem retorno. Por fim, você aprende o ritual Fim Inevitável. CONHECIMENTO: Sua boca desapareceu após você costurá-la com fios dourados, pois ninguém mais é considerado digno do seu ensinamento. Seus olhos aumentaram e aprofundaram-se com escleras negras, seus membros alongaram-se e afinaram, e suas tatuagens converteram-se em sigilos vivos do Outro Lado. Atrás de uma porta dourada em sua mente reside a verdade que você deve esquecer; você consegue enxergá-la, mas sabe que abri-la custará tudo o que é. Sua Força diminui permanentemente em -1 e seu Intelecto aumenta permanentemente em +1. Além disso, você recebe o sentido de Percepção às Cegas e aprende um ritual de Conhecimento de 4º círculo à sua escolha. Entretanto, a carga cósmica é brutal: sempre que conjura esse ritual, você perde a memória de tudo o que vivenciou desde o início da cena. ENERGIA: Tudo faz parte de você e você é tudo. Você se tornou uma metamorfose ambulante, assumindo uma forma plasmática indescritível que não é sólida, líquida ou gasosa. Seu corpo flutua alguns centímetros acima do chão e torna-se incapaz de segurar objetos convencionais, pois tudo o que você toca funde-se transitoriamente ao seu ser enquanto há contato; seus traços físicos mudam sem parar e você perde uma aparência definitiva. O Caos substitui a lógica: sua Força diminui permanentemente em -1 e sua Agilidade aumenta permanentemente em +1. Você passa a pairar a 1,5m do chão com deslocamento de 12m (ignorando terreno difícil e ficando imune a dano por queda), pode espremer-se por qualquer espaço onde uma criatura Minúscula passaria, e ganha imunidade a condições de paralisia física (como ser agarrado ou enredado). Por fim, você aprende o ritual Deflagração de Energia. Contudo, as amarras da matéria se rompem: você não pode mais se beneficiar de itens vestidos e, por não possuir um corpo físico coeso, só consegue manipular objetos utilizando a força da mente (limitado a um objeto por vez, equivalente ao que manipularia com as duas mãos)."
+    "efeito": "Você foi transformado no habitat perfeito e absoluto para a entidade que reside no interior de seu corpo e mente. Os benefícios de RD e mutações concedidos por sua etapa ritualística tornam-se permanentes (eliminando a necessidade de refazer o ritual para manter os bônus passivos, embora ele ainda seja exigido diariamente para afastar a fome e a sede paranormais), e você passa a ser classificado mecanicamente como uma criatura paranormal para efeitos de habilidades, alvos de rituais e interações com itens. Além disso, a Resistência a Dano (RD) concedida por esta trilha salta para 20, e você recebe os efeitos adicionais definitivos associados ao seu elemento, descritos a seguir:\nSANGUE: Você se move como uma entidade bestial; não resta empatia ou sensibilidade, apenas o instinto puro e a fome voraz. O seu Intelecto diminui permanentemente em -1, enquanto a sua Força aumenta permanentemente em +1. Sempre que causa dano com a sua mordida em um ser, você recupera 5 PV instantaneamente (valor que também é multiplicado em caso de acerto crítico). Além disso, você aprende o ritual Forma Monstruosa. No entanto, o seu desejo primordial de consumir toma o controle: sempre que sofre dano, você deve fazer um teste de Vontade (DT 10 + o dano sofrido). Se falhar e não estiver sob o efeito de Forma Monstruosa, a sua próxima ação padrão deve ser obrigatoriamente conjurar esse ritual (caso não possua os recursos, você perde a ação em um frenesi irracional).\nMORTE: Você está morto, mas a Entidade o força a continuar existindo em um estado de caducidade perpétua. Seus órgãos foram consumidos pelo Lodo e você atingiu a imortalidade. A sua Presença diminui permanentemente em -1, enquanto o seu Vigor aumenta permanentemente em +1. Você recebe imunidade total a dano de Morte e se torna imortal (se morrer, o seu corpo é restaurado pelo Lodo e você retorna à vida no dia seguinte). Contudo, há uma falha na estagnação: se você for reduzido a 0 PV por dano de fogo ou Energia, o seu Lodo é completamente desintegrado e você morre de vez, sem retorno. Por fim, você aprende o ritual Fim Inevitável.\nCONHECIMENTO: Sua boca desapareceu após você costurá-la com fios dourados, pois ninguém mais é considerado digno do seu ensinamento. Seus olhos aumentaram e aprofundaram-se com escleras negras, seus membros alongaram-se e afinaram, e suas tatuagens converteram-se em sigilos vivos do Outro Lado. Atrás de uma porta dourada em sua mente reside a verdade que você deve esquecer; você consegue enxergá-la, mas sabe que abri-la custará tudo o que é. Sua Força diminui permanentemente em -1 e seu Intelecto aumenta permanentemente em +1. Além disso, você recebe o sentido de Percepção às Cegas e aprende um ritual de Conhecimento de 4º círculo à sua escolha. Entretanto, a carga cósmica é brutal: sempre que conjura esse ritual, você perde a memória de tudo o que vivenciou desde o início da cena.\nENERGIA: Tudo faz parte de você e você é tudo. Você se tornou uma metamorfose ambulante, assumindo uma forma plasmática indescritível que não é sólida, líquida ou gasosa. Seu corpo flutua alguns centímetros acima do chão e torna-se incapaz de segurar objetos convencionais, pois tudo o que você toca funde-se transitoriamente ao seu ser enquanto há contato; seus traços físicos mudam sem parar e você perde uma aparência definitiva. O Caos substitui a lógica: sua Força diminui permanentemente em -1 e sua Agilidade aumenta permanentemente em +1. Você passa a pairar a 1,5m do chão com deslocamento de 12m (ignorando terreno difícil e ficando imune a dano por queda), pode espremer-se por qualquer espaço onde uma criatura Minúscula passaria, e ganha imunidade a condições de paralisia física (como ser agarrado ou enredado). Por fim, você aprende o ritual Deflagração de Energia. Contudo, as amarras da matéria se rompem: você não pode mais se beneficiar de itens vestidos e, por não possuir um corpo físico coeso, só consegue manipular objetos utilizando a força da mente (limitado a um objeto por vez, equivalente ao que manipularia com as duas mãos)."
   },
   {
     "nome": "Ser Apavorante",
     "classificacao": "Tier IV",
-    "prereq": "Habilidade Ser Expurgado (mesmo elemento escolhido) e NEX 99% (o limite absoluto da mutação e corrupção física/mental)",
-    "custo": "Nenhum (Exige a execução diária e definitiva do experimento com o próprio corpo)",
+    "prereq": "Habilidade Ser Expurgado e NEX 90%.",
+    "custo": "Exige a execução diária e definitiva do experimento com o próprio corpo",
     "alcance": "Pessoal",
-    "efeito": "Suas experimentações alcançaram o limiar absoluto entre a humanidade e a monstruosidade, transformando seu corpo no receptáculo perfeito e definitivo para a entidade preenchê-lo. Essa degradação extrema faz com que a sua Presença seja reduzida permanentemente em mais 1, e a penalidade nas perícias sociais salta de -5 para -10 dados de desvantagem em Diplomacia, Enganação e Intuição. Agora, ao fazer o experimento diário, você recupera 4d8+4 PV e, até o fim do dia, recebe os efeitos aprimorados e definitivos descritos a seguir, conforme o seu elemento escolhido: SANGUE: O seu corpo já não é mais seu; você é uma massa bestial impregnada pelo fluxo do Outro Lado, feita de partes desproporcionais costuradas e moldadas à força, onde consumir e crescer são as únicas pulsões restantes. Os bônus anteriores de Ser Experimentado evoluem: você passa a ser considerado de tamanho Enorme (+5 em manobras de combate e -5 dados de desvantagem em Furtividade), soma sua Força em testes baseados nela, recebe +1 ponto permanente em Força e aprende o ritual Vínculo de Sangue. MORTE: Tudo o que restou é o tempo, distorcido em um fluxo infinito onde segundos, séculos e milênios fundem-se em um só tique-taque, deixando um rastro de lodo cadavérico por onde passa. Os bônus anteriores de Ser Experimentado evoluem: você recebe 4d6 PV temporários, ganha duas ações padrão adicionais por cena, soma seu Vigor em testes baseados nele, recebe +1 ponto permanente em Vigor e aprende o ritual Distorção Temporal. CONHECIMENTO: Sua mente carrega o peso de todas as descobertas e decifrações do Outro Lado, com a mão já empurrando a porta para o segredo final. Os bônus anteriores de Ser Experimentado evoluem: escolha três perícias, nas quais você passa a ser considerado expert (dobrando o bônus de treinamento), soma seu Intelecto em testes baseados nele, recebe +1 ponto permanente em Intelecto e aprende o ritual Controle Mental. ENERGIA: Você é o experimento que falhou catastroficamente de propósito, uma massa caótica de partículas fundamentais que se desmaterializam e se remontam constantemente no espaço. Os bônus anteriores de Ser Experimentado evoluem: você pode, três vezes por rodada, sacar um item como ação livre (cumulativo com bandoleiras), seus deslocamentos aumentam em 12m, você soma sua Agilidade em testes baseados nela, recebe +1 ponto permanente em Agilidade e aprende o ritual Teletransporte."
+    "efeito": "Suas experimentações alcançaram o limiar absoluto entre a humanidade e a monstruosidade, transformando seu corpo no receptáculo perfeito e definitivo para a entidade preenchê-lo. Essa degradação extrema faz com que a sua Presença seja reduzida permanentemente em mais 1, e a penalidade nas perícias sociais salta de -5 para -10 dados de desvantagem em Diplomacia, Enganação e Intuição. Agora, ao fazer o experimento diário, você recupera 4d8+4 PV e, até o fim do dia, recebe os efeitos aprimorados e definitivos descritos a seguir, conforme o seu elemento escolhido:\nSANGUE: O seu corpo já não é mais seu; você é uma massa bestial impregnada pelo fluxo do Outro Lado, feita de partes desproporcionais costuradas e moldadas à força, onde consumir e crescer são as únicas pulsões restantes. Os bônus anteriores de Ser Experimentado evoluem: você passa a ser considerado de tamanho Enorme (+5 em manobras de combate e -5 dados de desvantagem em Furtividade), soma sua Força em testes baseados nela, recebe +1 ponto permanente em Força e aprende o ritual Vínculo de Sangue.\nMORTE: Tudo o que restou é o tempo, distorcido em um fluxo infinito onde segundos, séculos e milênios fundem-se em um só tique-taque, deixando um rastro de lodo cadavérico por onde passa. Os bônus anteriores de Ser Experimentado evoluem: você recebe 4d6 PV temporários, ganha duas ações padrão adicionais por cena, soma seu Vigor em testes baseados nele, recebe +1 ponto permanente em Vigor e aprende o ritual Distorção Temporal.\nCONHECIMENTO: Sua mente carrega o peso de todas as descobertas e decifrações do Outro Lado, com a mão já empurrando a porta para o segredo final. Os bônus anteriores de Ser Experimentado evoluem: escolha três perícias, nas quais você passa a ser considerado expert (dobrando o bônus de treinamento), soma seu Intelecto em testes baseados nele, recebe +1 ponto permanente em Intelecto e aprende o ritual Controle Mental.\nENERGIA: Você é o experimento que falhou catastroficamente de propósito, uma massa caótica de partículas fundamentais que se desmaterializam e se remontam constantemente no espaço. Os bônus anteriores de Ser Experimentado evoluem: você pode, três vezes por rodada, sacar um item como ação livre (cumulativo com bandoleiras), seus deslocamentos aumentam em 12m, você soma sua Agilidade em testes baseados nela, recebe +1 ponto permanente em Agilidade e aprende o ritual Teletransporte."
   },
   {
     "nome": "Maldição Suprema",
     "classificacao": "Tier IV",
-    "prereq": "Intelecto 4, Ocultismo, Reproduzir Maldição",
+    "prereq": "Reproduzir Maldição",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Seu domínio sobre a trama do Paranormal é tão profundo que você consegue vincular maldições adicionais sem que o acúmulo de energias arcanas no objeto dificulte o processo. Sintonia Absoluta: Ao utilizar a habilidade Reproduzir Maldição, a DT do teste de Ocultismo torna-se fixa em 15, ignorando a penalidade de +5 para cada maldição já presente no item alvo."
+    "efeito": "Seu domínio sobre a trama do Paranormal é tão profundo que você consegue vincular maldições adicionais sem que o acúmulo de energias arcanas no objeto dificulte o processo.\nSintonia Absoluta: Ao utilizar a habilidade Reproduzir Maldição, a DT do teste de Ocultismo torna-se fixa em 15, ignorando a penalidade de +5 para cada maldição já presente no item alvo."
   },
   {
     "nome": "Selo Supremo",
     "classificacao": "Tier IV",
-    "prereq": "Intelecto 4, Ocultismo, Decifrar à Distância",
+    "prereq": "Decifrar à Distância",
     "custo": "Passivo",
     "alcance": "Pessoal",
-    "efeito": "Sua maestria no desenho e encantamento de marcas arcanas atinge o ápice, transformando seus selos em artefatos de poder absoluto e execução perfeita. Uso Perfeito: Qualquer pessoa que ative um Selo Paranormal criado por você ignora completamente a necessidade de realizar testes de Ocultismo. Empoderamento Arcano: Os rituais gravados nos seus selos recebem os seguintes aprimoramentos automáticos: Resistência Aprimorada: A DT dos rituais contidos nos selos aumenta em +2. Potência Ampliada: Se o ritual causar dano ou cura, adicione +3 dados do mesmo tipo à rolagem. Forma Aprimorada Gratuita: O usuário pode ativar a versão aprimorada (discente ou verdadeira) do ritual contido no selo sem pagar o custo adicional em SAN."
+    "efeito": "Sua maestria no desenho e encantamento de marcas arcanas atinge o ápice, transformando seus selos em artefatos de poder absoluto e execução perfeita.\nUso Perfeito: Qualquer pessoa que ative um Selo Paranormal criado por você ignora completamente a necessidade de realizar testes de Ocultismo.\nEmpoderamento Arcano: Os rituais gravados nos seus selos recebem os seguintes aprimoramentos automáticos:\nResistência Aprimorada: A DT dos rituais contidos nos selos aumenta em +2.\nPotência Ampliada: Se o ritual causar dano ou cura, adicione +3 dados do mesmo tipo à rolagem.\nForma Aprimorada Gratuita: O usuário pode ativar a versão aprimorada (discente ou verdadeira) do ritual contido no selo sem pagar o custo adicional em SAN."
   },
   {
     "nome": "Ser Mutilado",
     "classificacao": "Tier IV",
-    "prereq": "Habilidade Ser Rasgado (mesmo elemento escolhido) e NEX 99% (o ápice absoluto da simbiose e abertura da porta para a Entidade)",
-    "custo": "Nenhum (Exige a execução diária e definitiva da escarificação ritualística)",
+    "prereq": "Habilidade Ser Rasgado e NEX 90%.",
+    "custo": "Exige a execução diária e definitiva da escarificação ritualística",
     "alcance": "Pessoal",
-    "efeito": "As escarificações são tão profundas que os rituais marcados dispensam qualquer comunicação para serem conjurados, entrando em um estado de efeito frequente que só terminará com a morte de seu portador. Essa deformação extrema faz com que a sua Presença seja reduzida permanentemente em mais 1, e a penalidade nas perícias sociais de Diplomacia, Enganação e Intuição salta de -5 para -10 dados de desvantagem. Agora, ao realizar a escarificação diária, você recupera 1d12 pontos de Sanidade (SAN) e, até o fim do dia, também recebe os efeitos passivos e definitivos descritos a seguir, conforme o seu elemento escolhido: CONHECIMENTO: A Verdade está marcada em seu corpo, esperando para ser lembrada; você foi aplicado aos Sigilos de Eloquência e tornou-se exatamente o que buscava, com a porta aberta e a conexão quase absoluta. Você recebe +1 ponto permanente em Intelecto, pode conjurar rituais de Conhecimento marcados na pele sem a necessidade de fala, gestos e componentes, e aprende um ritual de Conhecimento de 4º círculo à sua escolha. ENERGIA: Seu corpo vibra em cores e símbolos que se alternam rapidamente ao som de um ruído caótico que só você escuta, conectados simultaneamente. A porta está aberta e a conexão é quase absoluta. Você recebe +1 ponto permanente em Agilidade, pode conjurar rituais de Energia marcados na pele sem a necessidade de fala, gestos e componentes, e aprende um ritual de Energia de 4º círculo à sua escolha. SANGUE: Todos os sacrifícios foram feitos e você se tornou o próprio sacrifício, deleitando-se nos frutos de todas as suas dores após provar sua resiliência à Entidade. A porta está aberta e a conexão é quase absoluta. Você recebe +1 ponto permanente em Força, pode conjurar rituais de Sangue marcados na pele sem a necessidade de fala, gestos e componentes, e aprende um ritual de Sangue de 4º círculo à sua escolha. MORTE: A casca decrépita que um day chamou de corpo contém a infinitude de momentos em que você pôde parar mas não o fez, tornando-se a personificação do fim e da destruição inevitável. A porta está aberta e a conexão é quase absoluta. Você recebe +1 ponto permanente em Vigor, pode conjurar rituais de Morte marcados na pele sem a necessidade de fala, gestos e componentes, e aprende um ritual de Morte de 4º círculo à sua escolha."
+    "efeito": "As escarificações são tão profundas que os rituais marcados dispensam qualquer comunicação para serem conjurados, entrando em um estado de efeito frequente que só terminará com a morte de seu portador. Essa deformação extrema faz com que a sua Presença seja reduzida permanentemente em mais 1, e a penalidade nas perícias sociais de Diplomacia, Enganação e Intuição salta de -5 para -10 dados de desvantagem. Agora, ao realizar a escarificação diária, você recupera 1d12 pontos de Sanidade (SAN) e, até o fim do dia, também recebe os efeitos passivos e definitivos descritos a seguir, conforme o seu elemento escolhido:\nCONHECIMENTO: A Verdade está marcada em seu corpo, esperando para ser lembrada; você foi aplicado aos Sigilos de Eloquência e tornou-se exatamente o que buscava, com a porta aberta e a conexão quase absoluta. Você recebe +1 ponto permanente em Intelecto, pode conjurar rituais de Conhecimento marcados na pele sem a necessidade de fala, gestos e componentes, e aprende um ritual de Conhecimento de 4º círculo à sua escolha.\nENERGIA: Seu corpo vibra em cores e símbolos que se alternam rapidamente ao som de um ruído caótico que só você escuta, conectados simultaneamente. A porta está aberta e a conexão é quase absoluta. Você recebe +1 ponto permanente em Agilidade, pode conjurar rituais de Energia marcados na pele sem a necessidade de fala, gestos e componentes, e aprende um ritual de Energia de 4º círculo à sua escolha.\nSANGUE: Todos os sacrifícios foram feitos e você se tornou o próprio sacrifício, deleitando-se nos frutos de todas as suas dores após provar sua resiliência à Entidade. A porta está aberta e a conexão é quase absoluta. Você recebe +1 ponto permanente em Força, pode conjurar rituais de Sangue marcados na pele sem a necessidade de fala, gestos e componentes, e aprende um ritual de Sangue de 4º círculo à sua escolha.\nMORTE: A casca decrépita que um dia chamou de corpo contém a infinitude de momentos em que você pôde parar mas não o fez, tornando-se a personificação do fim e da destruição inevitável. A porta está aberta e a conexão é quase absoluta. Você recebe +1 ponto permanente em Vigor, pode conjurar rituais de Morte marcados na pele sem a necessidade de fala, gestos e componentes, e aprende um ritual de Morte de 4º círculo à sua escolha."
   },
   {
     "nome": "Técnica Letal",
@@ -2163,9 +2163,9 @@
     "nome": "Acelerar Ritual",
     "classificacao": "Tier III",
     "prereq": "Intelecto 4, Expert em Ocultismo",
-    "custo": "2 SAN",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Sua velocidade e precisão ao traçar sigilos e manipular insumos reduzem drasticamente o tempo necessário para manifestar o paranormal. Aceleração Mística: Quando você pagar +2 de SAN para acelerar o tempo de um ritual, você acelera 2 turnos ao invés de 1."
+    "efeito": "Sua velocidade e precisão ao traçar sigilos e manipular insumos reduzem drasticamente o tempo necessário para manifestar o paranormal.\nAceleração Mística: Quando você pagar +2 de SAN para acelerar o tempo de um ritual, você acelera 2 turnos ao invés de 1."
   },
   {
     "nome": "Grimório Ritualístico",
@@ -2178,153 +2178,153 @@
   {
     "nome": "Força Opressora",
     "classificacao": "Tier III",
-    "prereq": "Força 3, Veterano em Luta",
-    "custo": "1 SAN (Manobra) + 1 SAN opcional (Ataque Extra)",
+    "prereq": "Força 4, Expert em Luta",
+    "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "MANOBRA DEVASTADORA: Ao acertar o ataque, você pode gastar 1 SAN para realizar imediatamente qualquer manobra de combate (Derrubar, Empurrar, Desarmar, Agarrar) contra o mesmo alvo como Ação Livre. INÉRCIA DO IMPACTO: Você recebe +2 no teste da manobra para cada 5 pontos de dano causados pelo ataque inicial. PRESSIONAR O CAÍDO: Se a manobra escolhida for Derrubar e você vencer o teste oposto, pode gastar +1 SAN adicional para realizar 1 ataque corpo a corpo adicional contra o alvo derrubado."
+    "efeito": "Manobra Devastadora: Ao acertar o ataque, você pode gastar 1 SAN para realizar imediatamente qualquer manobra de combate (Derrubar, Empurrar, Desarmar, Agarrar) contra o mesmo alvo como Ação Livre.\nInércia do Impacto: Você recebe +2 no teste da manobra para cada 5 pontos de dano causados pelo ataque inicial.\nPressionar o Caído: Se a manobra escolhida for Derrubar e você vencer o teste oposto, pode gastar +1 SAN adicional para realizar 1 ataque corpo a corpo adicional contra o alvo derrubado."
   },
   {
     "nome": "Fuga Obstinada",
     "classificacao": "Tier III",
-    "prereq": "Agilidade 3, Veterano em Acrobacia",
-    "custo": "Variável",
+    "prereq": "Agilidade 4, Expert em Acrobacia",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Sua capacidade de leitura de terreno e controle de ritmo permite que você cruze o campo de batalha com fluidez absoluta, tornando quase impossível encurralá-lo. MOBILIDADE FLUIDA: Você ignora Terreno Difícil, não provoca ataques de oportunidade ao se mover e seu deslocamento base aumenta em +3m. SUPERAR RESTRIÇÕES: Gastando 1 SAN como Ação Livre no seu turno, você rompe e se liberta instantaneamente de condições de restrição física de movimento (como agarro, enredamento ou lentidão)."
+    "efeito": "Sua capacidade de leitura de terreno e controle de ritmo permite que você cruze o campo de batalha com fluidez absoluta, tornando quase impossível encurralá-lo.\nMobilidade Fluida: Você ignora Terreno Difícil, não provoca ataques de oportunidade ao se mover e seu deslocamento base aumenta em +3m.\nSuperar Restrições: Gastando 1 SAN como Ação Livre no seu turno, você rompe e se liberta instantaneamente de condições de restrição física de movimento (como agarro, enredamento ou lentidão)."
   },
   {
     "nome": "Inabalável",
     "classificacao": "Tier III",
-    "prereq": "Presença 3, Veterano em Vontade",
+    "prereq": "Presença 4, Expert em Vontade",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Sua mente tornou-se uma fortaleza inexpugnável diante dos horrores da Entidade e das manifestações do Outro Lado. FORTALEZA MENTAL: Você recebe 3 de Resistência a Dano (RD) contra dano mental e de origem paranormal. MENTE INABALÁVEL: Quando for alvo de um ritual ou efeito paranormal que permita um teste de Vontade para reduzir o dano à metade, você não sofre dano algum se passar no teste de resistência."
+    "efeito": "Sua mente tornou-se uma fortaleza inexpugnável diante dos horrores da Entidade e das manifestações do Outro Lado.\nFortaleza Mental: Você recebe 5 de Resistência a Dano (RD) contra dano mental e de origem paranormal.\nMente Inabalável: Quando for alvo de um ritual ou efeito paranormal que permita um teste de Vontade para reduzir o dano à metade, você não sofre dano algum se passar no teste de resistência."
   },
   {
     "nome": "Resgatar da Morte",
     "classificacao": "Tier III",
-    "prereq": "Intelecto 3, Veterano em Medicina",
-    "custo": "1 SAN",
+    "prereq": "Intelecto 4, Expert em Medicina",
+    "custo": "2 SAN",
     "alcance": "Toque",
-    "efeito": "Sob o seu comando, ninguém morre se você puder alcançar o corpo a tempo. Sua velocidade de reação e frieza cirúrgica em situações limite impedem o inevitável. INTERVENÇÃO CRÍTICA: Ao realizar um teste de Medicina para prestar Primeiros Socorros (estabilizar um aliado morrendo ou estancar uma hemorragia grave), você pode gastar 1 SAN para obter Sucesso Automático no teste, garantindo a estabilização imediata do alvo sem rolar dados. RESTRIÇÃO: Você só pode utilizar esta habilidade uma vez por cena no mesmo ser."
+    "efeito": "Sob o seu comando, ninguém morre se você puder alcançar o corpo a tempo. Sua velocidade de reação e frieza cirúrgica em situações limite impedem o inevitável.\nIntervenção Crítica: Ao realizar um teste de Medicina para prestar Primeiros Socorros, você pode gastar 2 SAN para obter Sucesso Automático no teste, garantindo a estabilização imediata do alvo sem rolar dados.\nRestrição: Você só pode utilizar esta habilidade uma vez por cena no mesmo ser."
   },
   {
     "nome": "Assassinato Furtivo",
     "classificacao": "Tier III",
-    "prereq": "Agilidade 3, Veterano em Furtividade, Ataque Furtivo",
+    "prereq": "Agilidade 4, Expert em Furtividade, Ataque Furtivo",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você possui conhecimento anatômico para atingir pontos vitais com precisão cirúrgica e mortalidade ampliada. PRECISÃO AMPLIADA: O dano bônus do seu Ataque Furtivo aumenta para +2d6, +4d6, +6d6, +8d6, respectivamente e a categoria do dado de dano da sua arma é elevada em um passo (ex: d6 passa a d8, d8 passa a d10)."
+    "efeito": "Você possui conhecimento anatômico para atingir pontos vitais com precisão cirúrgica e mortalidade ampliada.\nPrecisão Ampliada: O dano bônus do seu Ataque Furtivo aumenta para +2d6, +4d6, +6d6, +8d6, respectivamente e a categoria do dado de dano da sua arma é elevada em um passo (ex: d6 passa a d8, d8 passa a d10)."
   },
   {
     "nome": "O Sorriso",
     "classificacao": "Tier III",
-    "prereq": "Presença 3, Veterano em Diplomacia ou Enganação",
-    "custo": "Variável",
+    "prereq": "Presença 4, Expert em Diplomacia ou Enganação",
+    "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "MÁSCARA INABALÁVEL: Você recebe +2 e Vantagem em todos os testes de Diplomacia e Enganação. Além disso, sua compostura é tão absoluta que você recebe +2 em testes de Vontade para resistir a efeitos de medo, insanidade e manipulação mental. DESARMAR HOSTILIDADE (REAÇÃO): Quando um inimigo visível declarar um ataque ou habilidade hostil contra você ou um aliado em alcance curto, você pode usar uma fala provocativa, um gesto frio ou um sorriso desarmante para congelar a ação. Faça um teste de Diplomacia ou Enganação contra a Vontade do oponente. Se vencer, a ação do inimigo é cancelada e desperdiçada, efeito de medo. COMPOSTURA CONTAGIOSA (AÇÃO LIVRE, 1X POR CENA): Você projeta uma aura de controle e serenidade inabalável. Ao ativar este efeito, você e todos os aliados em alcance curto recuperam 2 SAN e encerram imediatamente qualquer condição mental negativa, menos enlouquecendo."
+    "efeito": "Máscara Inabalável: Você recebe 2 Vantagens em todos os testes de Diplomacia e Enganação. Além disso, sua compostura é tão absoluta que você recebe 2 Vantagens em testes de Vontade para resistir a efeitos de medo, insanidade e manipulação mental.\nDesarmar Hostilidade: Quando um inimigo visível declarar um ataque ou habilidade hostil contra você ou um aliado em alcance curto, você pode usar uma fala provocativa, um gesto frio ou um sorriso desarmante para congelar a ação. Faça um teste de Diplomacia ou Enganação contra a Vontade do oponente. Se vencer, a ação do inimigo é cancelada e desperdiçada, efeito de medo."
   },
   {
     "nome": "Estudar a Presa",
     "classificacao": "Tier III",
-    "prereq": "Intelecto 3, Veterano em Luta ou Sobrevivência",
-    "custo": "1 SAN",
+    "prereq": "Intelecto 4, Expert em Luta ou Sobrevivência",
+    "custo": "2 SAN",
     "alcance": "Pessoal",
-    "efeito": "Ao gastar 1 SAN e 1 Ação de Movimento observando um inimigo em alcance médio, você analisa as brechas na postura dele e o marca como sua Presa até o final da cena (apenas uma Presa por vez). Benefícios contra a Presa: ATAQUE FOCADO: Você recebe Vantagem nos testes de ataque e +4 no dano contra a Presa. PERFURAR DEFESAS: Seus ataques contra a Presa ignoram até 5 pontos de RD (Resistência a Dano) do alvo. ANTECIPAÇÃO DEFENSIVA: Você recebe +2 na Defesa e em testes de resistência contra ataques e habilidades originados diretamente da Presa. CICLO DA CAÇA: Quando a Presa for reduzida a 0 PV, você recupera 1 SAN e pode transferir a marca para um novo alvo visível como Ação Livre, sem gastar SAN adicional."
+    "efeito": "Ao gastar 2 SAN e 1 Ação de Movimento observando um inimigo em alcance médio, você analisa as brechas na postura dele e o marca como sua Presa até o final da cena (apenas uma Presa por vez). Benefícios contra a Presa:\nAtaque Focado: Você recebe Vantagem nos testes de ataque e +2 no dano contra a Presa.\nPerfurar Defesas: Seus ataques contra a Presa ignoram até 2 pontos de RD (Resistência a Dano) do alvo.\nAntecipação Defensiva: Você recebe +2 na Defesa e em testes de resistência contra ataques e habilidades originados diretamente da Presa.\nCiclo da Caça: Quando a Presa for reduzida a 0 PV, você recupera 1 SAN e pode transferir a marca para um novo alvo visível como Ação Livre, sem gastar SAN adicional."
   },
   {
     "nome": "Especialista em Matar",
     "classificacao": "Tier III",
-    "prereq": "Agilidade 3, Veterano em Pontaria",
+    "prereq": "Agilidade 4, Expert em Pontaria",
     "custo": "1 SAN",
     "alcance": "Pessoal",
-    "efeito": "Você domina a arte de preparar ataques letais com extrema velocidade e frieza, explorando instantaneamente qualquer falha de posicionamento ou brecha na guarda do alvo. PREPARO RÁPIDO: Você reduz em um passo o custo de ação necessário para a ação Mirar (Ação de Movimento vira Ação Livre). GOLPE METICULOSO: Ao realizar um ataque após Mirar até o início do seu próximo turno, você pode gastar 1 SAN para escolher um dos seguintes efeitos naquele golpe: Análise Completa: Recebe +2 no teste de ataque e +4 na rolagem de dano; Foco Extremo: Concentra a execução para receber +4 no teste de ataque OU +6 na rolagem de dano; Ponto Vital: Aumenta em +1x o Multiplicador Crítico da arma para esse ataque (ex: x2 passa a x3)."
+    "efeito": "Você domina a arte de preparar ataques letais com extrema velocidade e frieza, explorando instantaneamente qualquer falha de posicionamento ou brecha na guarda do alvo.\nPreparo Rápido: Você reduz em um passo o custo de ação necessário para a ação Mirar (Ação de Movimento vira Ação Livre).\nGolpe Meticuloso: Ao realizar um ataque após Mirar até o início do seu próximo turno, você pode gastar 1 SAN para escolher um dos seguintes efeitos naquele golpe:\nAnálise Completa: Recebe +2 no teste de ataque e +4 na rolagem de dano;\nFoco Extremo: Concentra a execução para receber +4 no teste de ataque ou +6 na rolagem de dano;\nPonto Vital: Aumenta em +1x o Multiplicador Crítico da arma para esse ataque (ex: x2 passa a x3)."
   },
   {
     "nome": "Presença Poderosa",
     "classificacao": "Tier III",
-    "prereq": "Presença 3, Veterano em Ocultismo",
+    "prereq": "Presença 4, Expert em Ocultismo",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Sua resiliência e força de vontade permitem extrair mais energia do Outro Lado, criando um escudo contra o desgaste mental de suas conjurações. RESERVA ESPIRITUAL: No início de cada cena, você recebe uma quantidade de SAN Temporária igual à sua Presença. USO RESTRITO: Esta SAN Temporária pode ser gasta exclusivamente para pagar o custo de conjuração de rituais. ISOLAMENTO MENTAL: Esta reserva não reduz ou absorve perdas de Sanidade causadas por dano mental, testes de Vontade ou presença perturbadora, e não altera a DT de seus rituais."
+    "efeito": "Sua resiliência e força de vontade permitem extrair mais energia do Outro Lado, criando um escudo contra o desgaste mental de suas conjurações.\nReserva Espiritual: No início de cada cena, você recebe uma quantidade de SAN Temporária igual à sua Presença.\nUso Restrito: Está SAN Temporária pode ser gasta exclusivamente para pagar o custo de conjuração de rituais.\nIsolamento Mental: Esta reserva não reduz ou absorve perdas de sanidade causadas por dano mental ou presença perturbadora."
   },
   {
     "nome": "Rituais Eficientes",
     "classificacao": "Tier III",
-    "prereq": "Presença 3, Veterano em Ocultismo",
+    "prereq": "Intelecto 4, Expert em Ocultismo",
     "custo": "Nenhum",
     "alcance": "Pessoal",
-    "efeito": "Sua maestria no manuseio do Paranormal torna todas as suas manifestações místicas profundamente enraizadas na realidade, tornando-as extremamente difíceis de serem contidas. DOMÍNIO UNIVERSAL: A Dificuldade (DT) para resistir a qualquer ritual que você conjurar aumenta em +2. ACÚMULO: Este bônus é geral e acumula normalmente com aumentos específicos de DT concedidos por outras habilidades (como Especialista em Elemento ou Ritual Predileto)."
+    "efeito": "Sua maestria no manuseio do Paranormal torna todas as suas manifestações místicas profundamente enraizadas na realidade, tornando-as extremamente difíceis de serem contidas.\nDomínio Universal: A Dificuldade (DT) para resistir a qualquer ritual que você conjurar aumenta em +4."
   },
   {
     "nome": "Potência Máxima",
     "classificacao": "Tier IV",
-    "prereq": "Força 4, Expert em Luta",
+    "prereq": "Força Opressora",
     "custo": "3 SAN",
     "alcance": "Pessoal",
-    "efeito": "INABALÁVEL: Você ignora completamente qualquer penalidade ou desvantagem aplicada ao seu teste de ataque. CONVERSÃO DE SUPREMACIA: Cada fonte de Desvantagem e Vantagem que você receberia no ataque é convertida em +5 no Teste de Ataque ou +5 na Rolagem de Dano (à sua escolha)."
+    "efeito": "Inabalável: Você ignora completamente qualquer penalidade ou desvantagem aplicada ao seu teste de ataque.\nConversão de Supremacia: Cada fonte de Desvantagem e Vantagem que você receberia no ataque é convertida em +5 no Teste de Ataque ou +5 na Rolagem de Dano (à sua escolha)."
   },
   {
-    "nome": "Só Mais um Passo…",
+    "nome": "Só Mais um Passo...",
     "classificacao": "Tier IV",
-    "prereq": "Vigor 4 ou Agilidade 4, Expert em Acrobacia ou Fortitude",
-    "custo": "2 SAN",
+    "prereq": "Determinação Inquestionável",
+    "custo": "3 SAN",
     "alcance": "Pessoal",
-    "efeito": "O ápice do seu Vigor ou Agilidade. No momento em que seu corpo tombaria ou seria encurralado, seu instinto de sobrevivência assume o controle em uma arrancada salvadora. ARRANCADA DE EMERGÊNCIA: Uma vez por cena, ao sofrer dano que o deixaria morrendo ou quando for dano massivo, você pode gastar 2 SAN como Reação para realizar um deslocamento completo imediato. INVIOLABILIDADE EM TRÂNSITO: Durante este movimento de emergência, você atravessa o espaço ocupado por inimigos sem ser bloqueado e encerra o deslocamento recebendo +4 na Defesa/Esquiva até o início do seu próximo turno."
+    "efeito": "O ápice do seu Vigor ou Agilidade. No momento em que seu corpo tombaria ou seria encurralado, seu instinto de sobrevivência assume o controle em uma arrancada salvadora.\nArrancada de Emergência: Uma vez por cena, ao sofrer dano que o deixaria morrendo ou quando for dano massivo, você pode gastar 3 SAN como Reação para realizar um deslocamento completo imediato.\nInviolabilidade em Trânsito: Durante este movimento de emergência, você atravessa o espaço ocupado por inimigos sem ser bloqueado e encerra o deslocamento recebendo +4 na Defesa/Esquiva até o início do seu próximo turno."
   },
   {
     "nome": "A Sanidade Está Lá Fora",
     "classificacao": "Tier IV",
-    "prereq": "Presença 4, Expert em Diplomacia",
-    "custo": "2 SAN",
+    "prereq": "Oficial Comandante",
+    "custo": "3 SAN",
     "alcance": "Toque",
-    "efeito": "Sua maestria psiquiátrica e compreensão da mente diante do trauma espiritual permitem expurgar colapsos e paralias mentais instantaneamente. PURIFICAÇÃO PSÍQUICA: Ao gastar uma Ação de Movimento e 2 SAN, você remove todas as condições de medo ou mentais (como Abalado, Apavorado, Confuso, Fascinado ou Perturbado) ativas em você mesmo ou em um aliado voluntário adjacente ou recupera um aliado que está enlouquecendo sem precisar de teste. BARREIRA EMOCIONAL: O alvo afetado recebe imunidade a novas condições de medo e mentais até o início do seu próximo turno. RESTRIÇÃO: Você só pode utilizar esta habilidade uma vez por cena no mesmo ser."
+    "efeito": "Sua maestria psiquiátrica e compreensão da mente diante do trauma espiritual permitem expurgar colapsos e paralias mentais instantaneamente.\nPurificação Psíquica: Ao gastar uma Ação de Movimento e 3 SAN, você remove todas as condições de medo ou mentais (como Abalado, Apavorado, Confuso, Fascinado ou Perturbado) ativas em você mesmo ou em um aliado voluntário adjacente ou recupera um aliado que está enlouquecendo sem precisar de teste.\nBarreira Emocional: O alvo afetado recebe imunidade a novas condições de medo e mentais até o início do seu próximo turno.\nRestrição: Você só pode utilizar esta habilidade uma vez por cena no mesmo ser."
   },
   {
     "nome": "Veterano da Equipe de Trauma",
     "classificacao": "Tier IV",
-    "prereq": "Intelecto 4, Expert em Medicina",
-    "custo": "Nenhum",
+    "prereq": "Resgatar da Morte",
+    "custo": null,
     "alcance": "Toque",
-    "efeito": "Seu domínio sobre medicina de urgência e intervenção tática permite tratar múltiplos traumas físicos e mentais simultaneamente sob extrema pressão. TRATAMENTO AVANÇADO: Ao realizar um Primeiro Socorros, você remove todas as condições negativas ativas no alvo (como sangrando, abalado, fraco, cego, etc.), incluindo morrendo. RESTRIÇÃO: Você só pode utilizar esta habilidade uma vez por cena no mesmo ser."
+    "efeito": "Seu domínio sobre medicina de urgência e intervenção tática permite tratar múltiplos traumas físicos e mentais simultaneamente sob extrema pressão.\nTratamento Avançado: Ao realizar um Primeiro Socorros, você remove todas as condições negativas ativas no alvo (como sangrando, abalado, fraco, cego, etc.), incluindo morrendo.\nRestrição: Você só pode utilizar esta habilidade uma vez por cena no mesmo ser."
   },
   {
     "nome": "Assassinar",
     "classificacao": "Tier IV",
-    "prereq": "Agilidade 4, Expert em Furtividade",
-    "custo": "2 SAN",
+    "prereq": "Assassinato Furtivo",
+    "custo": "3 SAN",
     "alcance": "Curto",
-    "efeito": "O ápice da execução das sombras. Um único golpe desferido contra uma vítima desatenta é capaz de encerrar o combate antes mesmo que ele comece. GOLPE DE MISERICÓRDIA: Ao atacar um alvo totalmente Desprevenido a partir de Furtividade, você pode gastar 2 SAN para transformar a emboscada em uma tentativa de execução imediata. MULTIPLICADOR CRÍTICO: Se o ataque acertar, todo o dano final da rolagem (arma + dados furtivos) é dobrado. Além disso, o alvo deve passar em um teste de Fortitude (dt Furtividade) ou fica imediatamente inconsciente."
+    "efeito": "O ápice da execução das sombras. Um único golpe desferido contra uma vítima desatenta é capaz de encerrar o combate antes mesmo que ele comece.\nGolpe de Misericórdia: Ao atacar um alvo totalmente Desprevenido a partir de Furtividade, você pode gastar 3 SAN para transformar a emboscada em uma tentativa de execução imediata.\nMultiplicador Crítico: Se o ataque acertar, todo o dano final da rolagem (arma + dados furtivos) é dobrado. Além disso, o alvo deve passar em um teste de Fortitude (dt Furtividade) ou fica imediatamente inconsciente."
   },
   {
     "nome": "Multifacetado",
     "classificacao": "Tier IV",
-    "prereq": "Presença 4, Expert em Enganação",
+    "prereq": "Sorriso",
     "custo": "3 SAN",
     "alcance": "Curto",
-    "efeito": "Você canaliza dezenas de identidades, treinamentos e memórias acumuladas, adaptando sua mente e corpo instantaneamente para qualquer situação impossível. Ao gastar 3 SAN, escolha dois dos seguintes benefícios até o final da cena: MENTE PLURAL (PERÍCIAS): Você é considerado Treinado em até três perícias que não possui ou recebe Vantagem e +2 em duas perícias nas quais já é Treinado. MAESTRIA IMPROVISADA (PODERES): Você recebe temporariamente os benefícios de um Poder Geral de até Tier III cujos pré-requisitos você cumpra. ADAPTAÇÃO REATIVA (TROCA FLUIDA): Uma vez durante a cena, você pode gastar 1 SAN como Reação para redefinir as escolhas feitas por esta habilidade, trocando as perícias ou poderes selecionados para responder a uma nova ameaça imediata."
+    "efeito": "Você canaliza dezenas de identidades, treinamentos e memórias acumuladas, adaptando sua mente e corpo instantaneamente para qualquer situação impossível. Ao gastar 3 SAN, escolha dois dos seguintes benefícios até o final da cena:\nMente Plural (Perícias): Você é considerado Treinado em até três perícias que não possui ou recebe Vantagem e +2 em duas perícias nas quais já é Treinado.\nMaestria Improvisada (Poderes): Você recebe temporariamente os benefícios de um Poder Geral de até Tier III cujos pré-requisitos você cumpra.\nAdaptação Reativa (Troca Fluida): Uma vez durante a cena, você pode gastar 3 SAN como Reação para redefinir as escolhas feitas por esta habilidade, trocando as perícias ou poderes selecionados para responder a uma nova ameaça imediata."
   },
   {
     "nome": "Predador Perfeito",
     "classificacao": "Tier IV",
-    "prereq": "Intelecto 4, Expert em Luta ou Sobrevivência",
-    "custo": "2 SAN",
+    "prereq": "Estudar a Presa",
+    "custo": "3 SAN",
     "alcance": "Curto",
-    "efeito": "PERSEGUIÇÃO ABSOLUTA: Ao ativar o poder, seu deslocamento é triplicado ao se mover em direção ao alvo escolhido. Durante esse movimento, você ignora terreno difícil, não provoca ataques de oportunidade e pode atravessar o espaço ocupado por outros inimigos. BOTE DE SANGUE-FRIO: Se ao final dessa movimentação você terminar ao alcance do alvo, pode gastar 2 SAN para realizar um ataque imediato contra ele. EXECUÇÃO LETAL: O ataque do Bote se resolve com Vantagem, e causa +2 dados de dano adicionais. Se o ataque acertar, o alvo fica Imobilizado até o final do próximo turno dele (incapaz de se mover ou usar ações de fuga)."
+    "efeito": "Perseguição Absoluta: Ao ativar o poder, seu deslocamento é triplicado ao se mover em direção ao alvo escolhido. Durante esse movimento, você ignora terreno difícil, não provoca ataques de oportunidade e pode atravessar o espaço ocupado por outros inimigos.\nBote de Sangue-Frio: Se ao final dessa movimentação você terminar ao alcance do alvo, pode gastar 3 SAN para realizar um ataque imediato contra ele.\nExecução Letal: O ataque do Bote se resolve com Vantagem, e causa +2 dados de dano adicionais. Se o ataque acertar, o alvo fica Imobilizado até o final do próximo turno dele (incapaz de se mover ou usar ações de fuga)."
   },
   {
     "nome": "Atirar para Matar",
     "classificacao": "Tier IV",
-    "prereq": "Agilidade 4, Expert em Pontaria",
-    "custo": "2 SAN",
+    "prereq": "Especialista em Matar",
+    "custo": "3 SAN",
     "alcance": "Curto",
-    "efeito": "O ápice da precisão letal com armas de fogo ou disparo. Um disparo sob análise cirúrgica encontra o ponto mais vulnerável do alvo, extraindo o máximo potencial de parada do projétil, escolha entre: DANO MAXIMIZADO: Ao obter um acerto crítico com uma arma de fogo, você pode gastar 2 SAN para infligir o dano máximo em todos os dados da rolagem, sem a necessidade de rolá-los. IMPACTO PERFURANTE: Ao obter um acerto crítico com uma arma de fogo, você pode gastar 2 SAN para ignorar qualquer Resistência a Dano (RD) física que o alvo possua. Se o ataque reduzir o alvo a 0 PV, a força do impacto permite que você realize um disparo imediato contra outro alvo válido no alcance como uma Ação Livre."
+    "efeito": "O ápice da precisão letal com armas de fogo ou disparo. Um disparo sob análise cirúrgica encontra o ponto mais vulnerável do alvo, extraindo o máximo potencial de parada do projétil, escolha entre:\nDano Maximizado: Ao obter um acerto crítico com uma arma de fogo, você pode gastar 3 SAN para infligir o dano máximo em todos os dados da rolagem, sem a necessidade de rolá-los.\nImpacto Perfurante: Ao obter um acerto crítico com uma arma de fogo, você pode gastar 3 SAN para ignorar qualquer Resistência a Dano (RD) física que o alvo possua. Se o ataque reduzir o alvo a 0 PV, a força do impacto permite que você realize um disparo imediato contra outro alvo válido no alcance como uma Ação Livre."
   },
   {
     "nome": "Reprogramação Mental",
     "classificacao": "Tier IV",
-    "prereq": "Presença 4, Expert em Diplomacia ou Enganação",
+    "prereq": "Chagas da Resistência",
     "custo": "3 SAN",
     "alcance": "Toque",
-    "efeito": "Você utiliza técnicas de hipnose avançada, gatilhos psicológicos e indução mental para reescrever temporariamente os bloqueios e memórias de um aliado, despertando aptidões latentes. CONDICIONAMENTO NEURAL: Durante uma Cena de Interlúdio, você pode gastar 3 SAN e a Ação de Interlúdio de um aliado voluntário para reprogramar os padrões mentais do alvo. APTIDÃO ENXERTADA: Até a próxima Cena de Interlúdio (ou fim da missão), o aliado afetado ganha temporariamente o uso de 1 Habilidade de Tier I ou Tier II à escolha dele, acreditando genuinamente que sempre dominou aquela técnica. O aliado deve cumprir todos os pré-requisitos do poder escolhido. LIMITE PSÍQUICO: Um personagem só pode manter 1 habilidade temporária proveniente desta reprogramação por vez."
+    "efeito": "Você utiliza técnicas de hipnose avançada, gatilhos psicológicos e indução mental para reescrever temporariamente os bloqueios e memórias de um aliado, despertando aptidões latentes.\nCondicionamento Neural: Durante uma Cena de Interlúdio, você pode gastar 3 SAN e a Ação de Interlúdio de um aliado voluntário para reprogramar os padrões mentais do alvo.\nAptidão Enxertada: Até a próxima Cena de Interlúdio (ou fim da missão), o aliado afetado ganha temporariamente o uso de 1 Habilidade de Tier I ou Tier II à escolha dele, acreditando genuinamente que sempre dominou aquela técnica. O aliado deve cumprir todos os pré-requisitos do poder escolhido.\nLimite Psíquico: Um personagem só pode manter 1 habilidade temporária proveniente desta reprogramação por vez."
   }
 ]

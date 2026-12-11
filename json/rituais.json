@@ -10,7 +10,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você imbui a arma ou munição com o elemento escolhido. Os ataques realizados com a arma afetada recebem +1d6 de dano adicional do tipo do elemento selecionado (Mental para Conhecimento, Energia para Energia, Morte para Morte ou Sangue para Sangue).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus de dano elemental aumenta para +2d6. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus de dano elemental aumenta para +3d8 (ou +4d6). Além disso, a arma ignora 5 pontos de Resistência a Dano (RD) do elemento correspondente. Requer 3º Círculo e Afinidade."
+    "efeito": "Você imbui a arma ou munição com o elemento escolhido. Os ataques realizados com a arma afetada recebe +1d6 de dano adicional do tipo do elemento selecionado (Conhecimento, Energia, Morte ou Sangue).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus de dano elemental aumenta para +2d6. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus de dano elemental aumenta para +4d6. Além disso, a arma ignora 5 pontos de Resistência a Dano (RD) do elemento correspondente. Requer 3º Círculo."
   },
   {
     "nome": "Amaldiçoar Arma",
@@ -23,7 +23,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você imbui a arma ou munição com o elemento escolhido. Os ataques realizados com a arma afetada recebem +1d6 de dano adicional do tipo do elemento selecionado (Mental para Conhecimento, Energia para Energia, Morte para Morte ou Sangue para Sangue).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus de dano elemental aumenta para +2d6. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus de dano elemental aumenta para +3d8 (ou +4d6). Além disso, a arma ignora 5 pontos de Resistência a Dano (RD) do elemento correspondente. Requer 3º Círculo e Afinidade."
+    "efeito": "Você imbui a arma ou munição com o elemento escolhido. Os ataques realizados com a arma afetada recebe +1d6 de dano adicional do tipo do elemento selecionado (Conhecimento, Energia, Morte ou Sangue).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus de dano elemental aumenta para +2d6. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus de dano elemental aumenta para +4d6. Além disso, a arma ignora 5 pontos de Resistência a Dano (RD) do elemento correspondente. Requer 3º Círculo."
   },
   {
     "nome": "Amaldiçoar Arma",
@@ -36,7 +36,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você imbui a arma ou munição com o elemento escolhido. Os ataques realizados com a arma afetada recebem +1d6 de dano adicional do tipo do elemento selecionado (Mental para Conhecimento, Energia para Energia, Morte para Morte ou Sangue para Sangue).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus de dano elemental aumenta para +2d6. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus de dano elemental aumenta para +3d8 (ou +4d6). Além disso, a arma ignora 5 pontos de Resistência a Dano (RD) do elemento correspondente. Requer 3º Círculo e Afinidade."
+    "efeito": "Você imbui a arma ou munição com o elemento escolhido. Os ataques realizados com a arma afetada recebe +1d6 de dano adicional do tipo do elemento selecionado (Conhecimento, Energia, Morte ou Sangue).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus de dano elemental aumenta para +2d6. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus de dano elemental aumenta para +4d6. Além disso, a arma ignora 5 pontos de Resistência a Dano (RD) do elemento correspondente. Requer 3º Círculo."
   },
   {
     "nome": "Amaldiçoar Arma",
@@ -49,7 +49,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você imbui a arma ou munição com o elemento escolhido. Os ataques realizados com a arma afetada recebem +1d6 de dano adicional do tipo do elemento selecionado (Mental para Conhecimento, Energia para Energia, Morte para Morte ou Sangue para Sangue).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus de dano elemental aumenta para +2d6. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus de dano elemental aumenta para +3d8 (ou +4d6). Além disso, a arma ignora 5 pontos de Resistência a Dano (RD) do elemento correspondente. Requer 3º Círculo e Afinidade."
+    "efeito": "Você imbui a arma ou munição com o elemento escolhido. Os ataques realizados com a arma afetada recebe +1d6 de dano adicional do tipo do elemento selecionado (Conhecimento, Energia, Morte ou Sangue).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus de dano elemental aumenta para +2d6. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus de dano elemental aumenta para +4d6. Além disso, a arma ignora 5 pontos de Resistência a Dano (RD) do elemento correspondente. Requer 3º Círculo."
   },
   {
     "nome": "Compreensão Paranormal",
@@ -62,7 +62,7 @@
     "duracao": "Cena",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "O ritual concede a você uma intuição interpretativa direta fornecida pelo Conhecimento. Se tocar em um objeto contendo informações (um livro, diário ou gravação), você compreende o texto ou áudio mesmo que não conheça o idioma, desde que seja uma língua humana (não funciona para símbolos ou sigilos paranormais). Se tocar em uma pessoa, vocês conseguem se comunicar perfeitamente como se falassem a mesma língua. Se tocar em um animal ou ser de inteligência nula, percebe os sentimentos e instintos básicos dele (como medo, fome ou agressividade). Um alvo involuntário pode realizar um teste de Vontade para resistir ao contato mental.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Curto (9m) e o alvo para alvos escolhidos. Você passa a compreender a fala e os pensamentos superficiais de todos os alvos selecionados na área simultaneamente. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Pessoal e o alvo para Você. Durante toda a cena, você se torna fluente em qualquer idioma humano falado, lido ou escrito, além de receber +1 etapa de dado em testes de Investigação e Percepção ao analisar documentos ou pistas verbais. Requer 3º Círculo e Afinidade."
+    "efeito": "O ritual concede a você uma intuição interpretativa direta fornecida pelo Conhecimento. Se tocar em um objeto contendo informações (um livro, diário ou gravação), você compreende o texto ou áudio mesmo que não conheça o idioma, desde que seja uma língua humana (não funciona para símbolos ou sigilos paranormais). Se tocar em uma pessoa, vocês conseguem se comunicar perfeitamente como se falassem a mesma língua. Se tocar em um animal ou ser de inteligência nula, percebe os sentimentos e instintos básicos dele (como medo, fome ou agressividade). Um alvo involuntário pode realizar um teste de Vontade para resistir ao contato mental.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Curto (9m) e o alvo para alvos escolhidos. Você passa a compreender a fala e os pensamentos superficiais de todos os alvos selecionados na área simultaneamente. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Pessoal e o alvo para Você. Durante toda a cena, você se torna fluente em qualquer idioma humano falado, lido ou escrito, além de receber +1 etapa de dado em testes de Investigação e Percepção ao analisar documentos ou pistas verbais. Requer 3º Círculo."
   },
   {
     "nome": "Enfeitiçar",
@@ -75,7 +75,7 @@
     "duracao": "Cena",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "O Conhecimento molda a percepção do alvo em relação a você. A vítima torna-se prestativa: ela não fica sob seu controle direto, mas interpreta suas palavras e ações da maneira mais favorável e amigável possível. Você recebe +1 etapa de dado e +2 Vantagens (+1d6) em testes de Diplomacia e interação social direcionados a ela. Um alvo hostil ou em combate recebe +1 etapa de dado no teste de Vontade para resistir ao ritual. Qualquer ação hostil vinda de você ou de seus aliados dissipa o efeito imediatamente.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Em vez do efeito normal, você implanta uma sugestão direta na mente do alvo, que ele tentará cumprir. A ordem deve ser formulada de modo razoável ou aceitável (pedir para um guarda fazer uma pausa é aceitável; ordenar que atire em um companheiro quebra a influência e encerra o ritual). A ordem pode ser atrelada a um gatilho específico (ex.: \"prenda a primeira pessoa que entrar de casaco vermelho\"). Assim que o alvo cumpre a ação, o efeito termina. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para todas as pessoas escolhidas dentro do alcance curto. Além disso, alvos afetados sofrem -1 etapa de dado em testes de Intuição e Percepção direcionados ao conjurador enquanto o ritual durar. Requer 3º Círculo e Afinidade."
+    "efeito": "O Conhecimento molda a percepção do alvo em relação a você. A vítima torna-se prestativa: ela não fica sob seu controle direto, mas interpreta suas palavras e ações da maneira mais favorável e amigável possível. Você recebe +1 etapa de dados em testes de Diplomacia e interação social direcionados a ela. Um alvo hostil ou em combate recebe 2 Vantagens no teste de Vontade para resistir ao ritual. Qualquer ação hostil vinda de você ou de seus aliados dissipa o efeito imediatamente.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Em vez do efeito normal, você implanta uma sugestão direta na mente do alvo, que ele tentará cumprir. A ordem deve ser formulada de modo razoável ou aceitável (pedir para um guarda fazer uma pausa é aceitável; ordenar que atire em um companheiro quebra a influência e encerra o ritual). A ordem pode ser atrelada a um gatilho específico (ex.: \"prenda a primeira pessoa que entrar de casaco vermelho\"). Assim que o alvo cumpre a ação, o efeito termina. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para todas as pessoas escolhidas dentro do alcance curto. Além disso, alvos afetados sofrem -1 etapa de dado em testes de Intuição e Percepção direcionados ao conjurador enquanto o ritual durar. Requer 3º Círculo."
   },
   {
     "nome": "Perturbação",
@@ -88,7 +88,7 @@
     "duracao": "1 rodada",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Você projeta um comando mental imperativo acompanhado de uma palavra verbalizada que o alvo deve ser capaz de ouvir (não sendo necessário compreender o idioma). Se falhar no teste de Vontade, a vítima deve obedecer à ordem durante o próprio turno da melhor forma possível. Escolha uma das opções ao conjurar: Fuja, Largue, Pare, Sente-se ou Venha.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para 1 ser e adiciona a seguinte opção de comando: Sofra (O alvo sofre 3d6 de dano de Conhecimento e fica Abalado por 1 rodada). Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para até 5 seres no alcance curto OU adiciona a opção Ataque (O alvo deve realizar uma ação de agressão contra outro ser à sua escolha em alcance médio). Requer 3º Círculo e Afinidade."
+    "efeito": "Você projeta um comando mental imperativo acompanhado de uma palavra verbalizada que o alvo deve ser capaz de ouvir (não sendo necessário compreender o idioma). Se falhar no teste de Vontade, a vítima deve obedecer à ordem durante o próprio turno da melhor forma possível. Escolha uma das opções ao conjurar:\n• Fuja: O alvo gasta todas as suas ações do turno tentando se afastar de você o máximo possível.\n• Largue: O alvo solta imediatamente todos os itens que estiver segurando no chão. Ele não pode recolher esses itens até o início do seu próximo turno, mas ainda pode realizar outras ações.\n• Pare: O alvo fica Pasmo (não pode realizar ações em seu turno, apenas reações).\n• Sente-se: O alvo senta-se no chão. Ele não pode se levantar até o início de seu próximo turno, embora ainda possa realizar outras ações.\n• Venha: O alvo gasta todas as suas ações do turno se movendo na sua direção pela rota mais direta.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para 1 ser e adiciona a seguinte opção de comando:\n• Sofra: Uma enxurrada de conceitos intrusivos devora a mente do alvo. Ele sofre 3d6 de dano de Conhecimento e fica Abalado por 1 rodada. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para até 5 seres no alcance curto ou adiciona a seguinte opção de comando de alvo único:\n• Ataque: O alvo deve realizar uma ação de agressão contra outro ser à sua escolha em alcance médio, utilizando todas as suas capacidades e melhores recursos de combate. Requer 3º Círculo."
   },
   {
     "nome": "Ouvir os Sussurros",
@@ -101,7 +101,7 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você sintoniza sua mente com os sussurros e memórias ecoadas pelo Outro Lado para consultar conhecimento proibido sobre uma ação iminente. Faça uma pergunta sobre um evento que você está prestes a realizar (na mesma cena) e que possa ser respondida com \"sim\" ou \"não\". O Mestre rola 1d6 em segredo (2-6: resposta correta; 1: falha e fornece \"não\").\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o tempo de execução para 1 minuto. Você consulta os ecos do Conhecimento para fazer uma pergunta sobre um evento que pode acontecer em até 1 dia no futuro. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o tempo de execução para 10 minutos e a duração para 5 rodadas. Você entra em uma comunhão profunda e pode realizar 1 pergunta por rodada. Recebe +1 etapa de dado em Investigação e Intuição durante o transe. Requer 3º Círculo e Afinidade."
+    "efeito": "Você sintoniza sua mente com os sussurros e memórias ecoadas pelo Outro Lado para consultar conhecimento proibido sobre uma ação iminente. Faça uma pergunta sobre um evento que você está prestes a realizar (na mesma cena) e que possa ser respondida com \"sim\" ou \"não\". O Mestre rola 1d6 em segredo:\n• Resultados 2 a 6: O ritual funciona e você recebe a resposta correta: \"sim\", \"não\" ou \"sim e não\" (para situações com nuances ou duplas interpretações).\n• Resultado 1: O ritual falha e fornece o resultado \"não\" erroneamente.\nReconjurar este ritual sobre a mesma pergunta ou assunto sempre gera o exato mesmo resultado da primeira tentativa.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o tempo de execução para 1 minuto. Você consulta os ecos do Conhecimento para fazer uma pergunta sobre um evento que pode acontecer em até 1 dia no futuro. O Mestre rola 1d6 em segredo (com chance de falha em um resultado 1): se funcionar, você recebe uma orientação em forma de pista, frase enigmática ou profecia reveladora. Em caso de falha, você simplesmente não recebe resposta alguma. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o tempo de execução para 10 minutos e a duração para 5 rodadas. Você entra em uma comunhão profunda com os ecos e pode realizar 1 pergunta por rodada que possa ser respondida com \"sim\", \"não\" ou \"ninguém sabe\". O Mestre rola a chance de falha (1d6) para cada pergunta individualmente (em caso de falha no dado, o resultado retornado é \"ninguém sabe\"). Além disso, enquanto mantiver o transe, você recebe +1 etapa de dado em testes de Investigação e Sociais. Requer 3º Círculo."
   },
   {
     "nome": "Tecer Ilusão",
@@ -110,11 +110,11 @@
     "elemento": "Conhecimento",
     "execucao": "Padrão",
     "alcance": "Médio (18m)",
-    "alvo": "Ilusão em até 4 cubos de 1,5m",
+    "alvo": "Ilusão que se estende a até 4 cubos de 1,5m",
     "duracao": "Cena",
     "resistencia": "Vontade desacredita (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Você projeta uma manifestação sensorial básica feita de geometria e conceitos do Conhecimento (puramente visual ou puramente sonora). Não é possível criar odores, sensações térmicas, texturas ou sons complexos.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o efeito para até 8 cubos de 1,5m e a duração para Sustentada. Pode combinar imagem, sons complexos, odores, variações térmicas e sensações táticas.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Projeta a ilusão de um perigo letal e inescapável. Qualquer ser interagindo com a ilusão deve realizar teste de Vontade ou sofrerá 4d6 de dano de Conhecimento por turno. Requer 3º Círculo e Afinidade."
+    "efeito": "Você projeta uma manifestação sensorial básica feita de geometria e conceitos do Conhecimento. O ritual cria uma ilusão puramente visual (como uma parede falsa ou uma pessoa parada) ou puramente sonora (como um grito de socorro ou um uivo), com volume equivalente ao tom de voz humana por cubo. Não é possível criar odores, sensações térmicas, texturas ou sons complexos (como diálogos articulados ou composições musicais). Seres e objetos atravessam a ilusão sem sofrer danos, mas ela pode ser usada para esconder saídas, cobrir armadilhas ou simular cobertura visual. A ilusão se dissipa imediatamente se você sair do alcance do ritual.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o efeito para até 8 cubos de 1,5m e a duração para Sustentada. Você pode combinar imagem, sons complexos (conversas, músicas), odores, variações térmicas e sensações táticas. Embora objetos ainda a atravessem, seres vivos não conseguem passar pela ilusão sem antes obter um sucesso em um teste de Vontade. Em cada um de seus turnos, você pode gastar uma ação livre para mover a ilusão ou alterar seus estímulos (como fazer um fantasma caminhar pela sala ou alterar o volume e a direção do som). A ilusão não pode infligir dano direto. Quando você parar de sustentar o ritual, a ilusão persiste por 1 rodada adicional antes de se dissipar. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Você projeta a ilusão de um perigo letal e inescapável. Quando o ritual é conjurado, e no início de cada um dos seus turnos, qualquer ser que esteja interagindo com a ilusão deve realizar um teste de Vontade. Se falhar, a mente do alvo racionaliza o perigo e ele sofre 4d6 de dano de Conhecimento diretamente no psique. Se um alvo passar no teste de Vontade por dois turnos seguidos, ele desacredita completamente e se torna imune ao efeito da ilusão (efeito de medo). Requer 3º Círculo."
   },
   {
     "nome": "Terceiro Olho",
@@ -127,7 +127,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Seus olhos são cobertos por sigilos de Conhecimento, permitindo que você enxergue auras paranormais em alcance longo (36m). Permite identificar a intensidade da aura (Fraca, Moderada, Poderosa) e examinar seres para descobrir aptidão e elementos vinculados.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda a duração para 1 dia. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Sua visão atravessa o véu da ocultação. Passa a enxergar seres e objetos Invisíveis, anulando a camuflagem total deles. Requer 3º Círculo e Afinidade."
+    "efeito": "Seus olhos são cobertos por sigilos de Conhecimento, permitindo que você enxergue auras paranormais em alcance longo (36m). Rituais ativos, objetos amaldiçoados e criaturas paranormais passam a emitir um brilho característico. Você identifica instantaneamente o elemento da aura e a sua intensidade aproximada:\n• Fraca: Rituais de 1º Círculo, itens amaldiçoados menores e criaturas de VD até 80.\n• Moderada: Rituais de 2º e 3º Círculos, itens amaldiçoados médios e criaturas de VD entre 81 e 280.\n• Poderosa: Rituais de 4º Círculo, artefatos paranormais e criaturas de VD 281 ou superior.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda a duração para 1 dia. Além disso, você pode gastar uma ação de movimento para examinar um ser visível em alcance médio (18m) e descobrir se ele possui aptidão paranormal, capacidade de conjurar rituais e a quais elementos está vinculado. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Sua visão atravessa o véu da ocultação. Além dos efeitos base e discente, você passa a enxergar seres e objetos Invisíveis, que aparecem para você como formas translúcidas bem definidas, anulando a camuflagem total deles. Requer 3º Círculo."
   },
   {
     "nome": "Desfazer Sinapses",
@@ -140,7 +140,7 @@
     "duracao": "Instantânea",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "A entidade do Conhecimento faz inexistir conexões neurais no cérebro do alvo. A vítima sofre 2d6+2 de dano de Conhecimento e fica Frustrado por 1 rodada (metade do dano e evita a condição em caso de sucesso no teste).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Longo (36m), o dano para 3d6+3 de Conhecimento e o alvo para até 5 seres escolhidos. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Extremo (90m) e o dano para 6d6+6 de Conhecimento. A condição de falha passa a ser Esmorecido por 1 rodada. Requer 3º Círculo e Afinidade."
+    "efeito": "A entidade do Conhecimento faz inexistir bilhões de sinapses e conexões neurais no cérebro do alvo, causando a angústia inexplicável do vazio. A vítima sofre 2d6 + 2 de dano de Conhecimento e fica Frustrado por 1 rodada. Se passar no teste de Vontade, sofre metade do dano e evita a condição. O alvo precisa obrigatoriamente ter uma estrutura cerebral para ser afetado; o efeito se manifesta como uma dor de cabeça excruciante acompanhada de sangramento leve pelos olhos, orelhas, narinas e boca.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Longo (36m), o dano para 3d6 + 3 de dano de Conhecimento e o alvo para até 3 seres escolhidos. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Extremo (90m) e o dano para 6d6 + 6 de dano de Conhecimento. A condição em caso de falha no teste de Vontade passa a ser Esmorecido por 1 rodada. Se o alvo passar no teste de resistência, sofre metade do dano e fica apenas Frustrado por 1 rodada. Requer 3º Círculo."
   },
   {
     "nome": "Hesitação Forçada",
@@ -153,7 +153,7 @@
     "duracao": "Sustentada",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Você expande dúvidas no subconsciente do alvo. Em cada turno, o alvo deve fazer um teste de Vontade; se falhar, sofre -1 etapa de dado em todos os testes do turno.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para 1 ser. Alvos que falharem ficam incapazes de realizar ações hostis direcionadas a você.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda a resistência para Vontade anula. Infla certezas do alvo (+1 etapa de dado), mas o força a interpor-se para defender aliados atacados. Requer 3º Círculo e Afinidade."
+    "efeito": "Você expande dúvidas e inseguranças no subconsciente do alvo, fazendo com que cada decisão tomada pareça incorreta. Enquanto o ritual estiver ativo, a vítima deve realizar um teste de Vontade no início de cada um de seus turnos. Se falhar, ela sofre -1 etapa de dado em todos os testes realizados até o fim do turno dela. Se o alvo passar no teste de resistência por duas rodadas seguidas, o efeito se encerra.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para 1 ser. Além dos efeitos base, alvos que falharem no teste de resistência do turno ficam incapazes de realizar ações hostis direcionadas a você. Quando utilizado em criaturas paranormais, o ritual reescreve os padrões de movimento e intenção através do Conhecimento para gerar um travamento similar. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda a resistência para Vontade anula. Em vez de incutir dúvida, o ritual distorce a mente do alvo ao inflar suas certezas e convicções a níveis insanos de arrogância ou altruísmo cego (Requer 3º Círculo):\n1. Enquanto o ritual durar, o alvo recebe +1 etapa de dado em todos os testes.\n2. Sempre que um aliado adjacente ao alvo for atacado, o alvo é forçado a gastar sua reação para se interpor no caminho do golpe e tornar-se o novo alvo da agressão, crente de que é invencível. Um alvo involuntário pode realizar um teste de Vontade no início de seus turnos para anular essa obsessão."
   },
   {
     "nome": "Aprimorar Mente",
@@ -164,9 +164,9 @@
     "alcance": "Toque",
     "alvo": "1 ser",
     "duracao": "Cena",
-    "resistencia": "Vontade anula (involuntário)",
+    "resistencia": "Vontade anula (se involuntário)",
     "custo": "3 SAN",
-    "efeito": "O alvo recebe +1 etapa de dado em testes baseados em Intelecto ou Presença (à escolha no momento da conjuração).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O bônus aumenta para +2 etapas de dado em testes de Intelecto ou Presença. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O bônus aumenta para +3 etapas de dado e o alvo torna-se imune às condições Frustrado e Abalado. Requer 4º Círculo e Afinidade."
+    "efeito": "A mente do alvo é inundada por conceitos e clareza provenientes do Conhecimento. O alvo recebe +1 etapa de dado em testes baseados em Intelecto ou Presença (à escolha dele no momento da conjuração). Este efeito não altera o valor de atributo nem concede novos PE, perícias treinadas ou graus de treinamento.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O bônus de processamento mental aumenta para +2 etapas de dado em testes baseados em Intelecto ou Presença. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O fluxo de Conhecimento atinge a capacidade máxima suportada pelo cérebro humano. O bônus aumenta para +3 etapas de dado em testes baseados em Intelecto ou Presença. Além disso, o alvo torna-se imune às condições Frustrado e Abalado enquanto o ritual durar. Requer 4º Círculo."
   },
   {
     "nome": "Detecção de Ameaças",
@@ -179,7 +179,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Você sente um arrepio imediato quando qualquer ser hostil, emboscada ou armadilha adentra a área. Gastando uma ação de movimento e passando em Percepção (DT 20), descobre a direção e distância exatas.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Você não pode ficar Desprevenido contra ameaças detectadas e recebe +2 etapas de dado em resistência contra armadilhas e emboscadas. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração para 1 dia, engloba benefícios Discente e expande a área para 36m de raio. Requer 4º Círculo e Afinidade."
+    "efeito": "Uma consciência premonitória fornecida pelo Conhecimento se expande ao seu redor. Quando qualquer ser hostil, emboscada ou armadilha adentra a área do ritual, você sente um arrepio imediato de perigo. Você pode gastar uma ação de movimento para realizar um teste de Percepção (DT 12): se passar, descobre instantaneamente a direção e a distância exatas da ameaça detectada.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Aperfeiçoa seus reflexos prescientes. Além do efeito base, você não pode ficar Desprevenido contra ataques ou perigos vindos de ameaças detectadas pelo ritual e recebe +2 etapa de dado em testes de resistência contra armadilhas e emboscadas. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração para 1 dia e concede todos os benefícios da versão Discente. Além disso, a área de percepção se expande para uma esfera de 36m de raio. Requer 4º Círculo."
   },
   {
     "nome": "Esconder dos Olhos",
@@ -192,7 +192,7 @@
     "duracao": "1 rodada",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Você fica Invisível, garantindo Camuflagem Total e +2 etapas de dado em Furtividade. Inimigos ficam Desprevenidos contra seus ataques. Interrompe-se se realizar ataque ou ação hostil.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a duração para Sustentada. Projeta uma esfera de invisibilidade de 3m de raio centrada em você para você e aliados.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a execução para Padrão, alcance para Toque, alvo para 1 ser e duração para Sustentada. Invisibilidade não se dissipa mesmo se realizar ações hostis. Requer 4º Círculo e Afinidade."
+    "efeito": "Sua presença e seu equipamento são apagados do campo de visão. Você fica Invisível, garantindo Camuflagem Total e +2 etapas de dado em testes de Furtividade. Inimigos incapazes de enxergá-lo ficam Desprevenidos contra seus ataques.\nO efeito é interrompido imediatamente se você realizar um ataque ou utilizar qualquer habilidade/ritual. Interagir com objetos livres não cancela a invisibilidade (como apanhar ou tocar itens no chão), e causar dano indireto (como preparar explosivos para detonar posteriormente) não é considerado uma ação hostil direta. Objetos soltos voltam a ser visíveis, objetos apanhados tornam-se invisíveis e fontes de luz transportadas jamais ficam ocultas.\nCaso perca todos os dados de visibilidade durante uma cena de furtividade, o algoz te encontra por sorte ou o ritual se encerra abruptamente. Seres que veem o ritual sendo realizado ignoram os efeitos de camuflagem na primeira rodada após a conclusão do ritual, mas recebem 1 desvantagem em testes opostos.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a duração para Sustentada. Em vez do efeito normal, você projeta uma esfera de invisibilidade centrada em você. Você e todos os aliados em um raio de 3m tornam-se invisíveis com os mesmos benefícios e regras do efeito base. Qualquer pessoa que sair da área do raio volta a ficar visível imediatamente. Se um indivíduo dentro da esfera realizar uma ação hostil, todos perdem a invisibilidade. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a execução para Padrão, o alcance para Toque, o alvo para 1 ser e a duração para Sustentada. O alvo tocado recebe invisibilidade completa, mantendo o bônus de +2 etapas de dado em Furtividade, com a vantagem de que o efeito não se dissipa mesmo se ele atacar ou realizar ações hostis. Requer 4º Círculo."
   },
   {
     "nome": "Invadir Mente",
@@ -203,9 +203,9 @@
     "alcance": "Médio (18m) ou Toque",
     "alvo": "1 ser ou 2 pessoas voluntárias",
     "duracao": "Instantânea ou 1 dia",
-    "resistencia": "Vontade parcial ou nenhuma",
+    "resistencia": "Vontade parcial ou nenhuma (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Escolha entre Rajada Mental (4d6 de dano de Conhecimento e Atordoado por 1 rodada) ou Ligação Telepática (estabelece elo de conversa psíquica entre dois indivíduos por 1 dia).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Rajada Mental aumenta para 6d6 de dano. Ligação Telepática permite ver e ouvir através dos sentidos do alvo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Rajada Mental afeta todos os seres escolhidos na área (raio 9m). Ligação Telepática conecta até 5 pessoas simultaneamente. Requer 4º Círculo e Afinidade."
+    "efeito": "Ao conjurar este ritual, você escolhe uma de duas formas de invasão psíquica:\n• Rajada Mental: (Alcance Médio | Alvo: 1 ser | Duração: Instantânea | Vontade parcial) Você projeta uma enxurrada de conceitos proibidos diretamente na mente do alvo. A vítima sofre 4d6 de dano de Conhecimento e fica Atordoado por 1 rodada. Se passar no teste de Vontade, sofre metade do dano e evita o atordoamento. Um mesmo alvo só pode ser atordoado por este efeito uma vez por cena.\n• Ligação Telepática: (Alcance Toque | Alvo: 2 pessoas voluntárias | Duração: 1 dia | Sem resistência) Você estabelece um elo psíquico direto entre dois indivíduos (você pode ser um deles). Os alvos conectados podem conversar mentalmente sem importar a distância enquanto durar a conexão.\n\nDiscente (+2 SAN / Custo Total: 5 SAN):\n• Rajada Mental: O dano psíquico aumenta para 6d6 de dano de Conhecimento.\n• Ligação Telepática: Em vez do elo de conversa, você cria um vínculo intrusivo que permite gastar uma ação de movimento para enxergar e ouvir através dos sentidos do alvo por até 1 dia. Um alvo involuntário pode realizar um teste de Vontade para suprimir a invasão por 1 hora. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN):\n• Rajada Mental: O dano psíquico aumenta para 6d6 de dano de Conhecimento e o alvo muda para todos os seres escolhidos na área (Alcance Médio, raio de 9m, até 5 seres).\n• Ligação Telepática: Você pode conectar simultaneamente a mente de até 5 pessoas escolhidas por 1 dia, permitindo que todas compartilhem pensamentos e percepções livremente. Requer 4º Círculo."
   },
   {
     "nome": "Localização",
@@ -218,7 +218,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Indica a direção e a distância exatas do ser ou item buscado dentro do raio de alcance. Bloqueado por camadas de chumbo.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda alcance para Toque, alvo para 1 pessoa e duração para 1 hora. Concede a intuição da rota mais direta e segura para entrar ou sair de um local.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Expande a área de busca para um círculo de 1km de raio. Requer 4º Círculo e Afinidade."
+    "efeito": "Sua mente se conecta à malha do Conhecimento para rastrear a posição exata de um ser ou item no ambiente. Você especifica a busca em termos gerais (ex.: \"um policial\", \"um livro de capa vermelha\") ou específicos (ex.: \"a delegada Joana\", \"minha chave de fenda\"). O ritual indica a direção e a distância do elemento correspondente mais próximo dentro do raio de alcance. Você pode se movimentar para continuar varrendo novas áreas enquanto a cena durar, além de receber +1 etapa de dados em testes de intelecto para achar o alvo da busca.\nProcurar algo extremamente específico exige uma imagem mental clara e precisa; se a representação mental diferir da realidade, o ritual falha. O rastreamento é bloqueado por qualquer camada ou revestimento de chumbo.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alcance para Toque, o alvo para 1 pessoa e a duração para 1 hora. Em vez do rastreio de objetos, o alvo tocado recebe a intuição da rota mais direta e segura para entrar ou sair de um local estruturado ou geográfico (como encontrar a saída de uma caverna, o centro de um labirinto ou a sala de controle de um complexo). Se o trajeto exigir mais de 1 hora de caminhada, o Conhecimento se dissipa antes do destino. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a área de busca do efeito base para um círculo de 1km de raio, permitindo varrer quarteirões inteiros ou instalações massivas em um único uso. Requer 4º Círculo."
   },
   {
     "nome": "Labirinto Mental",
@@ -231,7 +231,7 @@
     "duracao": "1d4 rodadas",
     "resistencia": "Vontade evita (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Aprisiona a mente do alvo, forçando-o a gastar todas as suas ações de movimento para se deslocar em direções aleatórias. No início de cada turno, pode realizar novo teste para se libertar.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alcance para Longo (36m) e impõe -1 etapa de dado nos testes de Vontade do alvo para libertar-se.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração máxima para Cena. Enquanto preso, o alvo não pode realizar ações que exijam foco ou concentração. Requer 3º Círculo e Afinidade."
+    "efeito": "Você aprisiona a mente da vítima em um labirinto geométrico de conceitos abstratos, desorientando completamente sua capacidade de navegação. Enquanto o ritual durar, o alvo é obrigado a gastar todas as suas ações de movimento para deslocar-se em direções aleatórias (determinadas pelo Mestre). No início de cada um dos turnos dele, o alvo pode realizar um novo teste de Vontade; se passar, encontra a saída do labirinto e encerra o efeito se tornando imune a ele até o fim da cena.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alcance para Longo (36m) e impõe uma penalidade de -1 etapa de dado nos testes de Vontade que o alvo realizar no início do turno dele para tentar se libertar. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alcance para Longo (36m) e a duração máxima para Cena. O labirinto psíquico torna-se um construto infinito e sufocante; o alvo ainda pode tentar realizar o teste de Vontade no início de seus turnos para se libertar, mas enquanto permanecer preso, não pode realizar ações que exijam foco ou concentração. Requer 4º Círculo."
   },
   {
     "nome": "Aurora da Verdade",
@@ -244,7 +244,7 @@
     "duracao": "Sustentada",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Luz espectral compõe qualquer ser na área a falar a verdade e revela seres invisíveis ou disfarçados por sigilos reluzentes.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alcance para Médio (18m) e área para 9m de raio. O conjurador não é mais afetado pela obrigatoriedade da verdade.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Duração muda para Cena. Permite ao conjurador ouvir tudo na área independentemente da distância. Requer 4º Círculo e Afinidade."
+    "efeito": "Uma luz espectral dourada, semelhante às ondas de uma aurora boreal, banha a área do ritual. Diante da presença do Conhecimento, segredos e ocultações não se sustentam: qualquer ser dentro da área é compelido a dizer apenas a verdade (inclusive o conjurador). Se passar no teste de Vontade, o ser ganha o direito de tentar mentir naquela rodada, embora a tentativa possa ser percebida normalmente através de testes de Intuição.\nAlém disso, qualquer ser dentro da luz que esteja Invisível, disfarçado ou tentando utilizar camuflagem/ocultação é imediatamente revelado por minúsculos sigilos reluzentes que contornam sua silhueta.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alcance para Médio (18m) e a área para uma esfera com 9m de raio. O conjurador não é mais afetado pela obrigatoriedade de falar a verdade e nem perde a camuflagem se tiver. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alcance para Longo (36m), a área para uma esfera com 9m de raio e a duração para Cena. O conjurador não é afetado pela obrigatoriedade de falar a verdade e, independentemente da distância em que se encontre da área, consegue ouvir perfeitamente tudo o que é falado dentro da luz espectral como se estivesse presente no local. Requer 4º Círculo."
   },
   {
     "nome": "Alterar Memória",
@@ -257,7 +257,7 @@
     "duracao": "Instantânea",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "Permite apagar ou alterar detalhes específicos de memórias referentes a eventos ocorridos em até 1 hora atrás. As memórias originais retornam após 1d4 dias.\n\nVerdadeiro (+3 SAN / Custo Total: 8 SAN): Expande o tempo para eventos de até 24 horas atrás e torna as alterações permanentes. Requer 4º Círculo e Afinidade."
+    "efeito": "Você projeta sua consciência para dentro da estrutura neural do alvo, manipulando os registros armazenados pelo Conhecimento. Você pode apagar ou alterar detalhes das memórias da vítima referentes a eventos ocorridos em até 1 hora atrás. Caso escolha alterar, você pode modificar detalhes específicos (como a fisionomia de um suspeito, nomes ditos, senhas reveladas ou a direção tomada por um grupo), mas não pode reescrever completamente a narrativa do evento. O alvo recupera suas memórias originais intactas após 1d4 dias.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): O alcance temporal do ritual se expande drasticamente. Você pode alterar ou apagar detalhes das memórias do alvo referentes a eventos ocorridos em até 24 horas atrás. Além disso, a duração da alteração passa a ser permanente, a menos que o alvo seja submetido a um ritual de restauração psíquica de Conhecimento feito por alguém que saiba rituais de 3° círculo ou superior (esse processo gasta uma ação de interlúdio). Requer 4º Círculo."
   },
   {
     "nome": "Contato Paranormal",
@@ -270,7 +270,7 @@
     "duracao": "1 dia",
     "resistencia": "Nenhuma",
     "custo": "5 SAN",
-    "efeito": "Armazena uma reserva de 6 Vantagens (d6) para adicionar a testes de perícia. Sempre que rolar o valor máximo no dado (6), perde 2 pontos de Sanidade.\n\nDiscente (+3 SAN / Custo Total: 8 SAN): O dado passa a ser um d8 (Vantagem Maior). Rolar 8 drena 3 SAN.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): O dado passa a ser um d12 (Vantagem Suprema). Rolar 12 drena 5 SAN. Requer 4º Círculo e Afinidade."
+    "efeito": "Você estabelece um pacto direto de troca de informações com a entidade de Conhecimento, que se alimenta da sua estabilidade mental ao longo do dia. Ao conjurar o ritual, você armazena uma reserva de 6 Vantagens (d6). Sempre que realizar um teste de perícia, você pode gastar uma dessas Vantagens e adicioná-la à rolagem (+1d6). No entanto, o Conhecimento exige sua cota: sempre que rolar o valor máximo do dado (um 6 no d6), você perde imediatamente 2 pontos de Sanidade. Se a sua reserva de dados esgotar ou a sua Sanidade chegar a 0, o ritual se encerra.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Sua mente se conecta a uma fonte quase ilimitada de conceitos. O dado de auxílio passa a ser um d12 de Vantagem. Sempre que rolar o valor máximo do dado (um 12 no d12), a entidade consome 5 pontos de Sanidade. Requer 4º Círculo."
   },
   {
     "nome": "Mergulho Mental",
@@ -283,7 +283,7 @@
     "duracao": "Sustentada",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "Você projeta sua mente para extrair segredos. A cada turno que o alvo falhar em Vontade, é obrigado a responder honestamente a uma pergunta de \"sim\" ou \"não\".\n\nVerdadeiro (+3 SAN / Custo Total: 8 SAN): Muda o tempo de execução para 1 dia e alcance para Ilimitado (exige vínculo físico e cuba de ouro com água). Requer 4º Círculo e Afinidade."
+    "efeito": "Você projeta sua mente diretamente no psique do alvo para extrair segredos e memórias guardadas. Enquanto mantiver o ritual sustentado e o contato físico, você fica Desprevenido. No início de cada um dos seus turnos, o alvo deve realizar um teste de Vontade:\n• Falha: O alvo é incapaz de mentir e é obrigado a responder honestamente a uma pergunta sua que possa ser respondida com \"sim\" ou \"não\".\n• Sucesso: O alvo resiste à intrusão psíquica naquela rodada e não revela nenhuma informação, mas o ritual permanece ativo caso você continue a sustentá-lo.\nO que é revelado depende da formulação das suas perguntas e do julgamento do Mestre, fornecendo respostas diretas ou pistas valiosas para avançar na investigação.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o tempo de execução para 1 ação de interlúdio, o alcance para Ilimitado e adiciona como componentes ritualísticos um objeto com reflexo (lente de uma câmera, vasilha com água) e uma máscara entalhada com o símbolo do ritual. Esses objetos podem ser conseguidos gastando uma ação de interlúdio a critério do Mestre.\nVocê realiza o mergulho psíquico à distância, submergindo seu rosto mascarado na água enquanto foca na mente do alvo. Para que a conexão se estabeleça, é necessário passar em um Hack Social da vítima. O alvo realiza o teste de Vontade com -1 etapa de dado devido ao transe profundo da condução. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Vidência",
@@ -296,7 +296,7 @@
     "duracao": "5 rodadas",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "Através de uma superfície reflexiva, espiona visual e auditivamente um ser e até 6m ao redor dele em qualquer lugar do mundo. Nível de conhecimento/amostras do alvo aplicam modificadores nos testes de resistência do alvo."
+    "efeito": "Utilizando uma superfície reflexiva (como um espelho, uma bacia com água ou uma tela desligada), você espiona visual e auditivamente um ser escolhido e a área de até 6m ao redor dele. O alvo pode estar em qualquer lugar do mundo, mas realiza um teste de Vontade no início de cada um de seus turnos para bloquear a projeção naquele turno. Se o alvo passar no teste de Vontade por duas rodadas seguidas, o ritual se encerra imediatamente e ele se torna imune à sua Vidência por uma semana.\nPara o ritual funcionar, você precisa responder um Hack Social do alvo. A profundidade do seu vínculo com a vítima concede vantagens ou penalidades no teste de resistência dela baseado em quantas das 3 perguntas você acertou:\n• Conhecimento mínimo sobre o alvo (1 resposta certa): O alvo recebe +2 etapas de dado no teste de Vontade.\n• Informações moderadas (2 respostas certas): O alvo recebe +1 etapa de dado no teste de Vontade.\n• Conhece bem o alvo (3 respostas certas): Sem modificadores.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Como no efeito base, mas para o ritual funcionar ao invés de responder o Hack Social você pode escolher uma das opções abaixo caso cumpra os requisitos de alguma delas (Requer 4º Círculo):\n• Possui um pertence pessoal ou peça de roupa do alvo: Sem modificadores.\n• Possui uma amostra biológica do alvo: Sem modificadores."
   },
   {
     "nome": "Relembrar Fragmento",
@@ -306,10 +306,10 @@
     "execucao": "Padrão",
     "alcance": "Toque",
     "alvo": "1 objeto",
-    "duracao": "Instantânea / Sustentada pelo toque",
+    "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "5 SAN",
-    "efeito": "Restaura e torna legível um documento escrito danificado enquanto mantiver contato físico.\n\nDiscente (+3 SAN / Custo Total: 8 SAN): O objeto permanece permanentemente restaurado até o fim da missão.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Além de reconstruir, você pode alterar o conteúdo do texto para o que desejar e ganha +2 etapas de dado em Enganação ao apresentá-lo. Requer 4º Círculo e Afinidade."
+    "efeito": "Você toca um documento, registro ou fonte de conhecimento escrito (livros, papéis, pergaminhos ou mídias impressas) que esteja danificado, desgastado pelo tempo ou parcialmente destruído. É necessário ter ao menos um fragmento físico equivalente ao tamanho de um dedo mindinho para que o ritual funcione.\nApós a conjuração, o objeto é completamente reconstruído e restaurado para o exato estado em que se encontrava no momento de sua última anotação, permanecendo perfeitamente legível enquanto você mantiver contato físico com ele. Se você soltar o objeto, ele retorna imediatamente ao seu estado de degradação original. O Conhecimento não é capaz de restaurar objetos destruídos por meios ou rituais paranormais.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Em vez de apenas reconstruir o passado, você reescreve a realidade conceitual do documento de forma imperceptível. Você pode alterar o conteúdo do objeto para qualquer texto ou registro desejado (como transformar um bilhete rasgado em um mandado judicial ou em uma permissão oficial com assinaturas perfeitas). Além do disfarce impecável, você recebe +2 etapas de dado em testes de Enganação para validar o documento alterado diante de inspeções. O objeto permanece alterado até o fim da missão. Requer 4º Círculo."
   },
   {
     "nome": "Controle Mental",
@@ -318,11 +318,11 @@
     "elemento": "Conhecimento",
     "execucao": "Padrão",
     "alcance": "Médio (18m)",
-    "alvo": "1 pessoa ou animal",
+    "alvo": "Até 10 pessoas ou animais no alcance",
     "duracao": "Sustentada",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "7 SAN",
-    "efeito": "Assume o domínio sobre a psique do alvo, forçando-o a obedecer às suas ordens (exceto auto-destrutivas). Se o alvo passar no teste no fim do turno, liberta-se e fica Pasmo por 1 rodada.\n\nDiscente (+3 SAN / Custo Total: 10 SAN): Muda o alvo para até 5 pessoas ou animais no alcance.\n\nVerdadeiro (+5 SAN / Custo Total: 12 SAN): Muda o alvo para até 10 pessoas ou animais, impondo -1 etapa de dado em seus testes de Vontade. Requer 4º Círculo e Afinidade."
+    "custo": "10 SAN",
+    "efeito": "Você projeta uma rede conceitual de consciência coletiva e assume o domínio absoluto sobre a psique de até 10 pessoas ou animais dentro do alcance, forçando-os a obedecer a todas as suas ordens verbais e mentais, exceto comandos abertamente suicidas ou autodestrutivos. Cada vítima realiza um teste de Vontade individualmente no final de cada um dos seus respectivos turnos (sofrendo -1 etapa de dado nessa rolagem) para tentar se livrar da dominação:\n• Falha: O alvo permanece totalmente sob seu controle e executa suas instruções no próximo turno dele.\n• Sucesso: O alvo se liberta do controle mental, se torna imune ao ritual e fica Pasmo por 1 rodada devido ao baque psíquico da desconexão."
   },
   {
     "nome": "Inexistir",
@@ -334,8 +334,8 @@
     "alvo": "1 ser",
     "duracao": "Instantânea",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "7 SAN",
-    "efeito": "Causa 10d12+10 de dano de Conhecimento (sucesso reduz para 2d12 e fica Debilitado). Oblívio: Se os PV do alvo reduzirem a 0 por este ritual, ele é completamente apagado do universo sem deixar vestígios.\n\nDiscente (+3 SAN / Custo Total: 10 SAN): O dano aumenta para 15d12+15 de Conhecimento.\n\nVerdadeiro (+5 SAN / Custo Total: 12 SAN): O dano aumenta para 20d12+20 de Conhecimento. Requer 4º Círculo e Afinidade."
+    "custo": "10 SAN",
+    "efeito": "Este é um dos rituais mais terríveis do Conhecimento, projetado para apagar completamente uma vida do tecido da realidade. Ao tocar o alvo, ele começa a levitar a poucos centímetros do chão enquanto textos espectrais narrando cada segundo de sua existência surgem e brilham em sua pele, desmantelando sua mente e corpo de dentro para fora em seu ápice. O alvo sofre 10d12 + 20 de dano de Conhecimento. Se passar no teste de Vontade, sofre apenas 5d12 de dano de Conhecimento e fica Debilitado por 1 rodada.\n• Oblívio: Independente do resultado no teste de resistência, se os PV do alvo forem reduzidos a 0 ou menos por este ritual, ele é completamente apagado do universo. Seu corpo, pertences e vestígios físicos somem sem deixar rastros."
   },
   {
     "nome": "Possessão",
@@ -343,12 +343,12 @@
     "tier": "4° Círculo",
     "elemento": "Conhecimento",
     "execucao": "Padrão",
-    "alcance": "Longo (36m)",
+    "alcance": "Ilimitado (desde que você possua um pertence pessoal, foto recente ou amostra biológica do alvo)",
     "alvo": "1 pessoa viva ou morta",
     "duracao": "1 dia",
     "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "7 SAN",
-    "efeito": "Projeta sua consciência para habitar e controlar o corpo do alvo. Você mantém sua ficha mental e rituais, mas assume os atributos físicos (AGI, FOR, VIG) e deslocamento do alvo possuído.\n\nDiscente (+3 SAN / Custo Total: 10 SAN): Muda o alcance para Extremo (90m) e ganha +1 etapa de dado em Enganação e Furtividade para se passar pelo alvo.\n\nVerdadeiro (+5 SAN / Custo Total: 12 SAN): Muda o alcance para Ilimitado (exige amostra ou pertence) e impõe -1 etapa de dado na resistência do alvo. Requer 4º Círculo e Afinidade."
+    "custo": "10 SAN",
+    "efeito": "Você projeta sua consciência a qualquer distância para habitar e controlar o corpo de um indivíduo vivo ou de um cadáver recente (desde que possua um pertence pessoal, foto recente ou amostra biológica do alvo). Enquanto mantiver a possessão, você assume o domínio completo da forma física do alvo:\n• Se o alvo estiver vivo: A consciência dele troca de lugar com a sua, ficando inerte e inconsciente no seu corpo original.\n• Mecânica de jogo: Você mantém toda a sua ficha (atributos mentais, perícias, rituais e habilidades), mas substitui seus atributos físicos (Agilidade, Força e Vigor) e seu deslocamento pelos valores do corpo possuído. Além disso, você recebe +1 etapa de dado em testes de Enganação e Furtividade para se passar pelo indivíduo sem levantar suspeitas.\nA vítima sofre -1 etapa de dado no teste de Vontade para resistir à possessão inicial. Se ela passar no teste, a possessão falha, ela percebe imediatamente a tentativa de invasão e torna-se imune a este ritual por 24 horas.\n• Riscos e Retorno: Caso o seu corpo original ou o corpo possuído seja destruído/morto enquanto o ritual estiver ativo, a mente sobrevivente fica permanentemente presa no corpo em que estiver, mas essa pressão é demais pra mente, você perde metade da sua Sanidade Máxima. Retornar voluntariamente para o seu próprio corpo exige uma ação livre."
   },
   {
     "nome": "Pronunciar Sigilo",
@@ -356,12 +356,12 @@
     "tier": "4° Círculo",
     "elemento": "Conhecimento",
     "execucao": "Padrão",
-    "alcance": "Curto (9m)",
-    "alvo": "1 ser",
+    "alcance": "Extremo",
+    "alvo": "Até 5 seres escolhidos",
     "duracao": "Instantânea / Veja texto",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "7 SAN",
-    "efeito": "Escolha um dos três efeitos: Esquecer (alvo fica Atordoado por 1d4+1 rodadas), Cegar (alvo fica Cego permanentemente) ou Inexistir (alvo é banido da realidade por 1d4+1 rodadas).\n\nDiscente (+3 SAN / Custo Total: 10 SAN): Muda o alcance para Extremo (90m).\n\nVerdadeiro (+5 SAN / Custo Total: 12 SAN): Muda o alcance para Extremo (90m) e afeta até 5 seres escolhidos. Requer 4º Círculo e Afinidade."
+    "custo": "10 SAN",
+    "efeito": "Você profana a Realidade ao pronunciar em alta voz um dos Sigilos basilares do Conhecimento, emitindo um som indescritível e impossível de ser gravado ou memorizado que atinge até 5 seres escolhidos dentro do alcance. Você escolhe um dos três efeitos a seguir no momento da conjuração (aplicado a todos os alvos):\n• Esquecer: O alvo perde instantaneamente as noções de identidade e propósito, ficando Atordoado por 1d4 + 1 rodadas. Se passar no teste de Vontade (ou se já tiver sido atordoado por este ritual na mesma cena), fica Desprevenido por 1d4 rodadas.\n• Cegar: O alvo fica Cego permanentemente até ser tratado por cura adequada. Se passar no teste de Vontade, fica Ofuscado por 1d4 rodadas.\n• Inexistir: O alvo é temporariamente banido do tecido da Realidade. Ele deixa de existir por 1d4 + 1 rodadas (ou por 1 rodada se passar no teste de Vontade). Ao término do período, o alvo reaparece no mesmo espaço onde estava (ou no espaço desocupado mais próximo). Se o alvo for uma criatura paranormal, ela retorna em qualquer ponto à escolha dela em um raio de 18m da posição original. Um mesmo ser só pode ser inexistido por este ritual uma vez por cena."
   },
   {
     "nome": "Arma Atroz",
@@ -374,7 +374,7 @@
     "duracao": "Sustentada",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "A arma é recoberta por veias carmesim e passa a exalar uma aura de violência. Ela concede +2 em testes de ataque e +2 nas rolagens de dano com a arma afetada.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus aumenta para +5 em testes de ataque e +5 nas rolagens de dano. Requer 2° Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o bônus para +1 etapa de dado no teste de ataque (podendo avançar o dado da perícia/atributo na escala do Step Dice até alcançar o d20) e aumenta o multiplicador de crítico da arma em +1x. Requer 3º Círculo e Afinidade."
+    "efeito": "A arma é recoberta por veias carmesim e passa a exalar uma aura de violência. Ela concede +2 em testes de ataque e +2 nas rolagens de dano com a arma afetada.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus aumenta para +1 etapa no teste de ataque e +1 etapa no dado de dano. Requer 2° Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o bônus para +2 etapa no teste de ataque, +2 etapa no dado de dano e aumenta o multiplicador de crítico da arma em +1x. Requer 3º Círculo."
   },
   {
     "nome": "Armadura de Sangue",
@@ -387,7 +387,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Seu sangue escorre para fora do corpo, cristalizando-se em uma carapaça rígida sobre sua pele. Você recebe +2 na Defesa Passiva e 1 de Redução de Dano (RD) a dano físico (corte, impacto, perfuração e balístico). Este bônus na Defesa é cumulativo com outros rituais, mas não com proteções ou armaduras físicas.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): A carapaça se espessa e ganha placas ósseas. O bônus muda para +4 na Defesa Passiva e você recebe 3 de Redução de Dano (RD) a corte, impacto, perfuração e balístico. Requer 2° Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O sangue forma uma armadura biológica completa e pulsante. O bônus muda para +6 na Defesa Passiva e você recebe 5 de Redução de Dano (RD) a corte, impacto, perfuração e balístico. Requer 3º Círculo e Afinidade."
+    "efeito": "Seu sangue escorre para fora do corpo, cristalizando-se em uma carapaça rígida sobre sua pele. Você recebe +2 na Defesa Passiva e 1 de Redução de Dano (RD) a dano de impacto, perfuração, balístico e Sangue. Este bônus na Defesa é cumulativo com outros rituais, mas não com proteções ou armaduras físicas.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): A carapaça se espessa e ganha placas ósseas. O bônus muda para +4 na Defesa Passiva e você recebe 3 de Redução de Dano (RD) a impacto, perfuração, balístico e Sangue. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O sangue forma uma armadura biológica completa e pulsante. O bônus muda para +6 na Defesa Passiva e você recebe 5 de Redução de Dano (RD) a impacto, perfuração, balístico e Sangue. Requer 3º Círculo."
   },
   {
     "nome": "Corpo Adaptado",
@@ -398,9 +398,9 @@
     "alcance": "Toque",
     "alvo": "1 ser vivo",
     "duracao": "Cena",
-    "resistencia": "Vontade anula (se involuntário)",
+    "resistencia": "Vontade anula",
     "custo": "1 SAN",
-    "efeito": "A biologia do alvo é alterada para resistir a ambientes hostis. O alvo ganha imunidade total a calor e frio extremos, pode respirar na água ou no vácuo/fumaça densa sem risco de sufocamento e recebe 2 de Redução de Dano (RD) contra danos de Fogo, Frio e Ácido.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos base, o corpo se adapta quimicamente: o alvo ganha imunidade às condições Asfixiado, Envenenado e Imobilizado por fumaça ou gases, e a RD contra Fogo, Frio e Ácido aumenta para 5. A duração do ritual muda para 1 dia. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Curto (9m) e o alvo para seres vivos escolhidos. Todos os afetados recebem as imunidades completas e a RD contra Fogo, Frio e Ácido aumenta para 10. Requer 3º Círculo."
+    "efeito": "A biologia do alvo é alterada para resistir a ambientes hostis. O alvo ganha imunidade total a calor e frio extremos, pode respirar na água ou no vácuo sem risco de sufocamento e recebe 4 de Redução de Dano (RD) contra o tipo de dano escolhido entre: corte, impacto, perfuração, balístico ou Sangue.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos base, o corpo se adapta quimicamente: o alvo ganha imunidade às condições Asfixiado, Envenenado e Imobilizado por fumaça ou gases, e a RD aumenta para 7. A duração do ritual muda para 1 dia. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Curto (9m) e o alvo para seres vivos escolhidos. Todos os afetados recebem as imunidades completas e a RD para 10. Requer 3º Círculo."
   },
   {
     "nome": "Distorcer Aparência",
@@ -411,9 +411,9 @@
     "alcance": "Pessoal",
     "alvo": "Você",
     "duracao": "Cena",
-    "resistencia": "Vontade desacredita (se investigado ativamente)",
+    "resistencia": "Vontade desacredita",
     "custo": "1 SAN",
-    "efeito": "Você altera sua estrutura corporal, massa muscular, traços faciais, timbre de voz e padrões biológicos para se parecer com outra pessoa de porte semelhante. Você recebe +1 etapa de dado em testes de Enganação voltados a disfarces e personificação. O ritual não altera suas estatísticas de combate nem concede habilidades da nova forma.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus em Enganação para disfarces aumenta para +2 etapas de dado. Além disso, muda o alcance para Curto (9m) e o alvo para 1 ser. Um alvo involuntário pode realizar um teste de Vontade para anular o efeito. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Como no modo Discente (mantendo o bônus de +2 etapas de dado), mas muda o alvo para seres escolhidos dentro do alcance curto. Requer 3º Círculo."
+    "efeito": "Você altera sua estrutura corporal, massa muscular, traços faciais, timbre de voz e padrões biológicos para se parecer com outra pessoa de porte semelhante. Você recebe +1 etapa de dado em testes de Enganação voltados a disfarces e personificação (ex.: um dado d6 passa a ser rolado como d8). O ritual não altera suas estatísticas de combate nem concede habilidades da nova forma.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O bônus em Enganação para disfarces aumenta para +2 etapas de dado (ex.: de d6 para d10). Além disso, muda o alcance para Curto (9m) e o alvo para 1 ser. Um alvo involuntário pode realizar um teste de Vontade para anular o efeito. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Como no modo Discente (mantendo o bônus de +2 etapas de dado), mas muda o alvo para seres escolhidos dentro do alcance curto. Requer 3º Círculo."
   },
   {
     "nome": "Fortalecimento Sensorial",
@@ -426,7 +426,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Seus sentidos biológicos são levados ao limite perceptivo. Você recebe +1 etapa de dado em testes de Procurar, Luta, Percepção e Pontaria.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos do ritual base, seus reflexos biológicos antecipam os movimentos adversários: inimigos sofrem -1 etapa de dado nos testes de ataque contra você. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Além do normal, seus sentidos alcançam um estado de presciência biológica total. Você se torna imune às condições Surpreendido e Desprevenido, além de receber +2 na Defesa Passiva e +2 etapas de dado em testes de Reflexos. Requer 3º Círculo e Afinidade."
+    "efeito": "Seus sentidos biológicos são levados ao limite perceptivo. Você recebe +1 etapa de dado em testes de Procurar, Luta, Percepção e Pontaria (ex.: um dado d6 rola como d8).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos do ritual base, seus reflexos biológicos antecipam os movimentos adversários: inimigos sofrem -1 etapa de dado nos testes de ataque contra você. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Além do normal, seus sentidos alcançam um estado de presciência biológica total. Você se torna imune às condições Surpreendido e Desprevenido, além de receber +2 na Defesa Passiva e +2 etapas de dado em testes de Reflexos. Requer 3º Círculo."
   },
   {
     "nome": "Ódio Incontrolável",
@@ -437,9 +437,9 @@
     "alcance": "Toque",
     "alvo": "1 pessoa",
     "duracao": "Cena",
-    "resistencia": "Vontade anula (se involuntário)",
+    "resistencia": "Vontade anula",
     "custo": "1 SAN",
-    "efeito": "O alvo entra em um frenesi sangrento, aumentando sua agressividade física. Ele recebe +2 em testes de ataque, +2 em rolagens de dano corpo a corpo e 2 de Redução de Dano (RD) a dano físico (corte, impacto, perfuração e balístico). Enquanto o efeito durar, o alvo não pode realizar ações que exijam calma ou concentração e deve obrigatoriamente realizar a ação Agredir em seu turno se houver qualquer alvo ao seu alcance.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos normais, sempre que o alvo utilizar a ação Agredir no seu turno, ele pode realizar um ataque corpo a corpo adicional contra o mesmo alvo. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus aumenta para +5 em testes de ataque e +5 em rolagens de dano corpo a corpo. O alvo passa a ter Resistência Total (sofre metade do dano) contra todos os ataques físicos. Requer 3º Círculo e Afinidade."
+    "efeito": "O alvo entra em um frenesi sangrento, aumentando sua agressividade física. Ele recebe +2 em testes de ataque, +2 em rolagens de dano corpo a corpo e 2 de Redução de Dano (RD) a dano físico (corte, impacto, perfuração e balístico). Enquanto o efeito durar, o alvo não pode realizar ações que exijam calma ou concentração (como conjurar rituais ou usar Furtividade) e deve obrigatoriamente realizar a ação Agredir em seu turno se houver qualquer alvo ao seu alcance (mesmo que seja um aliado). Um alvo que não concorde com o ritual pode fazer um teste de vontade para anular o efeito dele.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Além dos efeitos normais, a sede de sangue se intensifica: sempre que o alvo utilizar a ação Agredir no seu turno, ele pode realizar um ataque corpo a corpo adicional contra o mesmo alvo. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O bônus muda para +2 na etapa em testes de ataque, +5 em rolagens de dano corpo a corpo e 7 de RD a dano físico (corte, impacto, perfuração e balístico). Requer 3º Círculo."
   },
   {
     "nome": "Esfolar",
@@ -452,7 +452,7 @@
     "duracao": "Instantânea",
     "resistencia": "Reflexos parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Você usa seu corpo como conduto para o Sangue, projetando lâminas e espinhos rubros quase imperceptíveis na direção da vítima. O alvo sofre 2d6+2 de dano de Sangue (ou de corte) e fica Sangrando (sofre 1d4 de dano no início de cada turno até ser estancado). Se passar no teste de Reflexos, sofre metade do dano e evita a condição.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Médio (18m) e o alvo para uma Área de Explosão (raio de 6m). O dano aumenta para 4d6+4 de dano de Sangue. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Longo (36m), a área para Explosão de 6m de raio e o dano aumenta para 6d6+6 de dano de Sangue. Mesmo que os alvos passem no teste de resistência para reduzir o dano à metade, ainda assim recebem a condição Sangrando. Requer 3º Círculo."
+    "efeito": "Você usa seu corpo como conduto para o Sangue, projetando lâminas e espinhos rubros quase imperceptíveis na direção da vítima. O alvo sofre 2d6+2 de dano de Sangue e fica Sangrando (sofre 1d4 de dano no início de cada turno até ser estancado ou passar num teste de Vigor DT 7). Se passar no teste de Reflexos, sofre metade do dano e evita a condição.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Médio (18m) e o alvo para uma Área de Explosão (raio de 6m). O dano aumenta para 4d6+4 de dano de Sangue. Seres na área que passarem no teste de Reflexos sofrem metade do dano e evitam a condição. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Longo (36m), a área para Explosão de 6m de raio e o dano aumenta para 6d6+6 de dano de Sangue. Mesmo que os alvos passem no teste de resistência para reduzir o dano à metade, ainda assim recebem a condição Sangrando. Requer 3º Círculo."
   },
   {
     "nome": "Aprimorar Físico",
@@ -465,7 +465,7 @@
     "duracao": "Cena",
     "resistencia": "Vontade anula (se involuntário)",
     "custo": "3 SAN",
-    "efeito": "O alvo tem seus músculos tonificados e ligamentos reforçados pelo paranormal. Ao conjurar, escolha Agilidade ou Força. O alvo recebe +1 etapa de dado em todos os testes e perícias baseados no atributo escolhido.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O bônus aumenta para +2 etapas de dado nas perícias e testes do atributo escolhido. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O ritual afeta ambos os atributos (Agilidade e Força) simultaneamente, concedendo +2 etapas de dado nas rolagens associadas a qualquer um dos dois. Requer 4º Círculo e Afinidade."
+    "efeito": "O alvo tem seus músculos tonificados e ligamentos reforçados pelo paranormal. O alvo recebe +1 etapa de dado em todos os testes e perícias baseados no atributo Força ou Agilidade a sua escolha (ex.: rolagens baseadas em Agilidade passam de d6 para d8).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O bônus aumenta para +2 etapas de dados nas perícias e testes de Força e Agilidade a sua escolha (ex.: de d6 para d10). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O ritual afeta ambos os atributos (Agilidade e Força) simultaneamente, concedendo +2 etapas de dado nas rolagens associadas a qualquer um dos dois. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Descarnar",
@@ -478,7 +478,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Este ritual cruel faz com que profundas lacerações se manifestem instantaneamente na pele e órgãos do alvo. O ser sofre 4d8 de dano (metade Corte, metade Sangue) e entra em Hemorragia Severa (2d6 de dano de Sangue contínuo no início de cada turno). Se o alvo passar no teste de resistência inicial, sofre apenas metade do dano direto e evita a hemorragia.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O dano direto inicial aumenta para 6d8 de dano (metade Corte, metade Sangue) e o dano contínuo da hemorragia aumenta para 3d6 de dano de Sangue. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alcance para Pessoal, o alvo para Você e a duração para Sustentada. Enquanto o ritual estiver ativo, seus ataques corpo a corpo causam +2d8 de dano de Sangue adicional e aplicam a Hemorragia Severa automaticamente em cada acerto. Requer 3º Círculo e Afinidade."
+    "efeito": "Este ritual cruel faz com que profundas lacerações se manifestem instantaneamente na pele e órgãos do alvo. O ser sofre 3d8+3 de dano (metade Corte, metade Sangue). No início de cada um dos turnos dele, o alvo deve realizar um teste de Fortitude: se falhar, sofre 2d4 de dano de Sangue contínuo; se passar no teste a hemorragia é estancada. Se o alvo passar no teste de resistência inicial do ritual, sofre apenas metade do dano direto e evita a hemorragia.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O dano direto inicial aumenta para 6d8+6 de dano (metade Corte, metade Sangue) e o dano contínuo da hemorragia aumenta para 2d6 de dano de Sangue. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alcance para Pessoal, o alvo para Você e a duração para Sustentada. Enquanto o ritual estiver ativo, seus ataques corpo a corpo causam +3d8+3 de dano de Sangue adicional e o alvo deve realizar um teste de Fortitude: se falhar, sofre 2d4 de dano de Sangue todo turno até passar no teste e a hemorragia é estancada. Requer 4º Círculo."
   },
   {
     "nome": "Flagelo de Sangue",
@@ -491,7 +491,7 @@
     "duracao": "Cena",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Você toca a vítima, gravando uma marca escarificada pulsante na pele dela enquanto projeta uma ordem verbal direta. Em cada rodada que o alvo desobedecer à ordem, a marca causa 4d8 de dano de Sangue e deixa o alvo Enjoado por 1 rodada. Um teste de Fortitude bem-sucedido reduz o dano à metade e evita a condição Enjoado.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alvo para 1 ser (exceto criaturas de Sangue) e o dano de punição aumenta para 6d8 de dano de Sangue. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): A duração aumenta para 1 dia. Além disso, a cada vez que o alvo falha no teste de Fortitude ao desobedecer, ele fica Debilitado além de Enjoado. Requer 4° Círculo e Afinidade."
+    "efeito": "Você toca a vítima, gravando uma marca escarificada pulsante na pele dela enquanto projeta uma ordem verbal direta (como \"não ataque a mim nem a meus aliados\", \"não saia desta sala\" ou \"largue sua arma\"). Em cada rodada que o alvo desobedecer à ordem, a marca inflige uma dor visceral e excruciante, causando 4d8 de dano de Sangue e deixando o alvo Enjoado por 1 rodada. Um teste de Fortitude bem-sucedido reduz o dano à metade e evita a condição Enjoado. Se o alvo passar no teste de resistência por dois turnos seguidos de desobediência, a marca se consome e o ritual se encerra.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alvo para 1 ser e o dano de punição aumenta para 6d8 de dano de Sangue. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Como no modo Discente, mas a duração aumenta para 1 dia. Além disso, a cada vez que o alvo falha no teste de Fortitude ao desobedecer, ele fica Debilitado além de Enjoado. Requer 4º Círculo."
   },
   {
     "nome": "Hemofagia",
@@ -504,7 +504,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude reduz à metade (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Você extrai o sangue diretamente através dos poros da pele do alvo, causando 4d6 de dano de Sangue. Você absorve essa essência vital, recuperando Pontos de Vida (PV) iguais à metade do dano total causado.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a resistência para Nenhuma. Como parte da execução do ritual, você realiza um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do seu ataque mais 4d6 de dano de Sangue do ritual, recuperando PV iguais à metade do dano total combinado. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alcance para Pessoal, o alvo para Você e a duração para Cena. Enquanto o ritual estiver ativo, uma vez por rodada você pode gastar uma ação de movimento para tocar 1 ser e causar 3d6 de dano de Sangue, recuperando PV iguais à metade do dano infligido. Requer 4° Círculo."
+    "efeito": "Você extrai o sangue diretamente através dos poros da pele do alvo, causando 4d6 de dano de Sangue. Você absorve essa essência vital, recuperando Pontos de Vida (PV) iguais à metade do dano total causado. O alvo pode fazer um teste de Fortitude para reduzir o dano à metade.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a resistência para Nenhuma. Como parte da execução do ritual, você realiza um ataque corpo a corpo contra o alvo. Se acertar, causa o dano do seu ataque mais 4d6 de dano de Sangue do ritual, recuperando PV iguais à metade do dano total combinado. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alcance para Pessoal, o alvo para Você e a duração para Cena. Enquanto o ritual estiver ativo, uma vez por rodada você pode gastar uma ação de movimento para tocar 1 ser e causar 4d6 de dano de Sangue, recuperando PV iguais à metade do dano infligido. Requer 4º Círculo."
   },
   {
     "nome": "Transfusão Vital",
@@ -517,7 +517,7 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Você toca outro ser e transfere sua própria essência vital para ele. Você escolhe perder até 15 Pontos de Vida (PV) para que o alvo recupere a mesma quantidade em PV. Você não pode ter seus PVs reduzidos a menos de 1 por efeito deste ritual.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O limite de transferência aumenta para até 30 Pontos de Vida. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O limite de transferência aumenta para até 50 Pontos de Vida. Além disso, o ritual limpa 1 condição física negativa (como Enfraquecido, Lento ou Vulnerável) do alvo abençoado pela transfusão. Requer 4º Círculo."
+    "efeito": "Você toca outro ser e transfere sua própria essência vital para ele. Você escolhe perder até 15 Pontos de Vida (PV) para que o alvo recupere a mesma quantidade em PV. Você não pode ter seus PVs reduzidos a menos de 1 por efeito deste ritual.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O limite de transferência aumenta para até 30 Pontos de Vida. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O limite de transferência aumenta para até 50 Pontos de Vida. Além disso, o ritual limpa 1 condição física negativa do alvo abençoado pela transfusão. Requer 4º Círculo."
   },
   {
     "nome": "Sede de Adrenalina",
@@ -530,7 +530,7 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Seu corpo extrapola os limites biológicos. Você pode conjurar este ritual sob duas condições (máximo de uma vez por rodada): 1) Refazer Teste: Ao falhar em Acrobacia ou Atletismo, refaz o teste usando Presença no lugar do atributo base (+1 etapa de dado); 2) Reduzir Dano: Ao sofrer dano de Impacto, reduz em 10 pontos (ficando Atordoado até o fim do seu próximo turno como efeito colateral).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A redução de dano de Impacto aumenta para 20 pontos. Se usar a reação para refazer um teste de Acrobacia ou Atletismo, recebe +2 etapas de dado na nova rolagem. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): A redução de dano aumenta para 35 pontos e aplica-se a qualquer dano físico (Corte, Impacto, Perfuração ou Balístico). Se passar no teste de Fortitude, reduz a condição Atordoado para Lento por 1 rodada. Requer 4º Círculo e Afinidade."
+    "efeito": "Seu corpo extrapola os limites biológicos em um transe de Sangue momentâneo. Você pode conjurar este ritual sob duas condições (máximo de uma vez por rodada):\n1. Refazer Teste: Ao falhar em um teste de Acrobacia ou Atletismo, você pode refazer o teste recebendo +1 etapa de dado na nova rolagem.\n2. Reduzir Dano: Ao sofrer dano de Impacto, Perfuração, Balístico e Sangue, você pode reduzir esse dano em 5 pontos.\nEfeito Colateral: Se usar o ritual para reduzir dano, no final da rodada seu corpo contorce ossos e tendões em ângulos impossíveis, deixando você Atordoado até o seu próximo turno.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A redução de dano aumenta para 10 pontos. Além disso, se usar a reação para refazer um teste de Acrobacia ou Atletismo, você recebe +2 etapas de dado na nova rolagem. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): A redução de dano de Impacto aumenta para 20 pontos. Se passar no teste de Fortitude DT 15, você reduz a condição Atordoado para apenas Lento por 1 rodada. Requer 4º Círculo."
   },
   {
     "nome": "Mapa Sanguíneo",
@@ -543,7 +543,7 @@
     "duracao": "Cena",
     "resistencia": "Vontade evita (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Você toca uma superfície e desenha um diagrama com seu próprio sangue. A mancha se expande e atua como um radar biológico em tempo real, mapeando a posição de todos os seres vivos em um raio de 1 km a partir do local tocado.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O mapa revela também o estado de saúde biológico aproximado dos alvos (Ileso, Machucado, Gravemente Ferido e Morrendo). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O alcance aumenta para 5 km e o mapa passa a ignorar bloqueios e camuflagens convencionais. Alvos que falharem sofrem -1 etapa de dado em Furtividade para se esconder. Requer 4º Círculo."
+    "efeito": "Você toca uma superfície e desenha um diagrama com seu próprio sangue. A mancha se expande e atua como um radar biológico em tempo real, mapeando a posição de todos os seres vivos em um raio de 1 km a partir do local tocado, você recebe +1 etapa no dado para testes de Percepção enquanto usa o radar. Seres que passam no teste de Vontade conseguem ocultar sua presença na percepção do mapa.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O mapa passa a pulsar em tonalidades e ritmos cardíacos diferentes para cada indivíduo rastreado. Para todos os seres que falharem no teste de resistência, o ritual revela também o estado de saúde biológico aproximado: Ileso (100% dos PV), Machucado (entre 99% e 51% dos PV), Gravemente Ferido (50% ou menos dos PV) e Morrendo (0 PV ou na condição Morrendo). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O alcance do rastreamento biológico aumenta para 5 km. Além disso, seres que falharem no teste de resistência sofrem -2 etapa de dado em testes de Furtividade para tentar se esconder de qualquer pessoa que esteja consultando o mapa. Requer 4º Círculo."
   },
   {
     "nome": "Vampirismo",
@@ -552,11 +552,11 @@
     "elemento": "Sangue",
     "execucao": "Completa",
     "alcance": "Toque",
-    "alvo": "1 pessoa (viva ou morta)",
+    "alvo": "1 pessoa",
     "duracao": "1 dia",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Transforma o corpo de uma pessoa em um banquete de memórias e sensações profanas. Consumir partes do corpo concede benefícios por 1 dia dependendo do vaso (Visão: +1 ataque; Audição: compreende idiomas e aprende 1 ritual de 1º Círculo; Paladar: recupera 3d6+3 PV; Olfato: +1 etapa de dado em rastreio; Tato: assimila proficiências da vítima).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Fortalece os efeitos (Visão: +2 ataque; Audição: rituais de até 2º Círculo; Paladar: recupera 5d6+5 PV; Olfato: +2 etapas de dado em rastreio; Tato: +2 etapas de dado na perícia). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Máxima essência (Visão: +3 ataque; Audição: rituais de até 3º Círculo; Paladar: recupera 8d6+8 PV; Olfato: +3 etapas de dado em rastreio; Tato: +3 etapas de dado na perícia). Requer 4° Círculo e Afinidade."
+    "efeito": "Você transforma o corpo de uma pessoa em um banquete de memórias e sensações profanas até o fim da duração. Um mesmo corpo só pode ser alvo deste ritual uma única vez. Qualquer pessoa que gaste 1 minuto consumindo partes do corpo seleciona 1 tipo de vaso sanguíneo para obter seus benefícios. Cada tipo de vaso só pode ser consumido uma única vez do mesmo cadáver. Os efeitos duram 1 dia (ou o que disse o efeito):\n• Vasos da Visão: Flashes da agonia do alvo concedem +1 etapa em testes de ataque.\n• Vasos da Audição: Você compreende os idiomas falados pelo alvo. Se a pessoa conjurava rituais de 1º Círculo, você pode escolher 1 ritual conhecido por ela para conjurar temporariamente durante o dia.\n• Vasos do Paladar: O fluxo vital purifica seus tecidos. Você recupera 3d6+3 PV.\n• Vasos do Olfato: Você rastreia a essência de um ser fortemente ligado ao alvo com facilidade, recebendo +1 etapa de dado em testes para rastreá-lo.\n• Vasos do Tato: Você assimila as aptidões do alvo. Se a pessoa tiver grau de proficiência em uma perícia superior ao seu, você temporariamente assume o grau dela naquela perícia. Caso já possua o mesmo grau ou superior, recebe +1 etapa de dado nos testes daquela perícia.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Aprimora o ritual. Quem consumir um tipo de vaso obtém os seguintes efeitos fortalecidos (Requer 3º Círculo):\n• Vasos da Visão: Bônus de +2 em testes de ataque.\n• Vasos da Audição: Se a pessoa conjurava rituais de até 2º Círculo, você pode escolher 1 ritual conhecido por ela para conjurar temporariamente.\n• Vasos do Paladar: Você recupera 5d6+5 PV.\n• Vasos do Olfato: Recebe +2 etapas de dado em testes para rastrear o ser ligado ao alvo.\n• Vasos do Tato: Caso absorva o grau de proficiência da vítima, o bônus para quem já possui proficiência equivalente ou superior sobe para +2 etapas de dado na perícia.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Permite extrair a essência máxima da vítima. Quem consumir um tipo de vaso obtém os seguintes efeitos (Requer 4º Círculo):\n• Vasos da Visão: Bônus de +3 em testes de ataque.\n• Vasos da Audição: Se a pessoa conjurava rituais de até 3º Círculo, você pode escolher 1 ritual conhecido por ela para conjurar temporariamente.\n• Vasos do Paladar: Você recupera 8d6+8 PV.\n• Vasos do Olfato: Recebe +3 etapas de dado em testes para rastrear o ser ligado ao alvo.\n• Vasos do Tato: Caso absorva o grau de proficiência máxima da vítima, o bônus para quem já possui proficiência equivalente ou superior sobe para +3 etapas de dado na perícia."
   },
   {
     "nome": "Ferver Sangue",
@@ -569,7 +569,7 @@
     "duracao": "Sustentada",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "O sangue no interior da vítima aquece rapidamente até entrar em ebulição. A cada turno, o alvo deve realizar um teste de Fortitude: se falhar, sofre 4d8 de dano de Sangue e fica Fraco (se passar, sofre metade do dano e evita a condição). Passar no teste por dois turnos seguidos encerra o ritual.\n\nDiscente (+2 SAN / Custo Total: 7 SAN): O dano contínuo aumenta para 6d8 de dano de Sangue e a condição em caso de falha passa a ser Debilitado. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alvo para seres escolhidos dentro do alcance curto. Cada alvo afetado faz seus testes de Fortitude individualmente. Requer 4º Círculo e Afinidade."
+    "efeito": "O sangue no interior da vítima aquece rapidamente até entrar em ebulição. No momento em que o ritual é conjurado, e no início de cada um dos turnos do alvo, ele deve realizar um teste de Fortitude. Se falhar, sofre 6d8 de dano de Sangue e fica Debilitado. Se passar, sofre metade do dano e evita a condição naquela rodada. Se o alvo passar nesse teste por dois turnos seguidos, o ritual se encerra.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alvo para seres escolhidos dentro do alcance curto. Cada alvo afetado faz seus testes de Fortitude individualmente no início de seus respectivos turnos para resistir ao dano e à condição. Requer 4º Círculo."
   },
   {
     "nome": "Forma Monstruosa",
@@ -582,7 +582,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "5 SAN",
-    "efeito": "Seu corpo transforma-se em uma besta de Sangue de tamanho Grande, concedendo +3 em testes de ataque corpo a corpo, +3 em rolagens de dano, +2 na Defesa Passiva e 20 PV temporários. Efeito Colateral: Você não pode falar nem conjurar rituais, devendo usar seu turno para avançar e atacar o ser mais próximo.\n\nDiscente (+2 SAN / Custo Total: 7 SAN): Ganha imunidade total às condições Atordoado, Fatigado, Exausto, Sangrando, Inconsciente e Envenenado. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Os bônus de combate sobem para +5 em testes de ataque e +5 em rolagens de dano, os PV temporários aumentam para 35 e o tamanho muda para Enorme. Requer 4º Círculo e Afinidade."
+    "efeito": "Seu corpo se contorce e se transforma em uma besta de Sangue. Seus equipamentos e vestimentas fundem-se à pele na forma de uma couraça biológica, e objetos segurados transformam-se em garras afiadas. Equipamentos ficam inacessíveis, mas seus bônus passivos continuam ativos. Seu tamanho muda para Grande, e você recebe +2 etapas em testes de ataque corpo a corpo, +5 em rolagens de dano, +4 na Defesa Passiva e 20 PV temporários. Além disso sua biologia hipertrofiada ganha imunidade total às condições Atordoado, Fatigado, Exausto, Sangrando, Inconsciente e Envenenado.\nEfeito Colateral: Sua mente é dominada por uma fúria cega. Você não pode falar nem conjurar rituais, devendo usar seu turno para avançar e atacar o ser mais próximo. Caso o ser mais próximo seja um aliado, você pode realizar um teste de Vontade contra a sua própria DT de Ritual: se passar, pode escolher outro alvo para atacar naquele turno.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Os bônus de combate sobem para +3 etapas em testes de ataque corpo a corpo e +7 em rolagens de dano, os PV temporários aumentam para 35 e sua categoria de tamanho muda para Enorme. Requer 4º Círculo."
   },
   {
     "nome": "Purgatório",
@@ -595,7 +595,7 @@
     "duracao": "Sustentada",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "Uma poça viscosa de sangue fervilhante brota do solo. Inimigos na área ficam Vulneráveis a dano físico. Qualquer ser que tente sair da área sofre 4d6 de dano de Sangue e deve fazer um teste de Fortitude (se falhar, permanece preso).\n\nDiscente (+2 SAN / Custo Total: 7 SAN): O solo se torna terreno difícil e o dano ao tentar sair aumenta para 6d6 de Sangue. Se falhar no teste, fica Lento até o fim do próximo turno. Requer 4º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda a área para um raio de 12m. Todos os inimigos na área sofrem 2d6 de dano de Sangue no início de seus turnos (sem teste de resistência). Requer Afinidade."
+    "efeito": "Uma poça viscosa de sangue fervilhante brota do solo na área selecionada. Inimigos dentro da área sofrem a condição Vulnerável contra danos físicos (Corte, Impacto, Perfuração e Balístico). Qualquer ser que tente se mover para fora da área sofre uma dor excruciante: recebe 6d6 de dano de Sangue e deve realizar um teste de Fortitude. Se falhar, o alvo fica Lento até o fim do próximo turno e não consegue sair do Purgatório.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda a área para um raio de 12m. Todos os inimigos dentro do Purgatório sofrem 2d6 de dano de Sangue no início de cada um dos turnos deles, além do dano e impedimento normal caso tentem sair do local. Requer 4º Círculo."
   },
   {
     "nome": "Vomitar Pestes",
@@ -608,7 +608,7 @@
     "duracao": "Sustentada",
     "resistencia": "Reflexos reduz à metade (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "Você vomita um enxame de pequenas criaturas de Sangue. No final de cada um dos seus turnos, o enxame causa 4d10 de dano de Sangue a qualquer ser dentro do seu espaço. Pode mover o enxame até 12m com uma ação de movimento.\n\nDiscente (+2 SAN / Custo Total: 7 SAN): Qualquer alvo que falhar no teste de Reflexos fica Agarrado pelo enxame. Requer 3° Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): O enxame cresce para a categoria Enorme (cubo de 6m de lado), ganha deslocamento de voo de 18m e o dano aumenta para 6d10 de Sangue. Requer 4º Círculo e Afinidade."
+    "efeito": "Você vomita uma torrente profana de pequenas criaturas de Sangue que forma um enxame em um ponto adjacente à sua escolha. O enxame pode ocupar o espaço de outros seres e não impede a passagem. No final de cada um dos seus turnos, o enxame causa 4d10 de dano de Sangue a qualquer ser dentro do seu espaço (Reflexos reduz à metade). Você pode gastar uma ação de movimento para mover o enxame até 12m. Além disso, qualquer alvo que falhar no teste de Reflexos contra o dano do enxame fica Agarrado (as criaturas escalam e cobrem o corpo da vítima). O alvo pode gastar uma ação padrão para realizar um teste de Atletismo ou Acrobacia contra a DT do ritual para se libertar. Se você mover o enxame para longe do alvo, ele se liberta automaticamente.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): O enxame cresce para a categoria Enorme (cubo de 6m de lado) e ganha deslocamento de voo de 18m. O dano do enxame aumenta para 6d10 de dano de Sangue. Requer 4º Círculo."
   },
   {
     "nome": "Odor da Caçada",
@@ -616,12 +616,12 @@
     "tier": "3° Círculo",
     "elemento": "Sangue",
     "execucao": "Padrão",
-    "alcance": "Pessoal",
-    "alvo": "Você",
+    "alcance": "Toque",
+    "alvo": "1 ser",
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "5 SAN",
-    "efeito": "Você recebe Faro para rastrear alvos pelo cheiro (ignorando camuflagem e escuridão). Em cenas de perseguição, recebe +2 etapas de dado em Atletismo e não perde PV por esforço extra. Efeito Colateral: Fica Fatigado na cena seguinte até alimentar-se.\n\nDiscente (+2 SAN / Custo Total: 7 SAN): Muda o alcance para Toque e o alvo para 1 ser. Requer 3° Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alcance para Curto (9m) e o alvo para até 5 seres escolhidos. Todos recebem Faro e os bônus de perseguição. Requer 4º Círculo e Afinidade."
+    "efeito": "O ser tem seu nariz enrugado, suas pupilas dilatadas e os odores do ambiente tornam-se visíveis à mente. Ele recebe Faro. Além disso, em cenas de perseguição, recebe +2 etapas de dado em testes de Atletismo e não perde Pontos de Vida (PV) ao realizar ações de esforço extra para alcançar a presa ou escapar do caçador.\nEfeito Colateral: O consumo metabólico extremo cobra seu preço. Na cena seguinte ao término do ritual, seu corpo entra em estado de fome e sede intensas, aplicando a condição Fatigado até que você consuma refeição e água adequadas.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alcance para Curto (9m) e o alvo para até 5 seres escolhidos. Todos os alvos afetados recebem Faro, +2 etapas de dado em Atletismo em perseguições e a imunidade ao custo de PV por esforço extra. Requer 4º Círculo."
   },
   {
     "nome": "Capturar o Coração",
@@ -633,8 +633,8 @@
     "alvo": "1 pessoa",
     "duracao": "Cena",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "7 SAN",
-    "efeito": "Desperta uma paixão obsessiva no alvo. No início de cada turno, o alvo faz teste de Vontade; se falhar, gasta seu turno para ajudá-lo e protegê-lo. Passar no teste por dois turnos seguidos quebra o ritual.\n\nDiscente (+3 SAN / Custo Total: 10 SAN): A vítima sofre -1 etapa de dado nos testes de Vontade. Se falhar enquanto houver aliados tentando atacá-lo, usará a reação para interceptar o ataque contra você ou atacará o próprio aliado. Requer Afinidade."
+    "custo": "10 SAN",
+    "efeito": "Você desperta uma paixão absoluta no alvo, fazendo com que ele deseje agradá-lo a todo custo, mesmo que isso signifique se virar contra seus próprios aliados. No início de cada um dos turnos dele, o alvo deve realizar um teste de Vontade com -1 etapa de dado para cada turno no efeito do ritual. Se falhar, gasta seu turno agindo para ajudá-lo e protegê-lo da melhor forma possível. Se o alvo passar no teste por dois turnos seguidos, o efeito do ritual é quebrado e se encerra."
   },
   {
     "nome": "Invólucro de Carne",
@@ -645,9 +645,9 @@
     "alcance": "Curto (9m)",
     "alvo": "1 clone seu",
     "duracao": "Cena",
-    "resistencia": "Nenhum (Percepção opõe a DT para identificar)",
-    "custo": "7 SAN",
-    "efeito": "Cria um clone exato do seu corpo feito de carne e sangue com as mesmas estatísticas de combate. Pode emitir ordens simples com ação de movimento ou assumir controle direto em transe.\n\nDiscente (+3 SAN / Custo Total: 10 SAN): O clone age automaticamente no final do seu turno. Se for destruído, explode em lâminas rubras causando 4d8 de dano de Sangue aos seres adjacentes. Requer 4º Círculo e Afinidade."
+    "resistencia": "Reflexos Parcial",
+    "custo": "10 SAN",
+    "efeito": "Você manifesta uma poça de sangue fervilhante no chão, da qual se ergue uma cópia exata do seu corpo. A cópia possui a mesma aparência e estatísticas de combate (PV, Defesa e ataques), surgindo equipada com réplicas de todos os seus itens e armas mundanas. A cópia não possui consciência (Intelecto e Presença nulos) e não age por conta própria. A réplica adquire autonomia biológica e responde diretamente aos seus impulsos neurais. Você não precisa gastar ações para emitir ordens simples: a cópia age automaticamente no final do seu turno seguindo sua vontade mental. No final do seu turno, a cópia cumpre a ordem da melhor forma possível, sem medir perigos. Alternativamente, no início do seu turno, você pode entrar em transe para assumir o controle direto da cópia, usando as ações e sentidos dela no seu lugar. Qualquer ser que interagir com o clone pode fazer um teste de Percepção contra a sua DT de Ritual para perceber que se trata de uma réplica de carne. A cópia se desfaz em sangue coagulado se seus PVs forem reduzidos a 0 ou se ela sair do alcance do ritual, além disso, se a cópia for destruída, a poça de sangue coagulado explode em lâminas e espinhos rubros, causando 4d8 de dano de Sangue a todos os seres adjacentes a ela."
   },
   {
     "nome": "Vínculo de Sangue",
@@ -659,8 +659,8 @@
     "alvo": "1 ser",
     "duracao": "Cena",
     "resistencia": "Fortitude anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "7 SAN",
-    "efeito": "Entrelaça a vitalidade de ambos. Sempre que você sofrer dano, o alvo faz um teste de Fortitude; se falhar, você sofre apenas metade do dano e o alvo recebe a outra metade. Pode ser usado em modo inverso em um aliado voluntário para absorver metade do dano que ele receberia.\n\nDiscente (+3 SAN / Custo Total: 10 SAN): No modo nocivo, o alvo sofre -1 etapa de dado em Fortitude. No modo defensivo em aliado, você ganha RD 5 aplicada à parcela de dano transferida. Requer 4º Círculo e Afinidade."
+    "custo": "10 SAN",
+    "efeito": "Você manifesta um símbolo profano pulsante no seu corpo e no corpo do alvo, criando uma ligação vascular e paranormal quase inquebrável que entrelaça a vitalidade de ambos. Sempre que você sofrer dano, o alvo realiza um teste de Fortitude com -1 etapa de dado: se falhar, você sofre apenas metade do dano e o alvo recebe a metade restante (do mesmo tipo). Se passar no teste, o vínculo falha naquela instância e você recebe o dano integral.\n\nAlternativamente, você pode conjurar o ritual com efeito inverso em um aliado voluntário (sem necessidade de teste de resistência), fazendo com que você passe a absorver metade de todo o dano que o alvo receberia durante a cena. Quando absorver essa parcela de dano transferida do seu parceiro, você recebe Redução de Dano (RD) 5 aplicada exclusivamente contra ela."
   },
   {
     "nome": "Martírio de Sangue",
@@ -672,8 +672,8 @@
     "alvo": "Você",
     "duracao": "Permanente (até o fim da cena)",
     "resistencia": "Nenhuma",
-    "custo": "7 SAN",
-    "efeito": "Converte sua humanidade em uma monstruosidade bestial. Até o fim da cena, recebe Faro, Visão no Escuro, Cura Acelerada 5, +5 em testes de ataque e rolagens de dano corpo a corpo, +5 na Defesa Passiva e 30 PV temporários. Perda Total: Ao término da cena, você perde o controle permanentemente e se torna uma criatura de Sangue de forma definitiva.\n\nDiscente (+3 SAN / Custo Total: 10 SAN): Bônus sobem para +8 em ataques e dano corpo a corpo, +8 na Defesa, Cura Acelerada 10 e 50 PV temporários. A perda do personagem ao final permanece irreversível. Requer 4º Círculo e Afinidade."
+    "custo": "10 SAN",
+    "efeito": "Você realiza o sacrifício supremo e devastador ao Sangue, convertendo sua humanidade em uma monstruosidade bestial. Músculos se rasgam, ossos projetam-se para fora da pele e sua epiderme se transforma em uma couraça rubra rígida.\n\nAté o fim da cena, você recebe Faro, Visão no Escuro, Cura Acelerada 10, +8 em testes de ataque e rolagens de dano corpo a corpo, +8 na Defesa Passiva e 50 PV temporários. Seus ataques desarmados passam a causar +1 dado de dano do mesmo tipo e são considerados letais (causando dano de Corte, Impacto ou Perfuração, à sua escolha ao atacar).\n\nEfeito Colateral e Perda Total: Enquanto o ritual estiver ativo, você é incapaz de realizar ações que exijam foco ou concentração (como conjurar rituais) e sofre -3 etapas de dado em testes de interações sociais (Diplomacia, Enganação, etc.). A cada rodada, sua mente é devorada pelo Outro Lado. Quando a cena em que o ritual foi conjurado chegar ao fim, você perde completamente o controle de suas ações e se torna permanentemente uma criatura de Sangue, sacrificando seu personagem para o Outro Lado de forma irreversível."
   },
   {
     "nome": "Cicatrização",
@@ -686,7 +686,7 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você acelera localmente o fluxo do tempo sobre os tecidos do alvo. Cortes se fecham e ossos se alinham em instantes. O alvo recupera 2d8+3 PV, mas envelhece 1 ano instantaneamente.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Acelera ainda mais o processo regenerativo. A cura aumenta para 4d8+5 PV (o envelhecimento permanece em 1 ano). Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Curto (9m) e o alvo para seres escolhidos. A maré temporal recupera 6d8+8 PV de cada alvo selecionado. Cada ser afetado envelhece 1 ano. Requer 4º Círculo e Afinidade."
+    "efeito": "Você acelera localmente o fluxo do tempo sobre os tecidos do alvo. Cortes se fecham e ossos se alinham em instantes. O alvo recupera 2d8+3 PV, mas envelhece 1 ano instantaneamente.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Acelera ainda mais o processo regenerativo. A cura aumenta para 3d8+5 PV. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Curto (9m) e o alvo para até 3 seres escolhidos. A maré temporal recupera 4d8+8 PV de cada alvo selecionado. Cada ser afetado envelhece 1 ano. Requer 3º Círculo."
   },
   {
     "nome": "Consumir Manancial",
@@ -696,10 +696,10 @@
     "execucao": "Padrão",
     "alcance": "Pessoal",
     "alvo": "Você",
-    "duracao": "Instantânea / PV temporários duram até o fim da cena",
-    "resistencia": "Nenhuma (ou Fortitude reduz à metade no Verdadeiro)",
+    "duracao": "Instantânea",
+    "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você drena o tempo de vida do ambiente ao seu redor murchando plantas, definhando pequenos insetos e secando o solo para revestir seu corpo com uma camada protetora de lodo temporal. Você recebe 2d6+2 de PV temporários. Esses pontos desaparecem ao final da cena.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Os pontos de vida temporários recebidos aumentam para 4d6+4 de PV temporários. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para Área: esfera com 6m de raio centrada em você e a resistência para Fortitude reduz à metade. Drena a vitalidade de todos os seres vivos na área: cada afetado sofre 3d6 de dano de Morte e você recebe PV temporários iguais à metade do dano total causado (até um teto de 30 PV temporários). Requer 3º Círculo e Afinidade."
+    "efeito": "Você drena o tempo de vida do ambiente ao seu redor murchando plantas, definhando pequenos insetos e secando o solo para revestir seu corpo com uma camada protetora de lodo temporal. Você recebe 2d6+2 de PV temporários. Esses pontos de vida temporários não acumulam com outros rituais ou habilidades e desaparecem ao final da cena.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): A drenagem se torna mais agressiva. Os pontos de vida temporários recebidos aumentam para 4d6+4 de PV temporários. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para Área: esfera com 6m de raio centrada em você e a resistência para Fortitude reduz à metade. Em vez de sugar apenas a matéria vegetal e o solo, você drena diretamente a vitalidade de todos os seres vivos na área. Cada afetado sofre 3d6 de dano de Morte e você recebe pontos de vida temporários iguais à metade do dano total causado. Requer 3º Círculo."
   },
   {
     "nome": "Decadência",
@@ -712,7 +712,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude reduz à metade (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Espirais de névoa e lodo temporal envolvem sua mão, acelerando o envelhecimento e o apodrecimento dos tecidos do alvo ao tocá-lo. O alvo sofre 2d8+2 de dano de Morte.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda a resistência para Nenhuma. Como parte da execução do ritual, você imbui as espirais de decadência em uma arma e realiza um ataque corpo a corpo contra o alvo. Se acertar o ataque, causa o dano normal da arma somado a 3d8+3 de dano de Morte. Requer 2° Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Pessoal, o alvo para Área: explosão com 6m de raio centrada em você e a resistência para Fortitude reduz à metade. Cauda 6d8+6 de dano de Morte a todos os seres na área. Requer 3º Círculo e Afinidade."
+    "efeito": "Espirais de névoa e lodo temporal envolvem sua mão, acelerando o envelhecimento e o apodrecimento dos tecidos do alvo ao tocá-lo. O alvo sofre 2d8+2 de dano de Morte (Fortitude reduz à metade).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda a resistência para Nenhuma. Como parte da execução do ritual, você imbui as espirais de decadência em uma arma e realiza um ataque corpo a corpo contra o alvo. Se acertar o ataque, causa o dano normal da arma somado a 3d8+3 de dano de Morte. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Pessoal, o alvo para Área: explosão com 6m de raio centrada em você e a resistência para Fortitude reduz à metade. Espirais de lodo irrompem do seu corpo e definham todos os seres na área, causando 6d8+6 de dano de Morte. Requer 3º Círculo."
   },
   {
     "nome": "Definhar",
@@ -725,7 +725,7 @@
     "duracao": "Cena",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Você dispara uma lufada de cinzas e poeira temporal que drena a vitalidade do alvo. O alvo fica Fatigado. Se passar no teste de Fortitude, evita a fadiga e fica apenas Vulnerável.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Em vez do efeito base, o alvo fica Exausto. Se passar no teste de Fortitude, em vez disso fica Fatigado. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Como na versão Discente (aplicando o estado Exausto ou Fatigado caso passe), mas muda o alvo para até 5 seres escolhidos no alcance. Além disso, alvos que fiquem Exaustos por este ritual sofrem -1 etapa de dado em testes de resistência físicos enquanto durar a condição. Requer 3º Círculo e Afinidade."
+    "efeito": "Você dispara uma lufada de cinzas e poeira temporal que drena a vitalidade do alvo. O alvo fica Fatigado. Se passar no teste de Fortitude, evita a fadiga e fica apenas Vulnerável.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O desgaste físico atinge camadas mais profundas. Em vez do efeito base, o alvo fica Exausto. Se passar no teste de Fortitude, em vez disso fica Fatigado. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Como na versão Discente (aplicando o estado Exausto ou Fatigado caso passe), mas muda o alvo para até 5 seres escolhidos no alcance. Além disso, alvos que fiquem Exaustos por este ritual sofrem -1 etapa de dado em testes de resistência físicos enquanto durar a condição. Requer 3º Círculo."
   },
   {
     "nome": "Espirais da Perdição",
@@ -738,7 +738,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Espirais cinzentas de tempo condensado surgem no corpo do alvo, tornando suas reações pesadas e imprecisas. O alvo sofre -1 etapa de dado em testes de ataque pela duração do ritual.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O alvo sofre -2 etapas de dado em testes de ataque. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para seres escolhidos. Todos os alvos selecionados na área sofrem -2 etapas de dado em testes de ataque. Requer 3º Círculo e Afinidade."
+    "efeito": "Espirais cinzentas de tempo condensado surgem no corpo do alvo, tornando suas reações pesadas e imprecisas. O alvo sofre -2 em testes de ataque pela duração do ritual.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): A desaceleração temporal torna-se mais agressiva. O alvo sofre -1 etapas de dado em testes de ataque. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para seres escolhidos. Todos os alvos selecionados na área sofrem -2 etapas de dado em testes de ataque. Requer 3º Círculo."
   },
   {
     "nome": "Nuvem de Cinzas",
@@ -751,7 +751,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Uma nuvem espessa de fuligem e cinzas temporais eleva-se, obscurecendo totalmente a visão no local. Seres a até 1,5m possuem Camuflagem Leve; seres a 3m ou mais possuem Camuflagem Total.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Os alvos selecionados ao conjurar conseguem enxergar perfeitamente através das cinzas, ignorando as penalidades de camuflagem. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Qualquer ser dentro da área tem seu deslocamento reduzido para 3m e sofre -1 etapa de dado em testes de ataque devido à resistência física da névoa. Requer 3º Círculo e Afinidade."
+    "efeito": "Uma nuvem espessa de fuligem e cinzas temporais eleva-se de um ponto escolhido no alcance, obscurecendo totalmente a visão no local. Seres a até 1,5m de distância dentro da nuvem possuem Camuflagem Leve; seres a 3m ou mais possuem Camuflagem Total. Um vento forte dispersa a nuvem em 4 rodadas, enquanto um vendaval a dissipa em 1 rodada. O ritual não funciona debaixo d'água.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Ao conjurar o ritual, você escolhe seres dentro do alcance. Os alvos selecionados conseguem enxergar perfeitamente através das cinzas, ignorando as penalidades de camuflagem impostas pela nuvem. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): A nuvem ganha densidade temporal, tornando-se pesada e quase sólida. Qualquer ser dentro da área tem seu deslocamento reduzido para 3m e sofre -1 etapa de dado em testes de ataque devido à resistência física da névoa cinzenta. Requer 3º Círculo."
   },
   {
     "nome": "Apagar as Luzes",
@@ -761,10 +761,10 @@
     "execucao": "Padrão",
     "alcance": "Pessoal / Fontes de luz em Alcance Curto (9m)",
     "alvo": "Você / Fontes de luz ao redor",
-    "duracao": "Instantânea (efeitos de iluminação e Visão no Escuro duram até o fim da cena)",
+    "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Todas as fontes de luz em Alcance Curto se apagam imediatamente. Obstáculos temporários criados pelo ritual permanecem travados até o fim da cena. Você recebe Visão no Escuro até o término da cena.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O alcance para apagar e suprimir fontes de luz se expande para Longo (36m) ao redor de você. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Como na versão Discente, mas além de você, até 5 seres escolhidos dentro do alcance também recebem Visão no Escuro até o final da cena. Requer 3º Círculo e Afinidade."
+    "efeito": "Você invoca a escuridão úmida e sufocante da Morte. Todas as fontes de luz (naturais ou paranormais) situadas em Alcance Curto (9m) de você se apagam imediatamente, criando um ambiente de penumbra ou escuridão total. A manifestação é dramática: lâmpadas estouram, velas se apagam, portas e janelas se fecham com violência ou nuvens densas bloqueiam o sol. Obstáculos temporários criados pelo ritual permanecem travados de forma sobrenatural até o fim da cena (como uma janela emperrada ou uma nuvem estática). Além disso, você recebe Visão no Escuro até o término da cena.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O alcance para apagar e suprimir fontes de luz se expande para Longo (36m) ao redor de você. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Como na versão Discente, mas além de você, até 5 seres escolhidos dentro do alcance também recebem Visão no Escuro até o final da cena. Requer 3º Círculo."
   },
   {
     "nome": "Desacelerar Impacto",
@@ -777,7 +777,7 @@
     "duracao": "Até chegar ao solo ou Cena",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Reduz a velocidade de queda do alvo para 18m por rodada, anulando completamente qualquer dano de queda. Se o alvo for um projétil em trajetória descendente, faz com que ele cause metade do dano normal.\n\nVerdadeiro (+2 SAN / Custo Total: 5 SAN): Aumenta o número de alvos para seres ou objetos somando até 100 espaços. Além disso, se conjurado contra projéteis balísticos ou de artilharia caindo na área, reduz o dano a um quarto do normal. Requer 3º Círculo e Afinidade."
+    "efeito": "Você envolve o alvo em uma aura de lodo desacelerador, estendendo o tempo de queda. A velocidade de queda do alvo é reduzida para 18m por rodada o suficiente para anular completamente qualquer dano de queda. Por ser uma Reação, você pode conjurar este ritual no instante exato em que você ou um aliado começam a cair. Se o alvo for um projétil em trajetória descendente ou arremessado de uma grande altura (como um escombro caindo de um prédio ou uma pedra lançada por uma armadilha), a perda de cinética faz com que ele cause metade do dano normal. Este ritual afeta apenas alvos em queda livre ou trajetórias gravitacionais similares; não é capaz de frear um golpe de combate corpo a corpo ou o ataque rasante de um inimigo voador.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Este ritual passa a afetar alvos como golpe de combate corpo a corpo ou o ataque a distância de um inimigo. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): A massa temporal expande-se. Aumenta o número de alvos para seres ou objetos somando até 100 espaços. Além disso, se conjurado contra projéteis, o dano do impacto é reduzido a um quarto do normal. Requer 4º Círculo."
   },
   {
     "nome": "Eco Espiral",
@@ -787,10 +787,10 @@
     "execucao": "Padrão",
     "alcance": "Curto (9m)",
     "alvo": "1 ser",
-    "duracao": "2 rodadas",
+    "duracao": "N rodadas (mínimo 2)",
     "resistencia": "Fortitude reduz à metade (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Você molda uma efigie efêmera do alvo. No 1º turno, gasta ação padrão para se concentrar e registrar o dano que o alvo sofre. No 2º turno, gasta ação padrão para descarregar: o alvo sofre dano de Morte igual ao total de dano recebido durante a rodada de concentração.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alvo para até 5 seres no alcance, replicando o dano acumulado individualmente em cada um. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração para 3 rodadas. Você se concentra na 1ª e na 2ª rodada acumulando todo o dano recebido e descarrega na 3ª rodada. Requer 4º Círculo e Afinidade."
+    "efeito": "Você molda entre suas mãos um boneco efêmero do alvo feito de cinzas e lodo temporal, conectando o presente do inimigo ao seu passado imediato.\n• 1º Turno (Concentração): No início do seu próximo turno após a conjuração, você deve gastar uma ação padrão para se concentrar na cópia (registrando todo o dano que o alvo sofre durante essa rodada); caso contrário, o ritual se dissipa sem efeito. Você pode repetir essa fase e acumular mais dano, mas precisa gastar 1 SAN para sustentar o ritual.\n• 2º Turno (Descarga): No início do seu turno, você gasta uma ação padrão para colapsar o efígie. O alvo sofre dano de Morte igual ao total de dano recebido durante a(s) rodada(s) de concentração (Fortitude reduz à metade). Se não gastar a ação para descarregar, o ritual se encerra sem causar dano.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alvo para até 5 seres no alcance. Você molda múltiplas efígies de cinza; na rodada de descarga, o dano acumulado individualmente em cada um é replicado como dano de Morte. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração para 3 rodadas. O ciclo de acúmulo se expande: você gasta ações padrão para se concentrar na 1ª e na 2ª rodada após a conjuração, acumulando todo o dano que o alvo sofreu durante esses dois turnos inteiros. Na 3ª rodada, você gasta uma ação padrão para descarregar, causando a soma de todo o dano acumulado em ambas as rodadas como dano de Morte, sem direito a um teste de resistência do alvo. Requer 4º Círculo."
   },
   {
     "nome": "Paradoxo",
@@ -803,7 +803,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude reduz à metade (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Desencadeia uma implosão de realidades contraditórias, causando 4d6+4 de dano de Morte a todos os seres na área.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a área para esfera com 1,5m de diâmetro e a duração para Cena. Cria uma esfera flutuante que causa 3d6 de dano de Morte a qualquer ser que inicie o turno ou entre no espaço dela (pode ser movida até 9m com ação de movimento). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O dano base aumenta para 8d6+8 de Morte em área. Seres reduzidos a 0 PV devem fazer teste de Fortitude ou são reduzidos instantaneamente a cinzas, morrendo sem testes de morte. Requer 4º Círculo e Afinidade."
+    "efeito": "Você desencadeia um colapso no fluxo do tempo em um Ponto Focal, gerando uma implosão de realidades contraditórias. O ritual causa 4d6+4 de dano de Morte a todos os seres na área (Fortitude reduz à metade).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a área para Efeito: esfera com 1,5m de diâmetro e a duração para Cena. Em vez da implosão instantânea, cria uma esfera flutuante de emanações espirais sibilantes. Qualquer ser que inicie o turno ou entre no espaço da esfera sofre 3d6 de dano de Morte (Fortitude reduz à metade). Você pode gastar uma ação de movimento para deslocar a esfera até 9m em qualquer direção. Um ser só pode sofrer dano da esfera uma vez por rodada. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): A distorção atinge níveis catastróficos. O dano base da implosão aumenta para 8d6+8 de dano de Morte em área. Seres reduzidos a 0 PV por este dano devem realizar um teste de Fortitude contra a DT do ritual: se falharem, são instantaneamente reduzidos a cinzas e dejetos temporais, morrendo sem direito a testes de morte. Requer 4º Círculo."
   },
   {
     "nome": "Miasma Entrópico",
@@ -816,7 +816,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "3 SAN",
-    "efeito": "Projeta uma explosão instantânea de emanações cinzentas. Seres na área sofrem 3d8+3 de dano de Morte e ficam Enjoados por 1 rodada (sucesso reduz à metade e evita a condição).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O dano aumenta para 5d8+5 de dano de Morte. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração para 3 rodadas. A nuvem permanece na área; qualquer ser que iniciar seu turno nela sofre 5d8+5 de dano de Morte e deve fazer o teste para não ficar Enjoado. Requer 3º Círculo e Afinidade."
+    "efeito": "Você projeta uma explosão instantânea de emanações cinzentas e corrosivas que decompõem a matéria e aceleram o desgaste orgânico. Seres na área sofrem 3d8+3 de dano de Morte e ficam Enjoados por 1 rodada. Se passarem no teste de Fortitude, sofrem metade do dano e evitam a condição.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A densidade da decomposição se intensifica. O dano da Morte aumenta para 5d8+5 de dano de Morte (Fortitude reduz à metade e evita o enjoamento). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração para 3 rodadas. A nuvem miasmática permanece pairando na área. Além da explosão inicial (causando 5d8+5 de dano de Morte), qualquer ser que iniciar seu turno dentro da nuvem sofre o dano do ritual novamente e deve fazer o teste de Fortitude para não ficar Enjoado por 1 rodada. Requer 4º Círculo."
   },
   {
     "nome": "Velocidade Mortal",
@@ -829,7 +829,7 @@
     "duracao": "Sustentada",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Você comprime o fluxo temporal ao redor do alvo. O alvo recebe 1 ação de movimento adicional por turno (não pode ser convertida em ações de ataque ou conjuração).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Em vez do efeito base, o alvo recebe 1 ação padrão adicional por turno (pode ser usada para ataques/habilidades, mas não para conjurar rituais). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alvo para seres escolhidos no alcance. Todos recebem 1 ação padrão adicional por turno (exceto para conjurar). Requer 4º Círculo e Afinidade."
+    "efeito": "Você comprime o fluxo temporal ao redor do alvo, fazendo-o mover-se em uma velocidade imperceptível para o mundo ao redor. O alvo recebe 1 ação de movimento adicional por turno. Esta ação pode ser usada para se deslocar, levantar-se, sacar itens ou manipular objetos, mas não pode ser convertida em ações de ataque ou conjuração.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A aceleração do tempo torna-se total. Em vez do efeito base, o alvo recebe 1 ação padrão adicional por turno. Essa ação extra pode ser usada para realizar ataques, usar habilidades ou interagir com o ambiente, mas não pode ser usada para conjurar rituais. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alvo para seres escolhidos no alcance. Todos os alvos selecionados recebem 1 ação padrão adicional por turno (com a restrição de não poder ser utilizada para conjurar rituais). Requer 4º Círculo."
   },
   {
     "nome": "Língua Morta",
@@ -842,7 +842,7 @@
     "duracao": "Sustentada (até 3 rodadas)",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Reanima um cadáver para responder a 1 pergunta por rodada em que for sustentado (máximo 3 perguntas). Ao término da terceira resposta, o cadáver se transforma em um Esqueleto de Lodo hostil.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Aumenta o limite de sustentação para 4 rodadas (4 perguntas). Ao final, o cadáver se transforma em um Enraizado. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Aumenta o limite de sustentação para 5 rodadas (5 perguntas). Ao final, o cadáver se transforma em uma Marionete. Requer 4º Círculo e Afinidade."
+    "efeito": "Você infunde o lodo da Morte no interior de um cadáver humano, reanimando-o de forma grotesca para extrair ecos do seu passado. O cadáver não retorna à vida, mas suas memórias residuais reagem à sua presença. O cadáver é capaz de responder a 1 pergunta por rodada em que o ritual for sustentado, até o limite de 3 rodadas (3 perguntas). Se você interromper a sustentação antes da terceira pergunta, o corpo se dissolve em uma poça de lodo negro. Contudo, ao término da terceira resposta, a Morte consome os restos e o cadáver se metamorfoseia em um Esqueleto de Lodo hostil. As respostas não exigem testes de perícia, mas sua clareza e forma dependem do estado de preservação do corpo e da interpretação do Mestre:\n• Corpos severamente danificados ou sem cordas vocais: Respondem através de espasmos violentos, movimentos corporais ou virando o crânio em direção a fotos/objetos.\n• Corpos em bom estado: Podem emitir palavras distorcidas ou pronunciadas de trás para frente, expelidas junto com jorros de lodo.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O tempo de extração temporal expande-se. Aumenta o limite de sustentação para 4 rodadas (4 perguntas). Ao final da quarta resposta, em vez de um Esqueleto de Lodo, o cadáver é consumido e se transforma em um Enraizado. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): A manifestação atinge seu ápice de controle e terror. Aumenta o limite de sustentação para 5 rodadas (5 perguntas). Ao final da quinta resposta, a massa temporal reestrutura os tecidos do corpo, transformando o cadáver em uma Marionete. Requer 4º Círculo."
   },
   {
     "nome": "Capturar Momento",
@@ -853,9 +853,9 @@
     "alcance": "Médio (18m)",
     "alvo": "Esfera com 18m de raio centrada no símbolo",
     "duracao": "Permanente até ser dissipado",
-    "resistencia": "Nenhum (ou Fortitude reduz à metade no Discente/Verdadeiro)",
+    "resistencia": "Nenhum",
     "custo": "3 SAN",
-    "efeito": "Marca uma superfície com uma espiral invisível da Morte que grava imagens e sons em uma esfera de 18m. Gastando uma Ação Padrão, você vê e ouve em tempo real tudo o que ocorre na área (máximo 3 símbolos ativos).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Permite gastar uma Ação Padrão à distância para colapsar a marca em uma carga entrópica, causando 4d6+4 de dano de Morte na área. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Intensifica o dano da explosão para 8d6+8 de dano de Morte. Requer 4º Círculo e Afinidade."
+    "efeito": "Você marca uma superfície ou local dentro do alcance com uma espiral invisível da Morte. Apenas seres que realizarem um teste de Percepção ou Ocultismo contra a DT do seu ritual conseguem notar a presença da marca. O símbolo grava o fluxo temporal, captando imagens e sons em uma esfera de 18m de raio ao seu redor. Ao gastar uma Ação Padrão, você entra em sintonia com a marca e consegue ver e ouvir em tempo real tudo o que ocorre na área, independentemente da distância em que você esteja do local. Você pode manter no máximo 3 símbolos ativos simultaneamente; se criar um quarto, a marca mais antiga se dissipa automaticamente. Você também pode dissipar qualquer símbolo à sua escolha como uma Ação Livre.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Acrescenta a opção de gastar uma Ação Padrão à distância para colapsar a marca em uma carga entrópica. A explosão repentina de lodo causa 4d6+4 de dano de Morte em todos os seres na área de 18m de raio (Fortitude reduz à metade). O símbolo é destruído após detonar. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Como na versão Discente, mas a violenta ruptura temporal intensifica o dano da explosão para 8d6+8 de dano de Morte (Fortitude reduz à metade). Requer 4º Círculo."
   },
   {
     "nome": "Âncora Temporal",
@@ -868,7 +868,7 @@
     "duracao": "Cena",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "No início de cada turno, o alvo faz um teste de Vontade: se falhar, fica Imobilizado naquele turno. Passar no teste por dois turnos seguidos encerra o ritual.\n\nDiscente (+3 SAN / Custo Total: 8 SAN): Além de impedir o deslocamento em caso de falha, o alvo sofre -1 etapa de dado em testes de Reflexos e Defesa. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alvo para seres escolhidos no alcance. Todos realizam o teste de Vontade individualmente. Requer 4º Círculo e Afinidade."
+    "efeito": "Uma aura pesada de espirais escuras manifesta-se sobre o alvo, prendendo seus passos ao momento presente. No início de cada um dos turnos dele, o alvo deve realizar um teste de Vontade:\n• Falha: O alvo fica Imobilizado naquele turno, incapaz de realizar qualquer tipo de deslocamento (ele ainda pode executar ações normais, como atacar ou conjurar, mas não pode mudar de posição).\n• Sucesso: O alvo consegue romper a inércia e se deslocar normalmente naquele turno.\nSe o alvo passar no teste de Vontade por dois turnos seguidos, o enlace da Morte se rompe completamente e o ritual se encerra.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alvo para seres escolhidos no alcance. Todos os alvos selecionados são envolvidos pelas auras espiraladas, realizando seus testes de Vontade individualmente no início de cada um de seus turnos. Requer 4º Círculo."
   },
   {
     "nome": "Poeira da Podridão",
@@ -881,7 +881,7 @@
     "duracao": "Sustentada",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "Manifesta uma nuvem de poeira fétida. Ao conjurar e manter sustentado, seres e objetos na área sofrem 4d6+4 de dano de Morte por turno (Fortitude reduz à metade). Falhar no teste impede o alvo de recuperar PV de qualquer fonte por 1 rodada.\n\nDiscente (+3 SAN / Custo Total: 8 SAN): O dano aumenta para 6d6+6 de Morte e ignora a RD de objetos inanimados não mágicos. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): O dano aumenta para 8d6+8 de Morte. Alvos que falharem no teste ficam Vulneráveis até o final do próximo turno deles. Requer 4º Círculo e Afinidade."
+    "efeito": "Você manifesta uma nuvem densa de fuligem e poeira fétida que corrói e decompõe aceleradamente a matéria orgânica e inorgânica. Ao conjurar o ritual e no início de cada um dos seus turnos em que mantiver a sustentação, todos os seres e objetos na área sofrem 4d6 + 4 de dano de Morte (Fortitude reduz à metade). Alvos que falharem no teste de resistência entram em estado de necrose temporária, ficando impossibilitados de recuperar PV de qualquer fonte (rituais, habilidades ou itens) por 1 rodada.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): A decomposição atinge o nível atômico. O dano por turno aumenta para 8d6+8 de dano de Morte. Além de não poderem recuperar PV, alvos que falharem no teste de Fortitude ficam Vulneráveis até o final do próximo turno deles. Requer 4º Círculo."
   },
   {
     "nome": "Tentáculos de Lodo",
@@ -894,7 +894,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma (testes opostos de manobra)",
     "custo": "5 SAN",
-    "efeito": "Ergue tentáculos de lodo tornando a área Terreno Difícil. Em cada turno, realiza teste de Agarrar (usando Ocultismo): sucesso em alvo livre o Deixa Agarrado; sucesso em alvo já agarrado causa 4d6 de dano (metade Impacto, metade Morte).\n\nDiscente (+3 SAN / Custo Total: 8 SAN): O dano ao esmagar aumenta para 6d6 de dano. Alvos agarrados sofrem -1 etapa de dado para tentar se soltar. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda a área para raio de 9m e o dano de esmagamento para 8d6. Requer 4º Círculo e Afinidade."
+    "efeito": "Uma fenda sombria abre-se no solo, do qual erguem-se tentáculos negros e viscosos feitos de puro lodo da Morte. A área afetada torna-se Terreno Difícil. Ao conjurar o ritual e no início de cada um dos seus turnos, você realiza um teste da manobra Agarrar (utilizando a perícia Ocultismo no lugar de Luta) contra a Defesa ou Luta de cada ser dentro da área:\n• Sucesso (Inimigo livre): O ser fica Agarrado pelos tentáculos.\n• Sucesso (Inimigo já agarrado): O ser é constrito e esmagado, sofrendo 4d6 de dano (metade de Impacto, metade de Morte).\nOs tentáculos são manifestações puramente passionais da Morte e imunes a qualquer tipo de dano físico ou paranormal.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o raio da área para Círculo com 9m de raio e o dano de esmagamento aumenta para 8d6 de dano (metade Impacto, metade Morte). Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Zerar Entropia",
@@ -907,7 +907,7 @@
     "duracao": "Cena",
     "resistencia": "Vontade parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "5 SAN",
-    "efeito": "Zera o movimento atômico do alvo. Falha: Fica Paralisado; Sucesso: Fica Lento. No início de seu turno, pode gastar Ação Completa para fazer novo teste de Vontade e tentar encerrar o efeito.\n\nDiscente (+3 SAN / Custo Total: 8 SAN): Muda o alvo para 1 ser (permite afetar criaturas e construções vivas). Requer 4º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alvo para seres escolhidos no alcance. Requer 4º Círculo e Afinidade."
+    "efeito": "Você zera completamente o fluxo entrópico e o movimento atômico do alvo em relação à Realidade ao seu redor, congelando sua percepção e ações no tempo.\n• Falha: O alvo fica Paralisado.\n• Sucesso: O alvo resiste à estagnação total, mas fica Lento (suas ações e deslocamentos são drasticamente reduzidos).\nNo início de cada um dos seus turnos, o alvo pode gastar uma Ação Completa para tentar um novo teste de Vontade contra a DT do ritual. Se passar, quebra o congelamento temporal e encerra o efeito.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alvo para até 3 seres escolhidos no alcance. A estagnação atinge múltiplos alvos simultaneamente, devendo cada um realizar o teste de Vontade individualmente. Requer 4º Círculo."
   },
   {
     "nome": "Fedor Pútrido",
@@ -920,7 +920,7 @@
     "duracao": "Sustentada",
     "resistencia": "Nenhuma",
     "custo": "5 SAN",
-    "efeito": "Suspende suas funções biológicas exalando cheiro de decomposição. Animais se afastam, sofre -2 etapas em Diplomacia, ganha +1 etapa em Furtividade e +2 etapas em Enganação para se fingir de morto. Sofre 1d4 de dano de Morte por rodada sustentada.\n\nDiscente (+3 SAN / Custo Total: 8 SAN): Muda o alcance para Toque e o alvo para 1 ser voluntário. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alcance para Curto (9m) e o alvo para até 5 seres voluntários. Requer 4º Círculo e Afinidade."
+    "efeito": "Você satura seu corpo com o miasma e a podridão da Morte, suspendendo suas funções biológicas vitais. Seu coração para de bater, seus pulmões deixam de inflar e seu sangue cessa a circulação toda a sua biologia passa a ser sustentada temporariamente pelo lodo da Morte, exalando um cheiro insuportável de decomposição.\nNeste estado:\n• Qualquer animal se afasta instintivamente de você, tratando-o como uma fonte contagiante de doenças.\n• Você sofre -2 etapas de dado em testes de Diplomacia (respeitando o teto de penalidades do sistema).\n• Você recebe +1 etapa de dado em testes de Furtividade (por se misturar ao ambiente como um cadáver) e +2 etapas de dado em testes de Enganação especificamente para se fingir de morto.\n• Em cenas de Furtividade, enquanto permanecer imóvel, o seu nível de visibilidade é considerado 1 ponto menor.\nNa prática, você não se torna um morto-vivo nem fica imune a doenças, venenos ou necessidades de descanso. Ter a biologia forçada pelo lodo é um processo doloroso: para cada rodada em que mantiver o ritual sustentado, você sofre 1d4 de dano de Morte (que ignora qualquer RD ou resistência).\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alcance para Curto (9m) e o alvo para até 5 seres voluntários. O lodo sustenta o grupo simultaneamente. Cada ser afetado sofre os 1d4 de dano de Morte ao final de cada rodada sustentada. Requer 4º Círculo e Afinidade."
   },
   {
     "nome": "Convocar o Algoz",
@@ -929,11 +929,11 @@
     "elemento": "Morte",
     "execucao": "Padrão",
     "alcance": "1,5m",
-    "alvo": "1 pessoa",
+    "alvo": "até 3 pessoas",
     "duracao": "Sustentada",
     "resistencia": "Vontade parcial, Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "10 SAN",
-    "efeito": "Manifesta um algoz incorpóreo de lodo que persegue a vítima (move 12m por turno). Em Alcance Curto: Vontade para não ficar Abalada. Adjacente: Fortitude para não cair a 0 PV/Moribundo (sucesso sofre 8d6+8 de dano de Morte).\n\nDiscente (+3 SAN / Custo Total: 13 SAN): Velocidade aumenta para 18m por turno e em Alcance Curto deixa Apavorada em vez de Abalada. Requer 4º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Muda o alvo para até 3 pessoas, invocando um algoz individual para cada. Requer 4º Círculo e Afinidade."
+    "efeito": "Você molda o lodo temporal a partir dos medos subconscientes de até 3 pessoas, manifestando os pesadelos inevitáveis que os perseguirão até o fim. Apenas cada vítima enxerga o seu algoz com nitidez; todos os outros presentes veem apenas uma silhueta alta e disforme de cinzas e névoa. Surge um algoz individual em espaços adjacentes a você (1,5m) para cada alvo selecionado. Ao final de cada um dos seus turnos, cada entidade flutua aceleradamente até 18m em direção à sua respectiva vítima. Os algozes são incorpóreos, imunes a qualquer tipo de dano e perseguem seus alvos implacavelmente, mesmo que eles saiam do alcance inicial do ritual. Cada manifestação só se dissipa se o ritual terminar, for dissipada ou se deixar sua vítima moribunda. As reações de cada alvo dependem da proximidade da sua manifestação (aplicadas de forma independente):\n• Ao terminar o turno em Alcance Curto (9m) do algoz: A vítima deve realizar um teste de Vontade. Se falhar, fica Apavorada.\n• Ao terminar o turno Adjacente (1,5m) ao algoz: A vítima sofre a pressão direta da Morte e deve realizar um teste de Fortitude:\n  - Falha: Sofre um colapso cardiovascular e temporal instantâneo, caindo a 0 PV (entrando em estado de Moribundo).\n  - Sucesso: Resiste à parada cardíaca, mas sofre 8d6+8 de dano de Morte (este dano não pode reduzir o alvo a menos de 1 PV)."
   },
   {
     "nome": "Distorção Temporal",
@@ -941,12 +941,12 @@
     "tier": "4° Círculo",
     "elemento": "Morte",
     "execucao": "Padrão",
-    "alcance": "Pessoal",
-    "alvo": "Você",
+    "alcance": "Toque",
+    "alvo": "Você e até 2 seres voluntários tocados",
     "duracao": "3 rodadas",
     "resistencia": "Nenhuma",
     "custo": "10 SAN",
-    "efeito": "Isola-se em um bolsão temporal por 3 rodadas. Pode agir livremente (preparar-se, curar-se), mas não pode se deslocar nem interagir/atacar seres no exterior. Fica intangível a efeitos do mundo exterior.\n\nDiscente (+3 SAN / Custo Total: 13 SAN): Permite usar ações de movimento para se deslocar até metade do seu deslocamento normal no bolsão. Requer 4º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Muda o alcance para Toque e o alvo para Você e até 2 seres voluntários tocados. Requer 4º Círculo e Afinidade."
+    "efeito": "Você desacelera o fluxo do tempo ao redor de você e de até 2 seres voluntários tocados, isolando todos em um mesmo bolsão temporal compartilhado por 3 rodadas consecutivas. Durante esse período, o mundo exterior parece completamente paralisado para os afetados, permitindo-lhes tempo hábil para se preparar e reposicionar sem interferência direta. Enquanto estiverem no bolsão temporal:\n• Ação e Mobilidade: Vocês podem agir livremente, interagir entre si e conjurar rituais de suporte uns nos outros (como cura, aprimoramentos, empunhar itens ou recarregar armas). Além disso, cada afetado pode usar ações de movimento para se deslocar até metade do seu deslocamento normal, permitindo reposicionar-se estrategicamente antes de reentrar no fluxo temporal (embora ainda não possam interagir diretamente com seres ou objetos do mundo exterior).\n• Intangibilidade Temporal: Todos no bolsão tornam-se intangíveis a efeitos do mundo exterior: nenhum dano, condição ou habilidade contínua pode afetá-los durante a vigência do ritual.\n• Isolamento de Efeitos: Qualquer efeito ou ritual ofensivo iniciado por vocês que vise o ambiente ou seres externos é anulado ou só passa a existir quando o bolsão se encerrar.\n• Persistência Ambiental: Efeitos de área persistentes no ambiente que possuam duração maior que as 3 rodadas do ritual continuarão atuando normalmente no local assim que o bolsão temporal se dissipar."
   },
   {
     "nome": "Fim Inevitável",
@@ -956,10 +956,10 @@
     "execucao": "Completa",
     "alcance": "Extremo (90m)",
     "alvo": "Buraco negro temporal com 1,5m de diâmetro",
-    "duracao": "4 rodadas",
+    "duracao": "6 rodadas",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "10 SAN",
-    "efeito": "Abre um ponto de colapso entrópico. Em cada turno, seres a até 90m fazem Fortitude (falha: Caído e arrastado 30m). Quem iniciar o turno tocando o ponto de colapso sofre 12d12+12 de dano de Morte.\n\nDiscente (+3 SAN / Custo Total: 13 SAN): Duração muda para 5 rodadas e você se torna imune à atração e ao dano do ritual. Requer 4º Círculo e Afinidade.\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Duração muda para 6 rodadas. Seres escolhidos tornam-se imunes à atração e ao dano. Requer 4º Círculo e Afinidade."
+    "efeito": "Você rasga a estrutura do espaço-tempo, abrindo um ponto de colapso entrópico absoluto em um espaço desocupado. O vácuo de Morte atrai ativamente toda a matéria e energia ao redor, mas o seu controle sobre o colapso é absoluto: você e quaisquer seres escolhidos por você dentro do alcance do ritual são completamente imunes à atração gravitacional e ao dano do buraco negro temporal. No início de cada um dos seus seis turnos seguintes:\n• Todos os seres não escolhidos a até 90m do vácuo e objetos soltos devem realizar um teste de Fortitude.\n• Falha: O alvo fica Caído e é arrastado 30m em direção ao vácuo.\n• Sucesso: O alvo resiste à atração e não é movido nem derrubado.\n• Seres podem gastar uma Ação de Movimento para se agarrar firmemente a uma estrutura ou objeto fixo, recebendo +2 etapas de dado no teste de Fortitude contra a atração.\nSeres não escolhidos e objetos que iniciem o turno tocando o ponto de colapso temporal são consumidos pela atração gravitacional e pela decomposição atômica, sofrendo 12d12+12 de dano de Morte por rodada."
   },
   {
     "nome": "Singularidade Temporal",
@@ -968,11 +968,11 @@
     "elemento": "Morte",
     "execucao": "Padrão",
     "alcance": "Curto (9m)",
-    "alvo": "1 objeto não paranormal de tamanho até Médio",
+    "alvo": "1 objeto não paranormal de tamanho até Enorme",
     "duracao": "Instantânea",
     "resistencia": "Fortitude anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "10 SAN",
-    "efeito": "Força um objeto a avançar no tempo até a sua decomposição, deixando-o Danificado ou totalmente destruído. Se o item estiver sob posse de alguém, a vítima pode fazer teste de Fortitude para anular.\n\nDiscente (+3 SAN / Custo Total: 13 SAN): Muda a dimensão máxima do objeto para Grande. Requer 4º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Muda a dimensão máxima do objeto para Enorme. Requer 4º Círculo e Afinidade."
+    "efeito": "Você distorce a Realidade ao redor de um objeto de proporções até massivas (como portas blindadas, veículos, caminhões, colunas de sustentação de prédios, pontes de pequeno porte ou asas de aeronaves), canalizando espirais de envelhecimento acelerado que forçam a matéria a avançar no tempo até o seu estado de decomposição mais avançado. A alteração física exata depende inteiramente da composição do objeto:\n• Matéria orgânica ou perecível (alimentos, tecidos, cordas, estruturas de madeira) apodrece, esfarela ou se reduz instantaneamente a cinzas e dejetos.\n• Componentes mecânicos e industriais (pneus, engrenagens, cabos de freio, fechaduras) sofrem ressecamento, corrosão ou desgaste estrutural crítico.\n• Minerais extremamente estáveis (como diamantes ou ligas metálicas tratadas) podem não sofrer efeitos perceptíveis.\nEm termos de regras, o objeto afetado sofre envelhecimento extremo, ficando Danificado (o que impõe -2 etapas de dado em testes em que seja empregado) ou sendo completamente destruído, dependendo de sua fragilidade física e da decisão do Mestre. Se o objeto estiver sob posse, empunhado ou vestindo algum ser, a vítima tem direito a um teste de Fortitude para proteger o item; se passar, o ritual não produz efeito."
   },
   {
     "nome": "Amaldiçoar Tecnologia",
@@ -985,7 +985,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você imbui um acessório ou arma de fogo com correntes instáveis de Energia. O item recebe 1 modificação à sua escolha.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O alvo recebe 2 modificações à sua escolha até o final da cena. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O alvo recebe 3 modificações à sua escolha até o final da cena. Requer 3º Círculo e Afinidade."
+    "efeito": "Você imbui um acessório ou arma de fogo com correntes instáveis de Energia, sobrecarregando seus circuitos e mecanismos para operar muito acima do limite fabril. O item recebe 1 modificação a sua escolha (desde que atenda aos pré-requisitos do item).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): A sobrecarga tecnológica se intensifica. O alvo recebe 2 modificações a sua escolha até o final da cena. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O item canaliza um fluxo caótico de eletricidade e computação quântica paranormal. O alvo recebe 3 modificações a sua escolha até o final da cena. Requer 3º Círculo."
   },
   {
     "nome": "Coincidência Forçada",
@@ -998,7 +998,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Você altera sutilmente as probabilidades ao redor do alvo. O alvo recebe +1 etapa de dado em testes de perícias durante a cena.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para aliados à sua escolha em Alcance Curto. Cada aliado afetado recebe +1 etapa de dado em testes de perícias. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para aliados à sua escolha em Alcance Curto. Concede +2 etapas de dado em testes de perícias para todos os alvos selecionados. Requer 3º Círculo e Afinidade."
+    "efeito": "Você altera sutilmente as probabilidades e os caminhos do caos ao redor do alvo, fazendo com que pequenos acasos funcionem a seu favor. O alvo recebe +1 etapa de dado em testes de perícias que ele já tenha passado em algum teste na mesma cena.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): A manipulação probabilística expande-se para proteger o seu grupo. Muda o alvo para 3 aliados à sua escolha em Alcance Curto. Cada aliado afetado recebe o bônus do efeito base. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O caos alinha os eventos de forma inacreditável. Muda o alvo para 5 aliados à sua escolha em Alcance Curto. O bônus muda para +2 etapas de dado em testes de perícias. Requer 3º Círculo."
   },
   {
     "nome": "Eletrocussão",
@@ -1011,7 +1011,7 @@
     "duracao": "Instantânea",
     "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
     "custo": "1 SAN",
-    "efeito": "Dispara uma descarga elétrica contra o alvo, causando 2d6+2 de dano de Energia e deixando-o Vulnerável por 1 rodada (Fortitude reduz à metade e ignora a condição). Contra objetos eletrônicos, causa o dobro de dano e ignora RD.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para Área: linha de 30m. Causa 4d6+4 de dano de Energia na área. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para alvos escolhidos no alcance. Causa 6d6+6 de dano de Energia a cada alvo. Requer 3º Círculo e Afinidade."
+    "efeito": "Você gera e dispara uma descarga elétrica roxa e ruidosa contra o alvo, que sofre 2d6+2 de dano de Energia e fica Vulnerável por 1 rodada. Se passar no teste de Fortitude, sofre apenas metade do dano e ignora a condição. Se conjurado contra objetos eletrônicos ou sistemas elétricos, o ritual causa o dobro de dano e ignora sua RD.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alvo para Área: linha de 30m. Você dispara uma haste relampejante contínua que causa 4d6+4 de dano de Energia em todos os seres e objetos livres na área (Fortitude reduz à metade). Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alvo para alvos escolhidos no alcance. Você projeta múltiplos arcos voltaicos a partir de suas mãos, um para cada alvo selecionado, causando 6d6+6 de dano de Energia a cada um (Fortitude reduz à metade). Requer 3º Círculo."
   },
   {
     "nome": "Embaralhar",
@@ -1024,7 +1024,7 @@
     "duracao": "Cena",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Projeta 3 duplicatas ilusórias ao seu redor. Recebe +1 etapa de dado na Defesa enquanto houver pelo menos uma cópia ativa. Cada ataque que erra destrói uma cópia.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O número de ilusões aumenta para 5 cópias, concedendo +2 etapas de dado na Defesa (reduz para +1 etapa quando restarem 3 cópias). Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Aumenta para 8 cópias (+2 etapas na Defesa). Sempre que uma cópia é destruída, ela explode em um clarão deixando o atacante Ofuscado por 1 rodada. Requer 3º Círculo e Afinidade."
+    "efeito": "Você projeta 3 duplicatas ilusórias e oscilantes ao seu redor, como hologramas caóticos de luz e interferência. As cópias imitam seus movimentos e posições, dificultando a precisão de qualquer oponente. Você recebe +6 de Defesa. Cada vez que um ataque físico ou à distância erra você, uma das ilusões é destruída pelo golpe e se dissipa em estática, reduzindo em -2 de Defesa. O atacante precisa ser capaz de ver as cópias para ser enganado. Se você estiver invisível, oculto, ou se o atacante fechar os olhos (ou possuir percepção às cegas), você não recebe o bônus na Defesa (embora o atacante ainda sofra as penalidades padrão por lutar sem enxergar).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O número de ilusões aumenta para 5 cópias. A profusão de projeções confunde os atacantes de forma mais acentuada, concedendo +10 na Defesa. Cada ataque errado destrói uma cópia. O bônus reduz em -2 para cada cópia destruída. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O número de ilusões aumenta para 8 cópias, mantendo o bônus de +16 na Defesa. Além disso, a matriz holográfica é sobrecarregada com luz estroboscópica: toda vez que uma cópia é destruída por um ataque, ela explode em um clarão ofuscante. O ser que destruiu a ilusão fica Ofuscado por 1 rodada e se torna imune a esse efeito. Requer 3º Círculo."
   },
   {
     "nome": "Luz",
@@ -1035,9 +1035,9 @@
     "alcance": "Curto (9m)",
     "alvo": "1 objeto",
     "duracao": "Cena",
-    "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
+    "resistencia": "Vontade anula (veja texto)",
     "custo": "1 SAN",
-    "efeito": "Faz o objeto emitir uma luz de cores alternadas que ilumina um raio de 9m ao seu redor.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Longo (30m) e cria 4 esferas brilhantes flutuantes. Cada esfera ilumina raio de 6m. Se mover para o espaço de um ser, ele fica Ofuscado e revela sua silhueta. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Dentro do raio de iluminação, aliados recebem +1 etapa de dado em Vontade e inimigos ficam Ofuscados. Requer 3º Círculo e Afinidade."
+    "efeito": "Você faz o objeto alvo emitir uma luz vibrante de cores alternadas e neon que ilumina um raio de 9m ao seu redor (sem produzir calor). O objeto pode ser coberto ou guardado (em um bolso ou mochila) para interromper a iluminação, que volta a brilhar assim que for exposto novamente. Se o ritual for conjurado em um objeto mantido por uma pessoa involuntária, ela tem direito a um teste de Vontade para repelir a manifestação.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda o alcance para Longo (30m) e o efeito para 4 esferas brilhantes. Em vez de encantar um objeto, você molda esferas flutuantes de pura energia com 10cm de diâmetro e as posiciona como desejar dentro do alcance. Uma vez por rodada, você pode mover qualquer quantidade de esferas até o limite do alcance como uma Ação Livre. Cada esfera ilumina uma área com 6m de raio. Se uma esfera for movida para ocupar o mesmo espaço de um ser, a criatura fica Ofuscada e sua silhueta é revelada em cores néon, fazendo com que ela perca qualquer benefício de Camuflagem por escuridão ou invisibilidade. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): A luz torna-se tão intensa e envolvente quanto a radiação solar. Dentro do raio de iluminação de 9m do objeto (ou das esferas da versão Discente), seus aliados recebem +1 etapa de dado em testes de Vontade, enquanto os inimigos na área ficam Ofuscados. Requer 3º Círculo."
   },
   {
     "nome": "Polarização Caótica",
@@ -1048,9 +1048,9 @@
     "alcance": "Curto (9m)",
     "alvo": "Você",
     "duracao": "Sustentada",
-    "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
+    "resistencia": "Vontade anula (veja texto)",
     "custo": "1 SAN",
-    "efeito": "Escolha entre Atrair (puxa objeto metálico livre de tamanho Pequeno para suas mãos) ou Repelir (concede RD 5 contra Balístico, Corte, Impacto e Perfuração).\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Duração muda para Instantânea. Dispara até 10 objetos metálicos contra alvos a até 9m, causando dano com base no Espaço. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Alcance muda para Médio (18m) e Duração para Instantânea. Levita e desloca um ser ou objeto de tamanho até Grande por até 9m. Requer 3º Círculo e Afinidade."
+    "efeito": "Você molda uma aura magnética e estática ao seu redor. Ao conjurar o ritual, escolha uma das seguintes polaridades para manter enquanto o ritual for sustentado:\n• Atrair: Você pode gastar uma Ação de Movimento para puxar um objeto metálico livre de tamanho até Pequeno (ou Espaço 2) dentro do alcance diretamente para suas mãos (se tiver mãos livres) ou para seus pés.\n• Repelir: A aura desvia a trajetória de lâminas, estilhaços e projéteis metálicos. Você recebe RD 2 contra dano Balístico, Corte, Impacto e Perfuração.\nSe tentar puxar ou repelir um objeto que esteja em posse involuntária de um ser, ele tem direito a um teste de Vontade para anular o efeito sobre o item.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): Muda a duração para Instantânea. A energia magnética é expelida em um único pulso caótico, arremessando até 10 objetos (ou um total combinado de Espaço 10, o que for menor) que estejam a até 3m uns dos outros. Os objetos são disparados a até 9m na direção escolhida. Se atingirem seres em sua trajetória, causam dano com base na sua composição (Reflexos reduz à metade):\n• Objetos macios, sem pontas ou sem fio: 1 ponto de dano de Impacto por ponto de Espaço.\n• Objetos duros, rígidos, pontudos ou afiados: 1d6+1 de dano por ponto de Espaço (respeitando as conversões de dano do sistema).\nSeres dentro do limite de carga podem ser arremessados, mas têm direito a um teste de Vontade para anular o efeito (em si mesmos ou nos itens que seguram). Um ser arremessado contra uma superfície sólida (ou contra outro ser) sofre 1d6 de dano de Impacto para cada 3m de deslocamento forçado. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): Muda o alcance para Médio (18m) e a duração para Instantânea. O pulso magnético estabiliza-se em uma garra vetorial. Você pode usar uma Ação de Movimento para fazer com que a força eletromagnética levite e desloque um ser ou objeto de tamanho até Grande (ou Espaço 10) por até 9m em qualquer direção dentro do alcance. Um ser involuntário pode anular o efeito sobre si ou sobre um objeto em sua posse passando em um teste de Vontade. Se o alvo for movido para fora do alcance ou o efeito terminar, ele cai no chão imediatamente. Requer 3º Círculo."
   },
   {
     "nome": "Overclock",
@@ -1063,7 +1063,7 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "1 SAN",
-    "efeito": "Força um dispositivo eletrônico a processar dados além do limite durante um teste de Tecnologia. Exige a realização do minigame \"Jogo da Estátua\". Independentemente do resultado, a sobrecarga inutiliza o dispositivo permanentemente.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): O jogador só falha na extração se cometer 2 erros durante o desafio. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O jogador só falha se cometer 3 erros durante o desafio. Requer 3º Círculo e Afinidade."
+    "efeito": "Você canaliza descargas de Energia instáveis diretamente nos circuitos de um dispositivo eletrônico, forçando o aparelho a processar dados além de sua capacidade operacional. Ao realizar um teste de Tecnologia para hackear, extrair dados ou manipular um objeto eletrônico, após saber se obteve sucesso ou falha, você pode conjurar este ritual para tentar obter as informações desejadas por meio do caos. O ritual exige uma interação física com a fiação e o sistema do dispositivo: o jogador deve encarar o desafio do \"Jogo da Estátua\" conduzido pelo Mestre (ou outro minigame analógico acordado pela mesa). Enquanto uma música selecionada pelo Mestre tocar, você deve movimentar as mãos no ar como se operasse um teclado invisível em ritmo frenético. No instante em que o Mestre pausar a música, você deve ficar completamente imóvel.\n• Sucesso no jogo: O dispositivo cede ao overcharging e você extrai a informação desejada.\n• Falha no jogo: O dispositivo trava antes do download e você falha na extração.\nIndependentemente do resultado (sucesso ou falha), a sobrecarga paranormal frita os circuitos do sistema: o aparelho é tomado por telas piscantes, sons de estática e erro, e janelas popup com símbolos paranormais, tornando o dispositivo permanentemente inutilizável.\n\nDiscente (+2 SAN / Custo Total: 3 SAN): A estabilidade do fluxo caótico aumenta ligeiramente. Você só falha na extração de dados se cometer 2 erros durante o desafio do minigame. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 6 SAN): O controle do pulso elétrico permite maior tolerância à interferência. Você só falha na extração de dados se cometer 3 erros durante o desafio do minigame. Requer 3º Círculo."
   },
   {
     "nome": "Chamas do Caos",
@@ -1073,10 +1073,10 @@
     "execucao": "Padrão",
     "alcance": "Curto (9m)",
     "alvo": "Veja texto",
-    "duracao": "Cena (ou Sustentada no Discente/Verdadeiro)",
-    "resistencia": "Nenhuma (ou Reflexos reduz à metade no Discente/Verdadeiro)",
+    "duracao": "Cena",
+    "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Escolha entre Chamejar (+1d6 de dano de Fogo na arma), Esquentar (causa 1d6 de dano de Fogo por rodada em quem segura o objeto), Extinguir (suprime chamas até Grandes) ou Modelar (move chamas causando 3d6 de Fogo).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Duração muda para Sustentada. Projetar labareda concentrada causando 4d6+4 de dano de Fogo (Reflexos reduz à metade). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O dano da labareda aumenta para 8d6+8 de dano de Fogo (Reflexos reduz à metade). Requer 3º Círculo e Afinidade."
+    "efeito": "Você manipula a temperatura, a combustão e o comportamento das chamas através da Energia. Ao conjurar o ritual, escolha um dos seguintes efeitos:\n• Chamejar: O alvo é 1 arma corpo a corpo. A lâmina ou extremidade é envolta por chamas e passa a causar +1d6 de dano de Energia (Fogo) adicionais em seus ataques.\n• Esquentar: O alvo é 1 objeto solto, empunhado ou vestido. O objeto aquece até um rubro incandescente, sofrendo 1d6 de dano de Energia (Fogo) por rodada (ignorando RD) e causando a mesma quantidade de dano a qualquer ser que o esteja empunhando ou vestindo. Um ser pode gastar uma Ação Completa para resfriar o objeto (jogando areia, usando água ou abafando o calor) e encerrar o ritual.\n• Extinguir: O alvo é 1 chama de tamanho até Grande. A chama é instantaneamente suprimida, gerando uma nuvem espessa de fumaça que ocupa uma esfera de 3m de raio centrada no local original do fogo. Criaturas dentro da fumaça recebem Camuflagem Leve.\n• Modelar: O alvo é 1 chama de tamanho até Grande. A cada rodada, você pode gastar uma Ação Livre para mover o fogo até 9m em qualquer direção dentro do alcance. Se a chama atravessar o espaço ocupado por um ser, causa 3d6 de dano de Energia (Fogo) (um ser só pode sofrer este dano uma vez por rodada).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a duração para Sustentada e adiciona Resistência: Reflexos reduz à metade. Em vez dos efeitos base, uma vez por rodada você pode gastar uma Ação de Movimento para projetar uma labareda concentrada em 1 alvo em Alcance Curto. O alvo sofre 4d6+4 de dano de Energia (Fogo) (Reflexos reduz à metade). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Como na versão Discente, mas a tempestade térmica intensifica o raio, aumentando o dano da labareda projetada para 8d6+8 de dano de Energia (Fogo) (Reflexos reduz à metade). Requer 4º Círculo."
   },
   {
     "nome": "Contenção Fantasmagórica",
@@ -1087,9 +1087,9 @@
     "alcance": "Médio (18m)",
     "alvo": "1 ser",
     "duracao": "Cena",
-    "resistencia": "Reflexos anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
+    "resistencia": "Reflexos anula",
     "custo": "3 SAN",
-    "efeito": "Três laços luminosos emergem e deixam o alvo Agarrado em caso de falha em Reflexos. Cada laço possui Defesa 10, 10 PV e RD 5. Afecta seres incorpóreos.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A manifestação expande-se para 6 laços distribuíveis entre múltiplos alvos (no mínimo 2 laços por alvo). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Como no Discente, mas sempre que um laço é destruído ele causa 2d6+2 de dano de Energia ao ser preso. Requer 3º Círculo e Afinidade."
+    "efeito": "Três laços luminosos de Energia pura e oscilante emergem do solo e se enroscam firmemente no alvo. Se falhar no teste de Reflexos, o alvo fica Agarrado.\nO alvo pode tentar romper a contenção gastando uma Ação Padrão para realizar um teste de Atletismo contra a DT do seu ritual:\n• Sucesso: Destrói 1 laço, mais 1 laço adicional para cada 2 pontos pelos quais o resultado do teste superar a DT.\nOs laços também podem ser atacados e destruídos individualmente por aliados ou pelo próprio alvo: cada laço possui Defesa 10, 10 PV e Imunidade a Energia. O ritual se encerra assim que todos os laços forem destruídos.\nPor serem compostos por matéria espectral de Energia, os laços afetam e agarram criaturas incorpóreas normalmente.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A manifestação expande-se para 6 laços de Energia. Você pode distribuir os laços entre múltiplos alvos dentro do alcance, desde que direcione no mínimo 2 laços para cada alvo escolhido (cada alvo realiza seu próprio teste de Reflexos para anular a sua respectiva cota de laços). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Como na versão Discente (6 laços distribuídos), mas a estrutura espectral dos laços é altamente instável. Sempre que um laço for destruído (seja por um teste de Atletismo ou por dano), ele colapsa e libera uma onda de choque eletromagnética que causa 2d6+2 de dano de Energia diretamente ao ser que estava preso por ele. Requer 4º Círculo."
   },
   {
     "nome": "Dissonância Acústica",
@@ -1100,9 +1100,9 @@
     "alcance": "Médio (18m)",
     "alvo": "Esfera com 6m de raio",
     "duracao": "Sustentada",
-    "resistencia": "Nenhuma (ou Vontade anula no Discente)",
+    "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Anula a propagação de som na área. Todos os seres ficam Surdos e ficam impossibilitados de conjurar rituais.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a área para Alvo: 1 objeto, emanando uma esfera de silêncio de 3m de raio que se move com ele. Requer 2º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Duração muda para Cena. Atua como barreira unidirecional: nenhum som sai da esfera, mas quem está dentro consegue ouvir e conjurar rituais normalmente. Requer 3º Círculo e Afinidade."
+    "efeito": "Você desorganiza violentamente a vibração do ar na área, criando um caos sônico e de ondas de choque que anula a propagação compreensível de som. Enquanto permanecerem no interior da esfera:\n• Todos os seres ficam Surdos.\n• A turbulência acústica e a deformação do ar impedem completamente a pronúncia e o encadeamento de palavras, fazendo com que seres dentro da área fiquem impossibilitados de conjurar rituais.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a área para Alvo: 1 objeto. Em vez de uma área fixa, o objeto alvo passa a emanar uma esfera de silêncio absoluto com 3m de raio que se move junto a ele. Se o ritual for conjurado em um objeto sob posse de um ser involuntário, ele tem direito a um teste de Vontade para anular o efeito. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração para Cena. O caos acústico é sintonizado para atuar como uma barreira unidirecional em forma de esfera com 6m de raio: nenhum som consegue atravessar para fora da área, mas os seres em seu interior conseguem conversar, ouvir e conjurar rituais normalmente entre si, sem que qualquer ruído escape para o ambiente externo. Requer 4º Círculo."
   },
   {
     "nome": "Sopro do Caos",
@@ -1115,20 +1115,20 @@
     "duracao": "Sustentada",
     "resistencia": "Fortitude parcial / Opostos (veja texto)",
     "custo": "3 SAN",
-    "efeito": "Escolha entre Ascender (coluna de ar faz alvo Médio flutuar, deixando-o Vulnerável), Sopro (cone de 4,5m realiza manobra Empurrar e dispersa gases) ou Vento (cria zona de Vento Forte).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O ritual passa a afetar alvos e criaturas de tamanho até Grande em todas as opções. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O ritual passa a afetar alvos e criaturas de tamanho até Enorme. Requer 4º Círculo e Afinidade."
+    "efeito": "Você desestabiliza e redireciona as correntes atmosféricas através de micro-explosões e vórtices caóticos. Ao conjurar o ritual, escolha uma das seguintes manifestações:\n• Ascender: Cria uma coluna de ar ascendente sob 1 ser ou objeto de tamanho até Médio. O alvo flutua verticalmente conforme a sua vontade. Você pode gastar uma Ação de Movimento para subir ou descer o alvo até 6m por rodada (máximo de 30m de altura). Não é possível mover o alvo horizontalmente (a menos que ele se apoie em paredes/tetos com metade do deslocamento). Um ser suspenso no ar fica Vulnerável. Alvos involuntários têm direito a um teste de Fortitude no início de cada um dos turnos deles para quebrar a corrente e descer em segurança. Cessar a corrente repentinamente faz o alvo sofrer dano normal de queda. Você também pode usar esta opção para realizar a manobra Derrubar contra uma criatura voadora na área (usando Ocultismo no lugar de Luta).\n• Sopro: Expulsa um vendaval contínuo em uma Área: Cone de 4,5m. O vento realiza a manobra Empurrar contra todos os alvos de tamanho até Médio na área (utilizando um único teste de Ocultismo no lugar de Luta contra a Defesa/Luta/Atletismo de cada alvo). O sopro dispersa gases, fumaças e vapores, apaga chamas não mágicas e espalha detritos. Manter esta opção ativa nos turnos seguintes exige uma Ação Padrão.\n• Vento: Cria uma zona de Vento Forte em um ponto dentro do alcance. Se conjurado em um local já sob efeitos de vento, eleva a intensidade em um passo. Alternativamente, você pode usar esta opção para desacelerar e reduzir os efeitos de ventania em um passo na área. Manter esta opção ativa nos turnos seguintes exige uma Ação de Movimento.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A potência das correntes de ar se multiplica. O ritual passa a afetar alvos e criaturas de tamanho até Grande em todas as suas opções. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): O vento atinge proporções ciclônicas. O ritual passa a afetar alvos e criaturas de tamanho até Enorme em todas as suas opções. Requer 4º Círculo."
   },
   {
     "nome": "Tela de Ruído",
     "classificacao": "2° Círculo",
     "tier": "2° Círculo",
     "elemento": "Energia",
-    "execucao": "Padrão (ou Reação ao sofrer dano)",
+    "execucao": "Padrão",
     "alcance": "Pessoal",
     "alvo": "Você",
-    "duracao": "Cena (ou Instantânea em Reação)",
-    "resistencia": "Nenhuma (ou Reflexos anula no Verdadeiro)",
+    "duracao": "Cena",
+    "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Conjuração Padrão: Recebe 15 PV temporários contra danos físicos. Conjuração Reação: Concede RD 10 contra um único ataque de dano físico recebido.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): PV temporários aumentam para 25 e a reação concede RD 15. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Alcance muda para Curto (9m) e Alvo para 1 ser ou objeto Enorme. Projeta uma barreira esférica intransponível por onde nada atravessa (Reflexos evita). Requer 4º Círculo e Afinidade."
+    "efeito": "Você cria uma película invisível e vibrante de Energia pura ao redor de seu corpo que absorve impactos físicos e vetores cinéticos.\n• Conjuração Padrão: Você recebe 12 PV temporários (válidos apenas contra dano de Corte, Perfuração, Balístico ou Energia).\n• Conjuração como Reação: Quando for atingido por uma fonte de dano físico (Corte, Perfuração, Balístico ou Energia), você reduz esse único ataque recebendo RD 7 contra aquele dano.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A densidade cinética da película aumenta significativamente. Os PV temporários aumentam para 17 PV temporários e a resistência na reação aumenta para RD 12 contra o ataque sofrido. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alcance para Curto (9m) e o alvo para 1 ser ou objeto Enorme ou menor. Em vez de criar uma película corporal, você projeta uma esfera estática, rígida e tremeluzente de energia cinética centrada no alvo. Nenhum ser, objeto, projétil ou efeito de dano consegue atravessar a barreira da esfera (em ambas as direções), embora o ar e o oxigênio fluam normalmente em seu interior. Um ser involuntário tem direito a um teste de Reflexos para se esquivar antes da esfera se fechar e evitar ser aprisionado. Requer 4º Círculo."
   },
   {
     "nome": "Tremeluzir",
@@ -1141,7 +1141,7 @@
     "duracao": "Sustentada",
     "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Permite atravessar superfícies e objetos sólidos gastando Ação de Movimento (há 25% de chance de falhar a travessia). Sofre 1d4 de dano de Energia por rodada sustentada.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Alcance muda para Toque e alvo para 1 ser voluntário. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Alcance muda para Curto (9m) e alvo para até 5 seres voluntários. Requer 4º Círculo e Afinidade."
+    "efeito": "Você permite que correntes de Energia percorram seu corpo, desestabilizando suas moléculas até que entrem em estado de colapso quântico e luz, fazendo sua matéria piscar e oscilar como um sinal de vídeo corrompido. Enquanto estiver sob este efeito, você e seus pertences equipados tornam-se capazes de atravessar superfícies e objetos sólidos. O ritual não o torna verdadeiramente incorpóreo, dependendo da sua intenção e alinhamento molecular contínuo:\n• Para se mover através de cada objeto sólido (independente da espessura), você deve gastar uma Ação de Movimento.\n• Sempre que tentar atravessar um obstáculo sólido, há 25% de chance (1 em 1d4) de o alinhamento falhar, fazendo você colidir contra o objeto e interromper o deslocamento através dele naquela ação.\n• Em cenas de perseguição, este ritual permite usar a ação de Cortar Caminho sem sofrer a penalidade em Atletismo.\nExistir em estado de desfragmentação (flickering) é extremamente nocivo ao organismo. Para cada rodada em que mantiver o ritual sustentado, você sofre 1d4 de dano de Energia (que ignora RD). Se encerrar o seu turno com qualquer parte do corpo no interior de uma estrutura sólida, sofre +1d4 de dano de Energia adicional.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda o alcance para Toque e o alvo para 1 ser voluntário. A instabilidade molecular é transmitida através do contato. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda o alcance para Curto (9m) e o alvo para até 5 seres voluntários. O pulso de desfragmentação afeta o grupo simultaneamente. Cada ser afetado sofre o dano contínuo de 1d4 de dano de Energia ao final de suas respectivas rodadas sustentadas. Requer 4º Círculo."
   },
   {
     "nome": "Rajada Caótica",
@@ -1151,10 +1151,10 @@
     "execucao": "Padrão",
     "alcance": "Médio (18m)",
     "alvo": "1 ser",
-    "duracao": "Instantânea (ou Cena no Verdadeiro)",
-    "resistencia": "Reflexos reduz à metade (DT = 5 + INT/PRE + Bônus de Ocultismo)",
+    "duracao": "Instantânea",
+    "resistencia": "Reflexos reduz à metade",
     "custo": "3 SAN",
-    "efeito": "Projeta um raio concentrado que causa 4d6+4 de dano de Energia (Reflexos reduz à metade).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): O dano aumenta para 6d6+6 de dano de Energia. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Duração muda para Cena. Dispara um raio inicial de 8d6+8 de dano e permite disparar um novo raio com Ação Padrão em cada turno. Requer 3º Círculo e Afinidade."
+    "efeito": "Você acumula a estática caótica ao seu redor e projeta um raio concentrado contra o alvo, causando 4d6+4 de dano de Energia (Reflexos reduz à metade).\n\nDiscente (+2 SAN / Custo Total: 5 SAN): A descarga elétrica torna-se mais densa e violenta. O dano da rajada aumenta para 6d6+6 de dano de Energia (Reflexos reduz à metade). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Muda a duração para Cena. Você canaliza uma tempestade de relâmpagos ao seu redor. Ao conjurar, dispara um raio que causa 8d6+8 de dano de Energia em 1 ser dentro do alcance. Nos seus turnos seguintes, até o fim da cena, você pode gastar uma Ação Padrão para disparar um novo raio com o mesmo efeito contra qualquer ser no alcance (Reflexos reduz o dano de cada raio à metade). Requer 4º Círculo."
   },
   {
     "nome": "Backup",
@@ -1164,10 +1164,10 @@
     "execucao": "Completa",
     "alcance": "Curto (9m)",
     "alvo": "Veja texto",
-    "duracao": "1 dia (ou Permanente no Discente e Verdadeiro)",
-    "resistencia": "Nenhuma (ou Reflexos reduz à metade no Verdadeiro)",
+    "duracao": "1 dia",
+    "resistencia": "Nenhuma",
     "custo": "3 SAN",
-    "efeito": "Materializa um chamariz idêntico a você. A qualquer momento a até 5km, você pode usar uma Reação para trocar de lugar com a cópia (sofrendo 2d4 SAN). O ritual encerra se a cópia sofrer dano.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Duração muda para Permanente. Gastando Ação Padrão, você transfere seus sentidos para a cópia (ficando Cego, Surdo e Pasmo no corpo real). Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Permite projetar sua voz pela cópia e moldar a aparência dela. Ao trocar de lugar, pode causar explosões estáticas de 6d6+6 de dano de Energia na origem e no destino. Requer 4º Círculo e Afinidade."
+    "efeito": "Você projeta um feixe de luz e dados que materializa um chamariz idêntico a você em um espaço desocupado dentro do alcance. A cópia realiza movimentos simples e repetitivos e pode emitir uma única frase curta definida na conjuração. A cópia estabelece um vínculo quântico com você a um raio de até 5km. Enquanto estiver dentro dessa área de conexão, você pode gastar uma Reação a qualquer momento para trocar instantaneamente de lugar com a cópia, sofrendo 2d4 de dano de SAN devido ao choque de desfragmentação molecular. O ritual se encerra imediatamente se a cópia sofrer qualquer quantidade de dano ou se você sair do raio de 5km.\n\nDiscente (+2 SAN / Custo Total: 5 SAN): Muda a duração para Permanente. Ao gastar uma Ação Padrão e cobrir seus próprios olhos e ouvidos, você transfere seus sentidos para a cópia, enxergando e ouvindo através dela até desfazer a ação. Enquanto mantiver a conexão sensorial, seu corpo físico permanece nas condições de Cego, Surdo e Pasmo. Requer 3º Círculo.\n\nVerdadeiro (+5 SAN / Custo Total: 8 SAN): Como na versão Discente, mas o controle é expandido: ao transferir seus sentidos, você também pode projetar sua voz através da cópia. Além disso, ao conjurar o ritual, você pode moldar a aparência da cópia para imitar qualquer pessoa que você já tenha visto e saiba descrever. Por fim, ao gastar a reação para trocar de lugar com a cópia, você pode optar por dissipar o ritual em uma sobrecarga cinética: isso gera duas explosões estáticas simultâneas que causam 6d6+6 de dano de Energia em todos os seres em Alcance Curto do ponto de onde seu corpo saiu e do ponto onde ele reaparece (Reflexos reduz o dano à metade). Requer 4º Círculo."
   },
   {
     "nome": "Convocação Instantânea",
@@ -1178,22 +1178,22 @@
     "alcance": "Ilimitado",
     "alvo": "1 objeto de até Espaço 2",
     "duracao": "Instantânea",
-    "resistencia": "Vontade anula (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "6 SAN",
-    "efeito": "Invoca um objeto pré-marcado por você de qualquer lugar do mundo diretamente para sua mão. Se estiver com outra pessoa, ela pode fazer teste de Vontade para anular.\n\nDiscente (+3 SAN / Custo Total: 9 SAN): O limite de tamanho do objeto aumenta para até Espaço 10. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Armazena um recipiente de até Espaço 10 no Outro Lado para ser convocado ou enviado de volta com Ação Padrão. Perde 1 Ponto de Sanidade Máxima permanentemente na primeira conjuração. Requer 4º Círculo e Afinidade."
+    "resistencia": "Vontade anula (veja texto)",
+    "custo": "5 SAN",
+    "efeito": "Você invoca um objeto de qualquer lugar do mundo diretamente para sua mão através de um colapso vetorial. O item precisa ter sido previamente marcado por você com o símbolo deste ritual e pode ocupar no máximo Espaço 2. Se o objeto estiver sob posse ou empunhado por outro ser, a vítima pode realizar um teste de Vontade para anular a convocação; caso ela passe, o objeto não é teleportado, mas você imediatamente descobre a localização exata do item e quem o está carregando (ou sua aparência visual, caso não conheça a pessoa). Por até 1 hora após a convocação bem-sucedida, você pode gastar uma Ação de Movimento para banir o objeto de volta ao local exato onde ele estava antes de ser invocado.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alvo para 1 recipiente Médio (como uma mala, caixote ou baú) contendo itens que somem até Espaço 10 e a duração para Permanente. Em vez do efeito padrão, você encanta o recipiente para mantê-lo armazenado com segurança em uma fenda dentro do Outro Lado. Você pode gastar uma Ação Padrão para convocar o recipiente diretamente para um espaço desocupado adjacente a você, ou para enviá-lo de volta ao seu esconderijo paranormal. Para operar o ritual, você precisa manter em mãos uma miniatura entalhada do recipiente, que funciona como um item de Espaço 1. (Por vincular permanentemente uma fração de sua mente à fenda do Outro Lado, ao conjurar esta versão do ritual pela primeira vez, você sofre uma perda permanente de 1 Ponto de Sanidade Máxima). Requer 4º Círculo."
   },
   {
     "nome": "Salto Fantasma",
     "classificacao": "3° Círculo",
     "tier": "3° Círculo",
     "elemento": "Energia",
-    "execucao": "Padrão (ou Reação no Discente)",
+    "execucao": "Padrão",
     "alcance": "Médio (18m)",
     "alvo": "Você",
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
-    "custo": "6 SAN",
-    "efeito": "Teletransporta seu corpo instantaneamente para um local conhecido dentro do alcance. A reintegração molecular consome seu tempo de reação no turno.\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Execução muda para Reação. Realiza uma micro-esquiva de emergência para um espaço adjacente (1,5m), recebendo +2 etapas de dado na Defesa e Reflexos contra o ataque. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Alcance muda para Longo (30m) e transporta você e até 2 seres voluntários em contato físico. Requer 4º Círculo e Afinidade."
+    "custo": "5 SAN",
+    "efeito": "Seu corpo se desmaterializa instantaneamente em um feixe de fótons e eletricidade, viajando em altíssima velocidade até um ponto à sua escolha. Você não precisa ver o destino nem ter linha de efeito direta, bastando ter conhecimento prévio daquele local (presencialmente, por foto, transmissão ou vídeo) como teletransportar-se para o outro lado de uma parede ou porta trancada. Após realizar o salto, a reintegração molecular consome seu tempo de reação e você não pode realizar ações pelo resto do seu turno. O ritual não permite emergir no interior de matéria sólida; caso o local de destino esteja ocupado, você reaparece no espaço desocupado mais próximo.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alcance para Longo (30m) e o alvo para Você e até 2 seres voluntários que estejam em contato físico com você durante a conjuração. Todos os alvos são transportados simultaneamente na mesma descarga luminosa. Requer 4º Círculo."
   },
   {
     "nome": "Transfigurar Terra",
@@ -1204,9 +1204,9 @@
     "alcance": "Longo (30m)",
     "alvo": "9 cubos com 1,5m de lado",
     "duracao": "Instantânea",
-    "resistencia": "Veja texto (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "6 SAN",
-    "efeito": "Escolha entre Amolecer (provoca desabamento de 6d6+6 de Impacto ou cria Terreno Difícil), Modelar (cria objetos/paredes de terra/pedra de tamanho até Enorme) ou Solidificar (transforma lama em pedra, deixando seres Agarrados).\n\nDiscente (+3 SAN / Custo Total: 9 SAN): A área afetada aumenta para 15 cubos com 1,5m de lado. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Passa a afetar todos os tipos de minerais e metais (como aço e estruturas de ferro). Requer 4º Círculo e Afinidade."
+    "resistencia": "Veja texto",
+    "custo": "5 SAN",
+    "efeito": "Você imbui terra, pedra, lama, argila ou areia na área com vibrações de Energia, desorganizando e alterando sua estrutura molecular de forma caótica. Ao conjurar o ritual, escolha um dos seguintes efeitos:\n• Amolecer: Se afetar um teto, coluna ou suporte estrutural, provoca um desabamento imediato que causa 6d6+6 de dano de Impacto a todos os seres na área (Reflexos reduz à metade). Se afetar um piso sólido de terra ou pedra, transforma-o em argila densa ou areia movediça, tornando a área Terreno Difícil.\n• Modelar: Você remodela pedra ou argila para criar um ou mais objetos simples de tamanho até Enorme (sem partes móveis ou engrenagens complexas) como erguer paredes de contenção que fornecem Cobertura Total (10 PV e RD 5 para cada 3m de estrutura), fechar passagens ou moldar rampas e degraus.\n• Solidificar: Transforma lama ou areia fofa em pedra rígida instantaneamente. Seres em contato com a superfície no momento do colapso molecular ficam Agarrados. Eles podem se soltar gastando uma Ação Padrão e passando em um teste de Atletismo contra a DT do ritual.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): A desestabilização atômica atinge densidades extremas. Além de terra, pedra e areia, o ritual passa a afetar todos os tipos de minerais e metais (como ligas de aço, portas blindadas e estruturas de ferro). Requer 4º Círculo."
   },
   {
     "nome": "Transfigurar Água",
@@ -1218,8 +1218,8 @@
     "alvo": "Esfera com 30m de raio",
     "duracao": "Cena (ou Instantânea em Derreter e Evaporar)",
     "resistencia": "Veja texto (DT = 5 + INT/PRE + Bônus de Ocultismo)",
-    "custo": "6 SAN",
-    "efeito": "Escolha entre Congelar (congela água deixando nadadores Imóveis), Derreter (derrete gelo), Enchente (eleva nível da água ou dá +1 etapa de Deslocamento a barco), Evaporar (causa 5d6+5 de Energia em seres vivos) ou Partir (abre fenda ou redemoinho).\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Na opção Enchente o bônus de barco sobe para +2 etapas de Deslocamento. Na opção Evaporar o dano sobe para 8d6+8 de dano de Energia. Requer 4º Círculo e Afinidade."
+    "custo": "5 SAN",
+    "efeito": "Você canaliza correntes caóticas de Energia sobre um corpo d'água, fazendo-o adquirir comportamentos e densidades imprevisíveis. Ao conjurar o ritual, escolha um dos seguintes efeitos:\n• Congelar: Toda a água não paranormal na área é congelada instantaneamente. Seres que estiverem nadando na área ficam Imóveis; para se libertar, a vítima deve gastar uma Ação Padrão e passar num teste de Atletismo contra a DT do seu ritual.\n• Derreter: Todo o gelo não paranormal na área vira água liquefeita e o ritual se encerra. A critério do Mestre, a poça de degelo massiva pode transformar o solo em Terreno Difícil.\n• Enchente: Eleva o nível da água não paranormal na área em até 4,5m. Alternativamente, você pode mudar a área para Alvo: 1 embarcação; o veículo recebe +1 etapa de dado no Deslocamento (+3m) enquanto navegar pela área afetada durante a cena.\n• Evaporar: Toda a água e gelo não paranormais na área evaporam instantaneamente em uma nuvem de vapor térmico, encerrando o ritual. Qualquer ser vivo presente na área sofre 5d6+5 de dano de Energia (Fortitude reduz à metade).\n• Partir: Diminui o nível de toda a água não paranormal na área em até 4,5m. Em corpos d'água rasos, isso abre uma fenda seca que pode ser atravessada a pé. Em corpos d'água profundos, cria um redemoinho violento que prende embarcações (o piloto deve passar num teste de Pilotagem contra a DT do ritual para libertar o barco).\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): A agitação térmica e fluídica atinge níveis devastadores. Na opção Enchente, o bônus de mobilidade para a embarcação aumenta para +6m. Na opção Evaporar, a conversão de fase é tão violenta que o dano em seres vivos aumenta para 8d6+8 de dano de Energia (Fortitude reduz à metade). Requer 4º Círculo."
   },
   {
     "nome": "Mutar",
@@ -1231,8 +1231,8 @@
     "alvo": "Você",
     "duracao": "Cena",
     "resistencia": "Nenhuma",
-    "custo": "6 SAN",
-    "efeito": "Isola seu corpo completamente do espectro acústico (passos e disparos emudecidos, mas fica Surdo). Concede +2 etapas de dado em Furtividade ruidosa. O jogador não pode falar verbalmente na mesa sem quebrar o ritual.\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Alcance muda para Toque e alvo para 1 ser voluntário. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Alcance muda para Curto (9m) e afeta até 5 seres voluntários. Requer 4º Círculo e Afinidade."
+    "custo": "5 SAN",
+    "efeito": "Ao permitir que a Energia distorça e absorva as ondas vibratórias ao seu redor, você isola seu corpo completamente do espectro acústico. Seus passos tornam-se absolutos em silêncio, o disparo de suas armas não gera estampido e sua voz é totalmente emudecida. Em contrapartida, este isolamento é bidirecional: nenhum som externo consegue alcançar seus ouvidos, deixando-o Surdo para o ambiente. O isolamento acústico concede +2 etapas de dado em testes de Furtividade baseados em ruído e reduz o ganho de visibilidade/detecção em cenas de furtividade em 1 ponto (a critério do Mestre). Regra de Interpretação: O jogador cujo personagem estiver sob efeito deste ritual não pode falar verbalmente na mesa (mesmo para descrever ações), a menos que receba permissão explícita do Mestre. Ele deve se comunicar por mímica, gestos ou mensagens de texto. Se o jogador emitir som verbal sem permissão, o isolamento é quebrado e o ritual se esvai imediatamente.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda o alcance para Curto (9m) e o alvo para até 5 seres voluntários. O isolamento abafa a emissão de som de todo o grupo simultaneamente. Requer 4º Círculo."
   },
   {
     "nome": "Milagre Ionizante",
@@ -1243,9 +1243,9 @@
     "alcance": "Toque",
     "alvo": "1 ser",
     "duracao": "Instantânea",
-    "resistencia": "Fortitude evita contaminação (DT 30)",
-    "custo": "6 SAN",
-    "efeito": "Purifica o organismo do alvo removendo uma condição negativa, doença ou veneno. O alvo deve passar em Fortitude (DT 30) ou será infectado pelo Vírus do Infectcídio.\n\nDiscente (+3 SAN / Custo Total: 9 SAN): Muda o alvo para até 3 seres ao alcance de toque. Requer 3º Círculo.\n\nVerdadeiro (+6 SAN / Custo Total: 12 SAN): Execução muda para Ação Padrão, Alcance para Curto (9m) e remove até duas condições do alvo. Requer 4º Círculo e Afinidade."
+    "resistencia": "Fortitude evita contaminação (veja texto).",
+    "custo": "5 SAN",
+    "efeito": "Você utiliza a radiação e a alteração molecular da Energia para purificar o organismo de um ser, reorganizando a matéria do alvo para extirpar agentes patogênicos ou decolapsar traumas fisiológicos e mentais. Ao conjurar o ritual, você pode remover do alvo uma das seguintes condições à sua escolha: Abalado, Apavorado, Alquebrado, Atordoado, Cego, Confuso, Debilitado, Enjoado, Envenenado, Esmorecido, Exausto, Fascinado, Fatigado, Fraco, Frustrado, Lento, Ofuscado, Paralisado, Pasmo ou Surdo. Alternativamente, pode expurgar o alvo de uma doença ou um veneno ativo. Este ritual afeta condições originadas por efeitos paranormais, exceto aqueles causados diretamente pela entidade de Energia e condições de caráter permanente. Contudo, a purificação por radiação caótica cobra um preço imprevisível: imediatamente após ser curado, o alvo deve realizar um teste de Fortitude (DT 12). Se falhar, seu organismo é infectado e passa a incubar o Vírus do Infectcídio.\n\nVerdadeiro (+5 SAN / Custo Total: 10 SAN): Muda a execução para Ação Padrão e o alcance para Curto (9m). Você canaliza a radiação purificadora sem a necessidade de contato físico direto, removendo até duas condições (ou uma condição e uma doença/veneno) do alvo. Requer 4º Círculo."
   },
   {
     "nome": "Alterar Destino",
@@ -1254,11 +1254,11 @@
     "elemento": "Energia",
     "execucao": "Reação",
     "alcance": "Pessoal",
-    "alvo": "Você",
+    "alvo": "Você ou 1 aliado à sua escolha",
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "10 SAN",
-    "efeito": "Ao ser alvo de um ataque ou teste de resistência, recebe +2 etapas de dado na Defesa ou no teste de resistência.\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Alcance muda para Curto (9m) e o alvo passa a ser 1 aliado à sua escolha. Requer 4º Círculo e Afinidade."
+    "efeito": "Você vislumbra um milissegundo do futuro imediato, estendendo um cálculo quântico e caótico de probabilidades para colapsar a Realidade a seu favor ou em proteção a um companheiro dentro do alcance. Quando você ou 1 aliado à sua escolha em alcance curto for alvo de um ataque ou de uma habilidade/ritual que exija um teste de resistência, você conjura este ritual como reação para conceder +2 etapas de dado no teste de resistência do alvo contra aquela ameaça específica ou +12 na defesa."
   },
   {
     "nome": "Deflagração de Energia",
@@ -1269,9 +1269,9 @@
     "alcance": "Pessoal",
     "alvo": "Esfera de 15m de raio centrada em você",
     "duracao": "Instantânea",
-    "resistencia": "Fortitude parcial (DT = 5 + INT/PRE + Bônus de Ocultismo)",
+    "resistencia": "Fortitude parcial",
     "custo": "10 SAN",
-    "efeito": "Libera uma explosão cósmica (você é imune). Causa 12d6+12 de dano de Energia e deixa todos os itens tecnológicos na área Quebrados (sucesso reduz dano e recupera os itens em 1d4 rodadas).\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): Torna a explosão seletiva, afetando apenas os alvos e objetos à sua escolha. Requer 4º Círculo e Afinidade."
+    "efeito": "Você comprime uma quantidade colossal de estática Paranormal ao redor do seu corpo e a libera em um colapso térmico e eletromagnético equivalente ao nascimento momentâneo de uma estrela, mantendo controle absoluto sobre os vetores de descarga. Você é completamente imune à explosão que gera, e o impacto torna-se seletivo, afetando apenas os alvos e objetos à sua escolha dentro do raio de 15m. Todas as criaturas escolhidas na área sofrem 12d6+12 de dano de Energia, e todas as armas de fogo, equipamentos eletrônicos, dispositivos e utensílios tecnológicos escolhidos dentro do raio sofrem uma sobrecarga crítica (ficando na condição Quebrado).\n• Sucesso na Fortitude: O alvo sofre metade do dano e seus itens tecnológicos escolhidos voltam a funcionar normalmente após 1d4 rodadas."
   },
   {
     "nome": "Teletransporte",
@@ -1284,6 +1284,6 @@
     "duracao": "Instantânea",
     "resistencia": "Nenhuma",
     "custo": "10 SAN",
-    "efeito": "Teletransporta os alvos para um local conhecido a até 1.000 km de distância (exige teste de Ocultismo com DT variável pelo conhecimento do local).\n\nVerdadeiro (+5 SAN / Custo Total: 15 SAN): O alcance vetorial expande-se para qualquer local no planeta Terra. Requer 4º Círculo e Afinidade."
+    "efeito": "O ritual desmaterializa o corpo e os equipamentos dos alvos em feixes puramente energéticos e os rematerializa instantaneamente em qualquer local no planeta Terra à sua escolha, independentemente da distância. Ao conjurar este ritual, você deve realizar um teste de Ocultismo cuja DT varia de acordo com o seu nível de conhecimento do destino:\n• DT 7: Um local que você visita com frequência.\n• DT 12: Um local que você já visitou pelo menos uma vez.\n• DT 17: Um local que você nunca visitou, mas conhece através da descrição detalhada de alguém que esteve lá. (Você não pode se teletransportar para um lugar que nunca visitou sem a descrição prévia de uma testemunha - por exemplo, é impossível definir o destino como \"o cativeiro onde o refém está\" se nunca esteve lá nem conversou com quem esteve).\n• Sucesso: Todos os alvos chegam exatamente ao local desejado.\n• Falha: Os alvos reaparecem em um local similar, porém incorreto ou afastado (a uma distância de 1d10x10 km do destino original).\n• Falha por 5 ou mais: O salto quântico colapsa. O ritual falha, o custo em SAN é gasto normalmente e você fica Atordoado por 1d4 rodadas."
   }
 ]
