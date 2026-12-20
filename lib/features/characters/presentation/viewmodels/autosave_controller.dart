@@ -8,8 +8,10 @@ import 'package:flutter_riverpod/misc.dart';
 
 /// Provider do autosave — família por ficha aberta (doc §7.1).
 final NotifierProviderFamily<AutosaveController, SaveStatus, String>
-    autosaveControllerProvider = NotifierProvider.family<
-        AutosaveController, SaveStatus, String>(AutosaveController.new);
+autosaveControllerProvider =
+    NotifierProvider.family<AutosaveController, SaveStatus, String>(
+      AutosaveController.new,
+    );
 
 /// Controlador de autosave por ficha aberta (debounce de 600 ms).
 class AutosaveController extends Notifier<SaveStatus> {

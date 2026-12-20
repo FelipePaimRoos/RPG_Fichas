@@ -1,232 +1,230 @@
 [
   {
     "nome": "Algemas",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Exige empunhar as algemas, agarrar o alvo e vencer teste oposto de agarrar. Ambos os pulsos: sofre -2D em testes com as mãos e impede gesticular/conjurar rituais. Pulso a objeto imóvel: impede deslocamento. Fuga: Acrobacia contra DT 25/30 ou chave."
+    "descricao": "Par de algemas de uso policial, feita para impedir movimento manuais ou de deslocamento.",
+    "efeito": "Para algemar uma pessoa que não esteja indefesa, você precisa empunhar as algemas, agarrar o alvo (teste de Luta oposto) e vencer um novo teste oposto de agarrar na rodada seguinte. O alvo sofre 2 desvantagens em testes que exijam o uso das mãos e fica impossibilitado de gesticular/conjurar rituais. Você pode prender ele a uma superfície adequada para impedir completamente o deslocamento do alvo. Escapar das algemas exige um teste de Acrobacia contra DT 15 (ou a posse da chave correspondente)."
   },
   {
     "nome": "Arpéu",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Gancho de aço acoplável a corda. Fixação à distância exige teste de Pontaria (DT 7). Escalar com corda ancorada concede +2 em Atletismo."
+    "descricao": "Gancho de aço acoplável a uma corda para fixação em superfícies elevadas (muros, sacadas, parapeitos).",
+    "efeito": "Prender o arpéu a distância exige um teste de Pontaria (DT 7). Escalar com o auxílio da corda ancorada concede +2 em testes de Atletismo."
   },
   {
     "nome": "Bandoleira",
-    "tipo": "Item Operacional / Item Vestido",
     "espaco": 1,
-    "efeito": "Cinto/alça tática. Uma vez por rodada, permite sacar ou guardar qualquer item do inventário como ação livre."
+    "descricao": "Um cinto/alça tática com compartimentos de saque rápido.",
+    "efeito": "Uma vez por rodada, permite sacar ou guardar quaisquer itens operacionais, acessórios e explosivos com espaço 1 do inventário como uma ação livre."
   },
   {
     "nome": "Binóculos",
-    "tipo": "Item Operacional",
     "espaco": 1,
+    "descricao": "Feito para facilitar a visão de objetos ao longe.",
     "efeito": "Concede +2 em testes de Percepção focados em observar objetos, locais ou alvos distantes."
   },
   {
     "nome": "Bloqueador de Sinal",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Emite frequências de ruído que impedem qualquer celular ou rádio em alcance Médio (18m) de estabelecer conexão ou ligações."
+    "descricao": "Dispositivo de contramedida eletrônica que emite frequências de ruído.",
+    "efeito": "Impede que qualquer dispositivo eletrônico em alcance Médio (18m) estabeleça conexão."
   },
   {
     "nome": "Cicatrizante",
-    "tipo": "Item Operacional / Medicamento",
     "espaco": 1,
-    "efeito": "Gastar ação padrão para aplicar spray sintético em si ou aliado adjacente. Cura 2d8+2 Pontos de Vida (PV)."
+    "descricao": "Spray sintético feito para a cicatrização de ferimentos.",
+    "efeito": "Gastar uma ação padrão para aplicar o spray sintético em si mesmo ou em um aliado adjacente. Cura 1d8+2 Pontos de Vida (PV)."
   },
   {
     "nome": "Corda",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Rolo de 10 metros. Concede +2 em Atletismo para subir/descer superfícies verticais e permite imobilizar alvos inconscientes."
+    "descricao": "Rolo de 10 metros de corda de alta resistência.",
+    "efeito": "Concede +2 em testes de Atletismo para subir/descer superfícies verticais, além de permitir imobilizar alvos inconscientes como se fosse uma algema, mas com DT 7 para se soltar."
   },
   {
     "nome": "Equipamento de Sobrevivência",
-    "tipo": "Item Operacional",
     "espaco": 2,
-    "efeito": "Conjunto de acampamento e navegação. Concede +2 em Sobrevivência para acampar e orientar-se, permitindo o teste mesmo sem ser treinado."
+    "descricao": "Conjunto de acampamento e navegação.",
+    "efeito": "Concede +2 em testes de Sobrevivência para acampar e orientar-se, permitindo realizar esses testes mesmo sem ser treinado na perícia; além disso, melhora em um passo o grau de descanso ao acampar."
   },
   {
     "nome": "Lanterna Tática",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Projeta facho em cone de 9m. Uso ofensivo: gastar ação de movimento para focar nos olhos de uma criatura em alcance Curto deixa-a Ofuscada por 1 rodada."
+    "descricao": "Projetor de facho direcionado que ilumina uma área.",
+    "efeito": "Ilumina um cone de 9m. Pode, com uma ação de movimento, focar a luz diretamente nos olhos de uma criatura em alcance curto, deixando o alvo ofuscado por 1 rodada; um mesmo alvo fica imune a este efeito pelo restante da cena após ser atingido e precisa ter olhos."
   },
   {
     "nome": "Máscara de Gás",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Máscara vedada com filtro de carvão. Concede +2D (ou +5) em Fortitude contra efeitos que dependam de respiração (gases, lacrimogêneo, anestésicos)."
+    "descricao": "Uma máscara panorâmica vedada com filtro de carvão ativado.",
+    "efeito": "Concede +4 em testes de Fortitude contra efeitos que dependam de respiração (como gases tóxicos, lacrimogêneo ou anestésicos)."
   },
   {
     "nome": "Mochila Militar",
-    "tipo": "Item Operacional / Item Vestido",
     "espaco": 0,
-    "efeito": "Mochila ergonômica vestida. Aumenta a capacidade de carga total em +2 Espaços."
+    "descricao": "Uma mochila tática ergonômica de alta resistência.",
+    "efeito": "Aumenta a sua capacidade de carga total em +2 Espaços."
   },
   {
     "nome": "Óculos de Visão Térmica",
-    "tipo": "Item Operacional / Item Vestido",
     "espaco": 1,
-    "efeito": "Lentes digitais que destacam assinaturas térmicas. Ignora penalidades em testes e ataques causadas por Camuflagem (fumaça, escuridão, folhagens)."
+    "descricao": "Lentes digitais que destacam assinaturas de calor no ambiente.",
+    "efeito": "Ignora penalidades em testes e ataques causados por camuflagem; funciona apenas em alvos que tenham assinatura de calor."
   },
   {
     "nome": "Pé de Cabra",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Concede +2 em Força/Atletismo para arrombar portas ou estruturas. Em combate, pode ser usado como arma corpo a corpo com estatísticas de Bastão."
+    "descricao": "Equipamento de metal feito para arrombar portas.",
+    "efeito": "Concede +2 em testes de Atletismo para arrombar portas, janelas ou estruturas. Pode ser empregado como uma arma corpo a corpo com as mesmas estatísticas de um Bastão."
   },
   {
     "nome": "Pistola de Dardos",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "alcance": "Curto (9m)",
-    "efeito": "Dispara dardos anestésicos. Ataque à distância (Pontaria). Falha em Fortitude (DT Agi) deixa o alvo Inconsciente até o fim da cena; sucesso reduz para Desprevenido e Lento por 1 rodada. Acompanha 2 dardos."
+    "descricao": "Dispara dardos pressurizados carregados com anestésico de ação rápida.",
+    "efeito": "Realize um ataque à distância (Pontaria) alcance curto. Se acertar, o alvo deve fazer um teste de Fortitude (DT Agi); em caso de falha o alvo fica inconsciente até o fim da cena, se passar reduz o efeito para a condição Lento por 1 rodada. Acompanha 2 dardos."
   },
   {
     "nome": "Pistola Sinalizadora",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "alcance": "Curto (9m)",
-    "efeito": "Projeta facho luminoso no céu. Em combate, funciona como arma de disparo leve que causa 2d6 de dano de Fogo. Acompanha 2 cargas."
+    "descricao": "Arma de fogo utilizada para sinalização.",
+    "efeito": "Projeta um facho luminoso e ruidoso no céu para sinalização. Funciona como uma arma de disparo leve que causa 2d6 de dano de Fogo, alcance curto. Acompanha 2 cargas."
   },
   {
     "nome": "Soqueira",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Concede +1 no dano de ataques desarmados e os converte em dano letal. Pode receber modificações e maldições de armas corpo a corpo."
+    "descricao": "Peça metálica encaixada nos nós dos dedos.",
+    "efeito": "Concede +1 no dano de ataques desarmados e os converte em dano letal. Pode receber modificações e maldições de armas corpo a corpo, aplicando seus benefícios diretamente aos ataques desarmados do usuário."
   },
   {
     "nome": "Spray de Pimenta",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Gastar ação padrão contra alvo adjacente. Causa a condição Cego por 1d4 rodadas (Fortitude - DT Agi evita)."
+    "descricao": "Dispara um agente lacrimogêneo concentrado.",
+    "efeito": "Realiza um ataque contra um alvo adjacente; o alvo fica cego por 1d4 rodadas. Fortitude DT Agi evita a condição. Possui carga suficiente para 2 usos."
   },
   {
     "nome": "Taser",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Gastar ação padrão contra alvo adjacente. Causa 1d6 de dano de Eletricidade e deixa o alvo Atordoado por 1 rodada (Fortitude - DT Agi evita). Possui 2 cargas."
+    "descricao": "Dispositivo de eletrochoque de contato.",
+    "efeito": "Realiza um ataque contra um alvo adjacente, causa 1d6 de dano de Eletricidade e deixa o alvo Atordoado por 1 rodada. Fortitude DT Agi evita a condição. Bateria interna suficiente para 2 usos."
   },
   {
     "nome": "Traje Hazmat",
-    "tipo": "Item Operacional",
     "espaco": 2,
-    "efeito": "Traje selado para isolamento contra agentes biológicos e químicos. Concede +2 em testes de resistência contra perigos ambientais e RD 5 contra dano Químico."
+    "descricao": "Traje selado para isolamento contra agentes biológicos e químicos.",
+    "efeito": "Concede +2 em testes de resistência contra perigos ambientais e RD 5 contra dano Químico."
   },
   {
     "nome": "Alarme de Movimento",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Monitora área em cone de 30m. Sensibilidade ajustável. Pode enviar notificação silenciosa (Discreta) ou alarme sonoro (Barulhenta)."
+    "descricao": "Equipamento de monitoramento de movimento.",
+    "efeito": "Exige uma ação completa para posicionar e calibrar. Monitora uma área em cone de 30m na direção em que foi apontado. É controlado via aplicativo em celular ou dispositivo próprio. É possível definir a sensibilidade no momento da ativação (por tamanho do ser) e o tipo de sinalização: discreta (envia uma notificação silenciosa para o dispositivo de controle) ou barulhenta (emite um alarme sonoro de alto decibel, alertando todos na área)."
   },
   {
     "nome": "Alimento Energético",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Gastar ação padrão para consumir. Restaura a clareza mental, recuperando 1d4 de Sanidade."
+    "descricao": "Alimento feito com cafeína ou outras propriedades energéticas.",
+    "efeito": "Restaura a clareza mental do agente, recuperando 1d4 Sanidade. Gastar uma ação padrão para consumir o suplemento ou pode ser consumido em uma cena de interlúdio."
   },
   {
     "nome": "Aplicador de Medicamentos",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Comporta até 3 doses de líquidos/injetáveis. Acoplado ao corpo, permite injetar qualquer dose gastando apenas uma ação de movimento."
+    "descricao": "Acoplado ao braço ou perna do agente, injeta substâncias químicas.",
+    "efeito": "Permite injetar qualquer uma das doses armazenadas gastando apenas uma ação de movimento em vez de uma ação padrão. Comporta até 3 doses de substâncias como cicatrizantes ou medicamentos. Carregar 1 dose no aplicador exige uma ação padrão."
   },
   {
     "nome": "Braçadeira Reforçada",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Ao utilizar a ação tática de Bloqueio, a Resistência a Dano (RD) temporária concedida pelo bloqueio aumenta em +2."
+    "descricao": "Proteções anatômicas de impacto usadas em esportes de contato e artes marciais.",
+    "efeito": "Ao utilizar a reação de Bloqueio, a Resistência a Dano (RD) temporária concedida pelo bloqueio aumenta em +2; não acumula com proteções pesadas ou escudos."
   },
   {
     "nome": "Cão Adestrado",
-    "tipo": "Item Operacional / Acompanhante",
-    "espaco": "N/A",
-    "efeito": "Exige treinamento em Adestramento. Atua como Aliado de campo para suporte em Percepção, rastreamento ou combate."
+    "espaco": 0,
+    "descricao": "Cão treinado e seu melhor amigo.",
+    "efeito": "O cão atua como um Aliado de campo (concedendo suporte em Percepção, rastreamento ou auxílio em combate, conforme a especialização do aliado). Exige ser Treinado em Adestramento."
   },
   {
     "nome": "Coldre Saque Rápido",
-    "tipo": "Item Operacional",
     "espaco": 1,
+    "descricao": "Suporte anatômico de retenção passiva.",
     "efeito": "Uma vez por rodada, permite sacar ou guardar uma arma de fogo leve como uma ação livre."
   },
   {
     "nome": "Equipamento de Escuta",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Inclui 1 receptor (90m) e 3 microtransmissores (9m). Instalação padrão exige Crime (DT 20); instalação discreta exige Furtividade vs Percepção e aumenta DT para 25."
+    "descricao": "1 receptor e 3 microtransmissores.",
+    "efeito": "Requer alguns minutos e um teste de Crime (DT 7). Falhar significa que o transmissor não funcionará. A DT para encontrar a escuta oculta é igual ao resultado do seu teste de Crime. Alcance do receptor de 90m e os microtransmissores captam áudio em um raio de 9m."
   },
   {
     "nome": "Estrepes",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Espalhar em quadrado de 1,5m com ação padrão. Causa 1d4 de dano de Perfuração e condição Lento. Reflexos (DT Agi) evita."
+    "descricao": "Conjunto de pequenos objetos pontiagudos feitos para complicar a passagem de pessoas.",
+    "efeito": "Você pode gastar uma ação padrão para espalhar os estrepes em um quadrado de 1,5m. Qualquer ser que pisar na área sofre 1d4 de dano de Perfuração e fica com a condição Lento até ser tratado ou até o fim do dia. Pode ser lançado como parte da sua rodada numa cena de perseguição, mas impõe 1 desvantagem no seu teste de perseguição daquela rodada. Perseguidores que passarem pela área sofrem 1 desvantagem em testes de perseguição até o fim da cena, ou garante +2 no teste de todos os perseguidos. Passar em um teste de Reflexos (DT Agi) evita o efeito dos estrepes. Seres imunes a dano de perfuração, que voam, incorpóreos ou que reduzem todo o dano do ataque não são afetados."
   },
   {
     "nome": "Faixa de Pregos",
-    "tipo": "Item Operacional",
     "espaco": 2,
-    "efeito": "Destrói pneus de veículos forçando teste de pilotagem. Contra seres, cobre linha de 4,5m, causando 2d4 de Perfuração e condição Lento (Reflexos DT Agi evita)."
+    "descricao": "Uma trilha sanfonada de perfuradores metálicos voltada primariamente para a interdição de vias e veículos.",
+    "efeito": "Funciona de forma similar aos estrepes, mas cobre uma linha de até 4,5m. Seres que atravessem a faixa sofrem 2d4 de dano de Perfuração e entram na condição Lento (Reflexos DT Agi evita). Quando um veículo passa sobre a faixa, seus pneus são destruídos instantaneamente, forçando o condutor a realizar um teste de Pilotagem DT Agi para não perder o controle e parar o veículo abruptamente ou causar um sinistro."
   },
   {
     "nome": "Isqueiro",
-    "tipo": "Item Operacional",
-    "espaco": 0,
-    "efeito": "Gastar ação de movimento para acender pequena chama. Incendeia materiais inflamáveis e ilumina raio de 3m."
+    "espaco": 0.5,
+    "descricao": "Pequeno objeto com peneira que cria pequenas chamas.",
+    "efeito": "Permite incendiar materiais inflamáveis e projeta iluminação fraca em um raio de 3m. Gasta uma ação de movimento para acender uma pequena chama."
   },
   {
     "nome": "Óculos Escuros",
-    "tipo": "Item Operacional / Item Vestido",
-    "espaco": 0,
-    "efeito": "Concede imunidade à condição Ofuscado causada por luzes fortes ou flashes convencionais."
+    "espaco": 0.5,
+    "descricao": "Lentes de proteção contra a incidência de luz direta.",
+    "efeito": "O personagem ganha imunidade à condição ofuscado causada por luzes fortes ou flashes convencionais."
   },
   {
     "nome": "Óculos de Visão Noturna",
-    "tipo": "Item Operacional / Item Vestido",
     "espaco": 1,
-    "efeito": "Concede Visão no Escuro ao usuário, mas impõe -1D em testes de resistência contra Ofuscado e flashes intensos de luz."
+    "descricao": "Dispositivo eletrônico alimentado por bateria feito para visualização no escuro.",
+    "efeito": "Concede Visão no Escuro ao usuário. Devido à amplificação luminosa nos olhos, o usuário sofre 1 desvantagem em testes de resistência contra a condição ofuscado e efeitos baseados em flashes intensos de luz (como Granadas de Atordoamento)."
   },
   {
     "nome": "Pá",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Concede +2 em Força/Atletismo para cavar ou remover entulhos. Em combate, pode ser usada como arma corpo a corpo com estatísticas de Bastão."
+    "descricao": "Ferramenta feita para cavar.",
+    "efeito": "Concede +2 em testes de Força/Atletismo para cavar buracos, remover entulhos ou desobstruir passagens. Pode ser empregada como uma arma corpo a corpo com as mesmas estatísticas de um Bastão."
   },
   {
     "nome": "Paraquedas",
-    "tipo": "Item Operacional",
     "espaco": 2,
-    "efeito": "Anula dano de queda quando acionado corretamente (operado automaticamente por Veteranos em perícias específicas ou teste de Reflexos DT 20)."
+    "descricao": "Vestimenta para prevenção de queda em grandes altitudes.",
+    "efeito": "Anula completamente o dano de queda quando acionado no momento correto. Requer um teste de Reflexos (DT 7). Se falhar, o equipamento abre com atraso, reduzindo o dano de queda apenas à metade."
   },
   {
     "nome": "Traje de Mergulho",
-    "tipo": "Item Operacional / Vestimenta",
     "espaco": 2,
-    "efeito": "Garante 1 hora de oxigênio sob a água. Concede +2 em testes de resistência contra perigos ambientais e RD 3 contra dano Químico."
+    "descricao": "Vestimenta para prevenção de asfixia e falta de ar embaixo da água.",
+    "efeito": "Traje térmico impermeável acoplado a tanque e máscara, garantindo 1 hora de oxigênio sob a água. Concede +2 em testes de resistência contra perigos ambientais e RD 3 contra dano químico. Ação Completa para vestir ou despir."
   },
   {
     "nome": "Traje Espacial",
-    "tipo": "Item Operacional / Vestimenta",
     "espaco": 3,
-    "efeito": "Unidade selada com autonomia de 8 horas. Concede +2D (ou +5) em testes de resistência contra perigos extremos (vácuo, radiação, frio/calor estelar) e RD 5 contra dano Químico."
+    "descricao": "Vestimenta para prevenção de asfixia e falta de ar no espaço sideral.",
+    "efeito": "Unidade selada com autonomia de 8 horas de oxigênio e água. Concede +5 em testes de resistência contra perigos ambientais extremos e RD 5 contra dano químico. Conta como Vestimenta. 2 Rodadas para vestir ou despir."
   },
   {
     "nome": "Bloody Mary Batizada",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Gastar ação padrão para ingerir. Livra imediatamente de uma condição mental e/ou de medo, mas causa 2d4 de dano mental (Sanidade)."
+    "descricao": "Uma mistura tática e caseira extremamente agressiva, projetada para causar um choque sensorial e forçar a mente a expelir traumas, pânicos e bloqueios recentes.",
+    "efeito": "Ao ingerir a bebida (consumindo uma ação padrão), você se livra imediatamente de uma condição mental e/ou de medo que esteja afetando seu personagem, mas o impacto psicológico do composto é severo e doloroso; ao consumir o drink, você sofre 2d4 pontos de dano mental."
   },
   {
     "nome": "Paçoca",
-    "tipo": "Item Operacional",
     "espaco": 1,
-    "efeito": "Refeição/prato rápido. Uma vez por dia (Conforto da Tarde), restaura 1d8+1 PV, 1d8+1 PE e 1d8+1 SAN."
+    "descricao": "Uma iguaria típica brasileira à base de amendoim torrado, açúcar e farinha de mandioca, extremamente popular pelo seu valor calórico e sabor reconfortante em momentos de alto estresse.",
+    "efeito": "Conta como uma refeição rápida, ideal para consumo rápido durante pausas curtas. Uma vez por dia, ao consumir uma paçoca especial (ou em momentos de alívio e celebração, a critério do Mestre), o conforto nostálgico e a energia do doce restauram 1d6+1 PV ou 1d6+1 SAN do personagem."
   },
   {
     "nome": "Aplicador de Adrenalina",
-    "tipo": "Item Operacional / Medicamento",
     "espaco": 1,
-    "efeito": "Gastar ação padrão para aplicar. Até o fim da cena, aumenta deslocamento em +3m, concede 2d8+2 PV temporários e +2 em perícias de Força, Agilidade e Vigor. Rebote: deixa o alvo Fatigado ao fim da cena."
+    "descricao": "Uma caneta autoinjetora pressurizada contendo uma dose concentrada de epinefrina de síntese militar, projetada para manter agentes funcionais mesmo à beira do colapso.",
+    "efeito": "Gastar uma ação padrão e consumir o item para aplicar a injeção em si mesmo ou em um alvo adjacente; concede 2d8+2 Pontos de Vida (PV) temporários, aumenta o deslocamento em +3m, concede +2 em testes de perícia baseados em Força, Agilidade e Vigor. Assim que a cena termina e o choque de adrenalina passa, o organismo sofre um colapso de exaustão: o alvo entra na condição Fatigado por uma cena."
   }
 ]

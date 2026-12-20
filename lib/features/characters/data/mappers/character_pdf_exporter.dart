@@ -120,7 +120,8 @@ abstract final class CharacterPdfExporter {
                 character.inventario.map(
                   (item) => (
                     item.nome,
-                    'Espaço: ${_numero(item.espaco)}\n${item.descricao}',
+                    'Espaço: ${_numero(item.espaco)}\n${item.descricao}'
+                        '${item.maldicoes.isEmpty ? '' : '\nMaldições: ${item.maldicoes.join(', ')}'}',
                   ),
                 ),
               ),

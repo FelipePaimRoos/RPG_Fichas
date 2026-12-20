@@ -48,17 +48,9 @@
     "efeito": "Projétil explosivo de uso único para a bazuca. Cada foguete ocupa 1 espaço individual."
   },
   {
-    "nome": "Munição de Calibre Grosso",
-    "tipo": "Munição Especial",
-    "quantidade_por_pacote": "30 para Balas Curtas, 20 para Balas Longas e 10 para Cartuchos",
-    "armas_compativeis": "Armas de Fogo com a modificação Calibre Grosso",
-    "espaco": 1,
-    "efeito": "Só pode ser disparada por armas com a modificação Calibre Grosso. Tentar utilizar esta munição numa arma padrão causa travamento instantâneo ou danos ao mecanismo."
-  },
-  {
     "nome": "Granada 40mm",
-    "tipo": "Explosivo / Munição Tática",
-    "quantidade_por_pacote": "Consumida individualmente por disparo",
+    "tipo": "Explosivo",
+    "quantidade_por_pacote": "1 granada",
     "armas_compativeis": "Exclusiva para o Lançador de Granadas",
     "espaco": 1,
     "efeito": "Cada projétil disparado gasta 1 unidade. Utiliza as regras e variantes dos modelos de granada correspondentes (Atordoamento, Fumaça, Incendiária, Fragmentação, etc.). Não possui efeito se arremessada manualmente."

@@ -56,12 +56,12 @@ class WoundsSection extends ConsumerWidget {
   }
 
   static String _hintFor(AttributeId attribute) => switch (attribute) {
-        AttributeId.forca => 'Desv. Força & Metade Carga',
-        AttributeId.agilidade => 'Desv. Agilidade & -3m Desloc.',
-        AttributeId.intelecto => 'Desv. Intelecto',
-        AttributeId.presenca => 'Desv. Presença',
-        AttributeId.vigor => 'Desv. Vigor & Metade Cura Vida',
-      };
+    AttributeId.forca => 'Desv. Força & Metade Carga',
+    AttributeId.agilidade => 'Desv. Agilidade & -3m Desloc.',
+    AttributeId.intelecto => 'Desv. Intelecto',
+    AttributeId.presenca => 'Desv. Presença',
+    AttributeId.vigor => 'Desv. Vigor & Metade Cura Vida',
+  };
 }
 
 class _WoundBox extends StatelessWidget {

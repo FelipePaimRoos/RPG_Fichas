@@ -15,8 +15,7 @@ class DescriptionSection extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final character =
-        ref.watch(sheetProvider(characterId)).requireValue;
+    final character = ref.watch(sheetProvider(characterId)).requireValue;
     final vm = ref.read(sheetProvider(characterId).notifier);
 
     return SectionCard(
@@ -29,8 +28,7 @@ class DescriptionSection extends ConsumerWidget {
               label: 'Aparência',
               child: BoundTextArea(
                 value: character.descAparencia,
-                onChanged: (value) =>
-                    vm.set((c) => c.descAparencia = value),
+                onChanged: (value) => vm.set((c) => c.descAparencia = value),
               ),
             ),
             FieldLabel(
@@ -45,16 +43,14 @@ class DescriptionSection extends ConsumerWidget {
               label: 'Histórico',
               child: BoundTextArea(
                 value: character.descHistorico,
-                onChanged: (value) =>
-                    vm.set((c) => c.descHistorico = value),
+                onChanged: (value) => vm.set((c) => c.descHistorico = value),
               ),
             ),
             FieldLabel(
               label: 'Objetivo',
               child: BoundTextArea(
                 value: character.descObjetivo,
-                onChanged: (value) =>
-                    vm.set((c) => c.descObjetivo = value),
+                onChanged: (value) => vm.set((c) => c.descObjetivo = value),
               ),
             ),
           ]),
@@ -64,8 +60,7 @@ class DescriptionSection extends ConsumerWidget {
               label: 'Anotações Gerais',
               child: BoundTextArea(
                 value: character.descAnotacoes,
-                onChanged: (value) =>
-                    vm.set((c) => c.descAnotacoes = value),
+                onChanged: (value) => vm.set((c) => c.descAnotacoes = value),
               ),
             ),
           ),

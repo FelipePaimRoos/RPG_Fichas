@@ -3,68 +3,69 @@
     "nome": "Kit de Perícia",
     "tipo": "Acessório",
     "espaco": 1,
-    "efeito": "Conjunto de ferramentas indispensáveis para a execução de certas perícias (Medicina, Tecnologia, Crime, etc.). Realizar um teste que exige um kit sem possuí-lo impõe penalidade de -2."
+    "empunhadura": "Exige 1 mão ocupada durante o uso",
+    "efeito": "Um conjunto de ferramentas e instrumentos específicos indispensáveis para a execução de certas perícias ou usos avançados (como Medicina, Tecnologia, Crime, entre outras). Realizar um teste de perícia que exige um kit sem possuí-lo impõe uma penalidade de -2 no teste. Existe um kit de perícia dedicado para cada perícia que requer ferramentas apropriadas."
   },
   {
     "nome": "Utensílio",
     "tipo": "Acessório",
     "espaco": 1,
     "empunhadura": "Exige 1 mão ocupada durante o uso",
-    "efeito": "Item funcional para utilidade prática (ex.: smartphone, lupa). Concede +2 em uma perícia específica, exceto Luta e Pontaria."
+    "efeito": "Um item funcional ou focado em uma utilidade prática (ex.: smartphone, notebook, lupa, canivete multiuso ou um detector de frequência). Concede +2 em uma perícia específica (exceto Luta e Pontaria). Dispositivos incomuns ou tecnológicos exigem aprovação do Mestre. Bônus de utensílios não se acumulam com outros acessórios na mesma perícia."
   },
   {
     "nome": "Vestimenta",
     "tipo": "Acessório",
     "espaco": 1,
     "tempo_de_troca": "Ação Completa para vestir ou despir",
-    "efeito": "Peça vestível para favorecer tarefas (ex.: botas para Atletismo, terno para Diplomacia). Concede +2 em uma perícia específica (exceto Luta e Pontaria). Limite de duas vestimentas simultâneas."
+    "efeito": "Uma peça de vestuário ou acessório vestível projetado para favorecer a execução de determinadas tarefas (ex.: botas táticas para Atletismo, um terno de alta costura para Diplomacia, ou trajes camuflados para Furtividade). Concede +2 em uma perícia específica (exceto Luta e Pontaria). Você pode se beneficiar dos bônus de no máximo duas vestimentas simultaneamente."
   },
   {
     "nome": "Amuleto Sagrado",
-    "tipo": "Utensílio Especial / Acessório",
+    "tipo": "Acessório Especial",
     "espaco": 1,
-    "efeito": "Objeto de fé que blinda a mente do agente. Concede +2 em Religião e +2 em Vontade."
+    "efeito": "Um objeto de fé (como um rosário, fio de contas, shimenawa ou símbolo religioso) que blinda a mente do agente. Concede +2 em Religião e +2 em Vontade."
   },
   {
     "nome": "Celular",
-    "tipo": "Utensílio Especial / Acessório",
+    "tipo": "Acessório Especial",
     "espaco": 1,
-    "efeito": "Permite comunicação, gravação de mídias e acesso à rede. Com internet, concede +2 em testes para pesquisar informações (Investigação, Ciências, Atualidades). Possui LED com iluminação em cone de 4,5m."
+    "efeito": "Permite comunicação, gravação de mídias e acesso à rede. Pesquisa: Se houver conexão com a internet, concede +2 em testes de perícia voltados a adquirir/pesquisar informações (como Atualidades). Iluminação: Possui um LED integrado que ilumina uma área em cone de 4,5m."
   },
   {
     "nome": "Chave de Fenda Universal",
-    "tipo": "Utensílio Especial / Acessório",
+    "tipo": "Acessório Especial",
     "espaco": 1,
-    "efeito": "Ferramenta versátil. Concede +2 em testes para criar ou reparar objetos (Profissão ou Tecnologia) ou como apoio técnico."
+    "efeito": "Uma ferramenta versátil e ajustável. Concede +2 em testes de perícia para criar ou reparar objetos de qualquer complexidade."
   },
   {
     "nome": "Chaves",
-    "tipo": "Item Comum / Utensílio",
-    "espaco": 0,
-    "efeito": "Molho de chaves diversificado. Tilintar o molho para distração concede +2 no próximo teste de Furtividade na mesma rodada."
+    "tipo": "Acessório Especial",
+    "espaco": 0.5,
+    "efeito": "Um molho de chaves diversificado. Jogar ou tilintar o molho para distrair a atenção de um alvo concede +2 no próximo teste de Furtividade realizado na mesma rodada."
   },
   {
     "nome": "Documentos Falsos",
-    "tipo": "Utensílio Especial / Acessório",
-    "espaco": "0 ou 1",
-    "efeito": "Credenciais sob identidade falsa. Concede +2 em Diplomacia, Enganação e Intimidação ao se passar pela pessoa ou cargo."
+    "tipo": "Acessório Especial",
+    "espaco": 0.5,
+    "efeito": "Um conjunto de credenciais e identificações funcionais sob uma identidade falsa. Concede +2 em testes de Diplomacia, Enganação e Intimidação ao tentar se passar pela pessoa ou cargo representado pela documentação."
   },
   {
     "nome": "Manual Operacional",
-    "tipo": "Item Utilitário / Acessório",
+    "tipo": "Acessório Especial",
     "espaco": 1,
-    "efeito": "Guia focado em uma perícia. Estudo em ação de Interlúdio permite usar a perícia como Treinado até o próximo Interlúdio (versão Aprimorada concede +5)."
+    "efeito": "Um guia prático focado em uma perícia específica. Estudo: Gastar uma ação de Interlúdio lendo o manual permite que você utilize a perícia correspondente como se fosse Treinado nela até o próximo Interlúdio. Versão Aprimorada: Se possuir a modificação Aprimorado, o manual também concede +2 no teste da perícia enquanto o efeito durar. Limitação: É possível se beneficiar de apenas um Manual Operacional por vez."
   },
   {
-    "nome": "Notebook (ou Tablet)",
-    "tipo": "Utensílio Especial / Acessório",
+    "nome": "Notebook",
+    "tipo": "Acessório Especial",
     "espaco": 1,
-    "efeito": "Dispositivo portátil. Com internet, concede +2 em busca de informações. No Interlúdio (Relaxar), recupera +1 SAN adicional. Possui tela com iluminação em cone de 4,5m."
+    "efeito": "Dispositivo portátil de alta capacidade de processamento. Pesquisa: Com acesso à internet, concede +2 em testes de perícia envolvidos na busca de informações. Descanso e Entretenimento: Ao escolher a ação Relaxar durante um Interlúdio, a tela e os recursos do aparelho ajudam a espairecer, recuperando +1 Ponto de Sanidade (SAN) adicional. Iluminação: A luz emitida pelo monitor/tela ilumina em um cone de 4,5m."
   },
   {
     "nome": "Câmera Filmadora",
-    "tipo": "Acessório",
+    "tipo": "Acessório Especial",
     "espaco": 1,
-    "efeito": "Registra detalhes e anomalias. Concede +2 em Investigação e Percepção. Possui lanterna (cone de 9m) e modo de visão noturna (Visão no Escuro)."
+    "efeito": "Uma filmadora analógica ou digital de modelo antigo com lentes e filtros sensíveis, capaz de registrar detalhes e anomalias que o olho humano ignora em tempo real. Bônus de Perícia: Concede +2 em testes de Procurar e Percepção. Iluminação: Pode ser usada como lanterna tática através de seu facho de luz/canhão acoplado, iluminando um cone de 9m. Visão Noturna: Possui modo de gravação infravermelho/fósforo verde, concedendo o efeito de Visão no Escuro ao usuário enquanto estiver observando através do visor do aparelho."
   }
 ]

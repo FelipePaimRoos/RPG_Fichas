@@ -1,212 +1,230 @@
 [
   {
     "nome": "Antielemento",
+    "aplicacao": "Armas",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Armas",
-    "efeito": "Ao realizar ataque bem-sucedido contra criatura do elemento oposto/correspondente, pode gastar 2 SAN para causar +4d8 pontos de dano adicionais. O elemento é definido ao forjar (ou 1d4: 1: Conhecimento, 2: Energia, 3: Morte, 4: Sangue)."
+    "efeito": "Ao realizar um ataque bem-sucedido contra uma criatura do elemento oposto/correspondente à arma, você pode gastar 2 SAN. Se o ataque acertar, a arma canaliza a rejeição elemental do Conhecimento e causa +4d8 pontos de dano adicionais. Definido no momento em que a maldição é forjada na arma (ou role 1d4 para determinar aleatoriamente: 1: Conhecimento, 2: Energia, 3: Morte, 4: Sangue)."
   },
   {
     "nome": "Ritualística",
+    "aplicacao": "Armas",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Armas",
-    "efeito": "Permite armazenar um ritual na arma pagando os custos de Sanidade. Ao acertar um ataque, pode descarregar o ritual armazenado como ação livre, tornando o alvo atingido o alvo central do ritual."
+    "efeito": "Você pode armazenar na arma um ritual que tenha como alvo um ser ou que afete uma área, pagando os custos normais de Sanidade no momento da gravação. O ritual permanece selado e adormecido na arma. Ao acertar um ataque com a arma, você pode descarregar o ritual armazenado como uma ação livre. O ser atingido torna-se o alvo imediato ou o ponto central da área de efeito do ritual. Uma vez descarregado o efeito, a arma fica livre para armazenar um novo ritual."
   },
   {
     "nome": "Senciente",
+    "aplicacao": "Armas",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Armas",
-    "efeito": "Gastar ação de movimento e 2 SAN para despertar uma centelha de consciência: a arma flutua ao lado do usuário e realiza um ataque autônomo por rodada em alcance Curto (ou alcance máximo da arma). Exige gastar 1 SAN no início de cada turno para manter."
+    "efeito": "Gastar uma ação de movimento e 2 SAN para despertar uma centelha da sua própria consciência na arma. A arma solta-se de suas mãos e passa a flutuar ao seu lado. Uma vez por rodada, a arma realiza um ataque autônomo contra um ser à sua escolha em alcance Curto (9m) ou no alcance máximo da arma (o que for maior). O ataque utiliza os mesmos dados de perícia, bônus e rolagens que teria se você estivesse empunhando. Você deve gastar 1 SAN no início de cada um dos seus turnos para manter o efeito. Se não, a arma perde o sustentáculo mental e cai inerte no chão. Soltar a arma enquanto a maldição estiver ativa para que volte a flutuar é uma ação livre. Agarrá-la de volta no ar exige uma ação de movimento."
   },
   {
     "nome": "Empuxo",
+    "aplicacao": "Armas Corpo a Corpo",
     "elemento": "Energia",
-    "tipo": "Maldição para Armas (Exclusivo para Corpo a Corpo)",
-    "efeito": "Permite arremessar a arma em alcance Curto (9m) [ou aumenta em uma categoria se já possuía arremesso], causa +1 dado de dano ao arremessar, e retorna voando para as mãos no mesmo turno (exige reação para pegar)."
+    "efeito": "A arma ganha a capacidade de gerar descargas eletromagnéticas momentâneas, permitindo que seja arremessada em alcance Curto (9m). Se a arma já possuía a propriedade de arremesso, seu alcance aumenta em uma categoria (de Curto para Médio ou Médio para Longo). Quando arremessada, a arma aumenta 1 etapa do dano da arma. Após efetuar um ataque à distância com a arma, a Energia a faz retornar voando para suas mãos no mesmo turno. Pegar a arma de volta ao final do arremesso exige uma reação."
   },
   {
     "nome": "Energética",
+    "aplicacao": "Armas",
     "elemento": "Energia",
-    "tipo": "Maldição para Armas",
-    "efeito": "Gastar 2 SAN por ataque para converter a lâmina/projétil em puro plasma e luz: concede 2 Vantagens (+1d6) no ataque, ignora completamente a RD do alvo e converte todo o dano para o elemento Energia."
+    "efeito": "Você pode gastar 2 SAN por ataque para converter momentaneamente a lâmina/estrutura da arma ou o projétil disparado em pura matéria plasmática e luz. Durante esse ataque, a arma aumenta 1 etapa no teste de ataque e converte todo o dano causado para o elemento Energia. Armas corpo a corpo brilham intensamente como uma lâmpada fluorescente ou bastão de néon; munições disparadas adquirem a forma de feixes de laser plasmático. O dano desse ataque ignora a RD de Energia."
   },
   {
     "nome": "Vibrante",
+    "aplicacao": "Armas",
     "elemento": "Energia",
-    "tipo": "Maldição para Armas",
-    "efeito": "Vibra continuamente, permitindo realizar um Ataque Extra por rodada ao gastar 2 SAN (se o agente já possui a habilidade Ataque Extra por trilha ou classe, o custo em Sanidade diminui em -1 SAN)."
+    "efeito": "A arma vibra continuamente em uma frequência ressonante de alta aceleração. Concede ao portador a habilidade de realizar um ataque adicional ao gastar 2 SAN."
   },
   {
     "nome": "Consumidora",
+    "aplicacao": "Armas",
     "elemento": "Morte",
-    "tipo": "Maldição para Armas",
-    "efeito": "Efeito passivo: qualquer ser atingido fica com a condição Lento até o final da cena. Ativação (2 SAN ao atacar): colapsa os movimentos do alvo, deixando-o na condição Imóvel por 1 rodada."
+    "efeito": "A arma drena a entropia e desacelera o tempo biológico de quem é ferido por ela. Qualquer ser atingido por um ataque desta arma fica com a condição Lento até o final da cena. Ao atacar, você pode gastar 2 SAN. Se o ataque acertar, a força temporal da Morte colapsa os movimentos do alvo, deixando-o na condição Imóvel por 1 rodada."
   },
   {
     "nome": "Erosiva",
+    "aplicacao": "Armas",
     "elemento": "Morte",
-    "tipo": "Maldição para Armas",
-    "efeito": "Efeito passivo: causa +1d8 pontos de dano de Morte adicionais. Ativação (2 SAN ao atacar): faz a vítima sofrer 2d4 pontos de dano de Morte no início de cada turno pelas próximas 2 rodadas."
+    "efeito": "A estrutura da arma é corroída por lodo e poeira secular, acelerando a decomposição tecidual a cada golpe. Ao atacar, você pode gastar 2 SAN; se fizer, aumenta 1 etapa do dano e converte a dano de Morte. Se o ataque acertar, a decomposição contínua faz a vítima sofrer 2d4 pontos de dano de Morte no início de cada um dos turnos dela pelas próximas 2 rodadas."
   },
   {
     "nome": "Repulsora",
+    "aplicacao": "Armas",
     "elemento": "Morte",
-    "tipo": "Maldição para Armas",
-    "efeito": "Efeito passivo: emana aura que concede +2 na Defesa enquanto empunhada. Ativação (Bloqueio): gastar 2 SAN para receber um bônus adicional de +2 na Defesa contra aquele ataque."
+    "efeito": "A arma emana uma aura espiralada de fumaça cinzenta e Lodo que desacelera a trajetória de golpes e projéteis vindos na sua direção, concedendo +2 na Defesa enquanto estiver empunhada. Quando realiza a reação de Bloqueio com esta arma empunhada, você pode gastar 2 SAN para intensificar a densidade temporal da aura, recebendo um bônus de +2 na RD contra aquele ataque."
   },
   {
     "nome": "Lancinante",
+    "aplicacao": "Armas Corpo a Corpo",
     "elemento": "Sangue",
-    "tipo": "Maldição para Armas",
-    "efeito": "Efeito passivo: retalha a carne causando +1d8 pontos de dano de Sangue adicionais em cada ataque. O dado de Sangue é multiplicado em acertos críticos pelo multiplicador da arma (ex: crítico x3 inflige +3d8)."
+    "efeito": "A estrutura da arma é transformada pelo Sangue. Ao atacar, você pode gastar 2 SAN; se fizer, aumenta 1 etapa do dano e converte a dano de Sangue. Além disso, aumenta o crítico da arma em +1."
   },
   {
     "nome": "Predadora",
+    "aplicacao": "Armas Disparo ou Fogo",
     "elemento": "Sangue",
-    "tipo": "Maldição para Armas",
-    "efeito": "Efeito passivo: anula penalidades de Camuflagem Leve e Cobertura Leve, amplia o alcance de armas à distância em uma categoria e duplica a margem de ameaça da arma antes de quaisquer valores fixos."
+    "efeito": "A arma possui sede de sangue instintiva e persegue a vitalidade dos alvos, anulando completamente as penalidades causadas por Camuflagem Leve e Cobertura Leve; seu alcance aumenta em uma categoria (ex.: de Curto para Médio) e dobra seu bônus de acerto — esse efeito se aplica antes de efeitos que adicionem bônus de acerto."
   },
   {
     "nome": "Sanguinária",
+    "aplicacao": "Armas",
     "elemento": "Sangue",
-    "tipo": "Maldição para Armas",
-    "efeito": "Efeito passivo: todo ser atingido entra na condição Sangrando (o sangramento acumula a cada acerto). Acerto crítico faz o alvo ficar Fraco e o usuário recebe 2d10 PV temporários."
+    "efeito": "Os ferimentos causados pela arma rasgam tecidos e artérias violentamente. Todo ser atingido por um ataque com esta arma entra na condição Sangrando até ser tratada ou passar num teste de Vigor DT 7 + 2 para cada acúmulo de sangramento. O sangramento provocado por esta maldição acumula a cada acerto bem-sucedido (ex.: ser atingido duas vezes faz a vítima perder 2d6 PV por sangramento no início de cada um dos turnos dela). Ao conseguir um acerto crítico com a arma, ela absorve o sangue espirrado do ferimento: o alvo fica na condição Fraco e você recebe 2d10 Pontos de Vida (PV) temporários."
   },
   {
     "nome": "Abascanta",
+    "aplicacao": "Proteções",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: coberta por sigilos que concedem 2 Vantagens (+1d6) em testes de resistência contra rituais. Reflexão Ritualística (gasta reação e SAN igual ao custo do ritual para refleti-lo de volta ao conjurador, assumindo o controle das escolhas e alvos)."
+    "efeito": "A proteção é coberta por sigilos protetores que dissipam a malícia mística, concedendo 2 Vantagens em testes de resistência contra rituais. Uma vez por cena, quando for alvo de um ritual, você pode gastar uma reação e Sanidade (SAN) equivalente ao custo do ritual para refleti-lo de volta ao conjurador. As características do ritual (efeitos, DT de resistência, etc.) são mantidas, mas você assume o controle de todas as escolhas e alvos exigidos por ele."
   },
   {
     "nome": "Profética",
+    "aplicacao": "Proteções",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: concede vislumbres do futuro, fornecendo RD 5 a Conhecimento. Presciência Defensiva (gasta 2 SAN para rolar novamente um teste de resistência falhado, ficando com o melhor resultado)."
+    "efeito": "Concede vislumbres do futuro imediato através da geometria mística da armadura, fornecendo RD 5 de Conhecimento. Sempre que realizar um teste de resistência (Fortitude, Reflexos ou Vontade), você pode gastar 2 SAN para rolar novamente o teste, ficando com o melhor resultado."
   },
   {
     "nome": "Sombria",
+    "aplicacao": "Proteções",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: distorce a percepção, concedendo 2 Vantagens (+1d6) em Furtividade e ignorando penalidade de carga/peso nessa perícia. Camuflagem Cotidiana (gasta ação de movimento e 1 SAN para alterar a forma visual para vestimenta comum mantendo as propriedades)."
+    "efeito": "A proteção distorce a percepção dos observadores, concedendo 2 Vantagens em testes de Furtividade e ignorando a penalidade de carga em testes dessa perícia. Você pode gastar uma ação de movimento e 1 SAN para fazer a armadura ou escudo alterar sua forma visual, adquirindo a aparência de uma vestimenta cotidiana ou acessório comum, mantendo intactas todas as suas propriedades mecânicas (bônus de Defesa, espaço ocupado, etc.)."
   },
   {
     "nome": "Cinética",
+    "aplicacao": "Proteções",
     "elemento": "Energia",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: gera campo de repulsão eletromagnética que concede +2 na Defesa, além de RD 2 contra todos os danos (se em Proteção Leve ou Escudo) ou RD 5 contra todos os danos (se em Proteção Pesada)."
+    "efeito": "A proteção gera um campo de repulsão eletromagnética invisível que desvia os projéteis e golpes, concedendo +2 na Defesa e +2 RD contra todos os danos."
   },
   {
     "nome": "Lépida",
+    "aplicacao": "Proteções",
     "elemento": "Energia",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: amplia resposta muscular, concedendo 2 Vantagens (+1d6) em Atletismo e +3m no Deslocamento. Arrancada Sobrenatural (gasta 2 SAN para ignorar terreno difícil, receber deslocamento de escalada igual ao terrestre e imunidade a dano de queda de até 9m até o fim do turno)."
+    "efeito": "Amplifica a resposta muscular e a aceleração do portador, concedendo 2 Vantagens em testes de Atletismo e +3m no Deslocamento. Você pode gastar 2 SAN para canalizar uma sobrecarga de velocidade: até o final do seu turno você passa a ignorar Terreno Difícil, recebe Deslocamento de Escalada igual ao seu deslocamento terrestre e se torna imune a dano por queda."
   },
   {
     "nome": "Voltaica",
+    "aplicacao": "Proteções",
     "elemento": "Energia",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: absorve correntes elétricas, fornecendo RD 5 a Energia. Aura Plasmática (gasta ação de movimento e 2 SAN para envolver em arcos elétricos até o fim da cena, causando 2d6 de dano de Energia a todos os seres adjacentes no final de cada turno)."
+    "efeito": "Absorve e dissipa correntes elétricas, fornecendo RD 5 a Energia. Você pode gastar uma ação de movimento e 2 SAN para envolver a armadura ou escudo em descargas e arcos elétricos contínuos até o fim da cena; enquanto a aura estiver ativa, no final de cada um dos seus turnos você causa 2d6 pontos de dano de Energia a todos os seres adjacentes."
   },
   {
     "nome": "Letárgica",
+    "aplicacao": "Proteções",
     "elemento": "Morte",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: altera a dilatação temporal, concedendo +2 na Defesa. Negação de Críticos e Furtivos (chance percentual de absorver e anular o dano extra de críticos e furtivos, recebendo apenas o dano normal: 25% para Proteção Leve/Escudo ou 50% para Proteção Pesada)."
+    "efeito": "A proteção desacelera a trajetória e o impacto de golpes fatais ao alterar a dilatação temporal ao seu redor, concedendo +2 na Defesa. Concede uma chance de 50% de absorver e anular completamente o dano extra vindo de acertos críticos."
   },
   {
     "nome": "Repulsiva",
+    "aplicacao": "Proteções",
     "elemento": "Morte",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: dispersa decomposição e envelhecimento, concedendo RD 5 a Morte. Manto de Lodo (gasta ação de movimento e 2 SAN para secretar Lodo preto até o final da cena; retalia atacantes corpo a corpo com 2d8 de dano de Morte)."
+    "efeito": "Dispersa o efeito de decomposição e envelhecimento, concedendo RD 5 a Morte. Você pode gastar uma ação de movimento e 2 SAN para secretar uma camada espessa e pulsante de Lodo preto sobre a superfície da proteção até o final da cena. Enquanto o manto estiver ativo, qualquer ser que atingir você com um ataque corpo a corpo sofre 2d8 pontos de dano de Morte no mesmo instante."
+  },
+  {
+    "nome": "Reaproveitadora",
+    "aplicacao": "Proteções",
+    "elemento": "Morte",
+    "efeito": "A proteção concede a você +2 de Defesa; além disso, cada teste de ataque que falhar em te acertar concede 1 SAN temporária. Ela some até o fim da cena e não acumula com outras fontes que concedem sanidade temporária, prevalecendo o maior bônus."
   },
   {
     "nome": "Regenerativa",
+    "aplicacao": "Proteções",
     "elemento": "Sangue",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: reage à vitalidade, fornecendo RD 5 a Sangue. Vitalidade Vascular (gasta ação de movimento e 1 SAN para estimular cicatrização acelerada, recuperando 1d12 PV no mesmo instante)."
+    "efeito": "A proteção reage à vitalidade do portador, selando tecidos e fornecendo RD 5 a Sangue. Você pode gastar uma ação de movimento e 1 SAN para estimular a cicatrização acelerada do organismo, recuperando 1d12 PV no mesmo instante se estiver machucado; se não, recupera 1d8 PV."
   },
   {
     "nome": "Sádica",
+    "aplicacao": "Proteções",
     "elemento": "Sangue",
-    "tipo": "Maldição para Proteções",
-    "efeito": "Efeito passivo: converte dor e agressão recebidas em fúria biológica. Fúria por Trauma (no início do turno, recebe 1 Vantagem nos testes de ataque e +2 no dano para cada 20 pontos de dano sofridos desde o fim do último turno)."
+    "efeito": "A proteção absorve a dor e a agressão recebidas, convertendo o sofrimento do portador em fúria biológica. No início do seu turno, você recebe bônus em testes de ataque e rolagens de dano igual à quantidade de ataques que te acertaram na última rodada, concedendo 1 Vantagem e +2 de dano para cada ataque."
+  },
+  {
+    "nome": "Farejadora",
+    "aplicacao": "Proteções",
+    "elemento": "Sangue",
+    "efeito": "A proteção pulsa com uma consciência predatória faminta por hemorragia, reagindo aos batimentos acelerados e ao cheiro de sangue fresco antes mesmo que o golpe seja desferido. Enquanto estiver vestindo essa proteção, você recebe +4 na Defesa Passiva contra ataques realizados por inimigos na condição de Machucado e torna-se imune à condição Desprevenido."
   },
   {
     "nome": "Carisma",
+    "aplicacao": "Acessórios",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: emana aura de magnetismo pessoal e autoconfiança, aumentando o atributo Presença em +1 (não concede Sanidade adicional). Regra de penalidade: -1D em testes de Vontade e Intuição para resistir a efeitos, rituais e habilidades de Conhecimento."
+    "efeito": "O acessório emana uma aura de magnetismo pessoal e autoconfiança sobrenatural, aumentando os seus testes de Presença em 1 passo."
   },
   {
     "nome": "Conjuração",
+    "aplicacao": "Acessórios",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: contém inscrições de um ritual de 1º círculo gravado. Permite conjurar o ritual como se o conhecesse; se já o conhecer, o custo diminui em -1 SAN. Regra de penalidade: -1D em testes de Vontade e Intuição para resistir a efeitos, rituais e habilidades de Conhecimento."
+    "efeito": "O acessório contém as inscrições de um ritual de 1º círculo gravado em sua estrutura. Enquanto estiver vestindo ou empunhando o item, você pode conjurar o ritual como se o conhecesse. Se você já conhece o ritual, o custo para conjurá-lo diminui em -1 SAN (mínimo 1)."
   },
   {
     "nome": "Escudo Mental",
+    "aplicacao": "Acessórios",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: gera barreira psíquica ao redor da mente, fornecendo RD Mental 5. Regra de penalidade: -1D em testes de Vontade e Intuição para resistir a efeitos, rituais e habilidades de Conhecimento."
+    "efeito": "Gera uma barreira psíquica contínua ao redor da mente do usuário, fornecendo RD Mental 2."
   },
   {
     "nome": "Reflexão",
+    "aplicacao": "Acessórios",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Ativação: uma vez por rodada, quando for alvo direto de um ritual, pode gastar reação e SAN equivalente ao custo para refleti-lo de volta ao conjurador, assumindo o controle das decisões. Regra de penalidade: -1D em testes de Vontade e Intuição para resistir a efeitos, rituais e habilidades de Conhecimento."
+    "efeito": "Uma vez por rodada, quando for alvo direto de um ritual, você pode gastar uma reação e SAN equivalente ao custo do ritual para refleti-lo de volta ao conjurador. As características do ritual (efeitos, DT de resistência, etc.) são mantidas, mas você assume o controle de todas as decisões exigidas por ele."
   },
   {
     "nome": "Sagacidade",
+    "aplicacao": "Acessórios",
     "elemento": "Conhecimento",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: expande a capacidade cognitiva e velocidade de raciocínio, aumentando o atributo Intelecto em +1 (não concede perícias ou graus de treinamento). Regra de penalidade: -1D em testes de Vontade e Intuição para resistir a efeitos, rituais e habilidades de Conhecimento."
+    "efeito": "Sua capacidade cognitiva e velocidade de raciocínio são expandidas pelo Conhecimento, aumentando os seus testes de Intelecto em 1 passo."
   },
   {
     "nome": "Defesa",
+    "aplicacao": "Acessórios",
     "elemento": "Energia",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: malha geométrica de energia plasmática orbita o acessório, fornecendo +2 na Defesa. Regra de penalidade: -1D em testes de Reflexos e Agilidade para resistir a efeitos, rituais e habilidades de Energia."
+    "efeito": "Uma malha geométrica de energia plasmática invisível orbita o acessório, fornecendo +2 na Defesa."
   },
   {
     "nome": "Destreza",
+    "aplicacao": "Acessórios",
     "elemento": "Energia",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: acelera impulsos nervosos e coordenação motora, aumentando o atributo Agilidade em +1. Regra de penalidade: -1D em testes de Reflexos e Agilidade para resistir a efeitos, rituais e habilidades de Energia."
+    "efeito": "Acelera seus impulsos nervosos e coordenação motora, aumentando os seus testes de Agilidade em 1 passo."
   },
   {
     "nome": "Potência",
+    "aplicacao": "Acessórios",
     "elemento": "Energia",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: amplifica o impacto e a instabilidade de manifestações, aumentando em +2 a Dificuldade do Teste (DT) contra todas as suas habilidades, poderes e rituais. Regra de penalidade: -1D em testes de Reflexos e Agilidade para resistir a efeitos, rituais e habilidades de Energia."
+    "efeito": "Amplifica o impacto e a instabilidade de suas manifestações paranormais e físicas, aumentando em +2 a DT contra todas as suas habilidades, poderes e rituais que tenham Agilidade como atributo-chave."
   },
   {
     "nome": "Esforço Adicional",
+    "aplicacao": "Acessórios",
     "elemento": "Morte",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: canaliza espirais do tempo que desaceleram o cansaço, fornecendo +5 PE temporários/adicionais à reserva máxima (ativa-se após 24 horas contínuas de uso). Regra de penalidade: -1D em testes de Fortitude e Vigor para resistir a efeitos, rituais e habilidades de Morte."
+    "efeito": "O acessório canaliza espirais do tempo que desaceleram o cansaço do usuário, fornecendo +5 SAN à sua reserva máxima."
+  },
+  {
+    "nome": "Proteção",
+    "aplicacao": "Acessórios",
+    "elemento": "Morte",
+    "efeito": "Uma forma de lodo diminui o impacto de ataques, fornecendo +2 na RD de corte, impacto, perfuração e Morte."
   },
   {
     "nome": "Disposição",
+    "aplicacao": "Acessórios",
     "elemento": "Sangue",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: fortalece a densidade celular e o metabolismo, aumentando o atributo Vigor em +1. Regra de penalidade: -1D em testes de Fortitude e Vontade para resistir a efeitos, rituais e habilidades de Sangue."
+    "efeito": "O poder visceral do Sangue fortalece a densidade celular e o metabolismo do portador, aumentando os seus testes com o atributo Vigor em 1 passo."
   },
   {
     "nome": "Pujança",
+    "aplicacao": "Acessórios",
     "elemento": "Sangue",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: amplifica a densidade e potência da massa muscular, aumentando o atributo Força em +1. Regra de penalidade: -1D em testes de Fortitude e Vontade para resistir a efeitos, rituais e habilidades de Sangue."
+    "efeito": "Amplifica a densidade e potência da massa muscular, aumentando os seus testes com o atributo Força em 1 passo."
   },
   {
     "nome": "Vitalidade",
+    "aplicacao": "Acessórios",
     "elemento": "Sangue",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: infunde vitalidade constante na corrente sanguínea, fornecendo +10 PV à reserva máxima (ativa-se após 24 horas contínuas de uso). Regra de penalidade: -1D em testes de Fortitude e Vontade para resistir a efeitos, rituais e habilidades de Sangue."
+    "efeito": "O acessório infunde vitalidade constante na corrente sanguínea do usuário, fornecendo +5 Pontos de Vida (PV) à sua reserva máxima."
   },
   {
     "nome": "Proteção Elemental",
-    "elemento": "Variável (Conhecimento, Energia, Morte ou Sangue)",
-    "tipo": "Maldição para Acessórios",
-    "efeito": "Efeito passivo: concede RD 5 contra o elemento escolhido no momento da criação. Classificação: o acessório passa a contar como um item do elemento contra o qual fornece resistência, aplicando a respetiva penalidade de -1D em testes de resistência contra aquele elemento enquanto equipado."
+    "aplicacao": "Acessórios",
+    "elemento": "Escolha um elemento no momento da criação (Conhecimento, Energia, Morte ou Sangue).",
+    "efeito": "Você recebe RD 5 contra o elemento escolhido. O acessório passa a contar como um item do elemento contra o qual fornece resistência."
   }
 ]

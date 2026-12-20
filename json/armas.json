@@ -7,7 +7,7 @@
     "dano_base": "1d4",
     "critico": "x2",
     "tipo_dano": "Corte",
-    "alcance": "Curto (6m)",
+    "alcance": "Curto (9m)",
     "espaco": 1,
     "habilidades": "Ágil: Pode ser utilizada com o atributo Agilidade (em vez de Força) para realizar ataques corpo a corpo.\nArremessável: Pode ser arremessada até o alcance Curto (6m) usando o atributo Agilidade para a rolagens de ataque."
   },
@@ -403,7 +403,7 @@
     "dano_base": "2d8",
     "critico": "x2",
     "tipo_dano": "Corte",
-    "alcance": "Curto (9m, arremesso)",
+    "alcance": "Curto (9m)",
     "espaco": 2,
     "habilidades": "Gancho Ágil: O formato anatômico do rastelo permite engatar e prender o inimigo no impacto. Ao causar dano com a arma, você pode gastar 2 SAN para realizar uma manobra de Agarrar contra o alvo como uma ação livre (utilizando a própria arma, sem a necessidade de estar desarmado ou soltá-la).\nManejo Duplo: Para fins de habilidades e talentos que exigem armas leves ou de uma mão (como Combater com Duas Armas), a Garra de Harpia é tratada simultaneamente como uma arma de uma mão e uma arma leve, permitindo realizar ataques adicionais mesmo sendo uma arma de duas mãos.\nItem Único: Apenas um membro do grupo pode possuir esta arma."
   },
@@ -535,7 +535,7 @@
     "dano_base": "6d6",
     "critico": "x2",
     "tipo_dano": "Fogo",
-    "alcance": "Curto (9m / Linha de 1,5m de largura)",
+    "alcance": "Curto (9m)",
     "espaco": 2,
     "habilidades": "Jorro Incandescente: O lança-chamas atinge todos os seres situados em uma linha reta de 1,5m de largura até o limite do alcance Curto (9m). Faça um único teste de ataque e compare o resultado contra a Defesa de cada alvo presente na área de efeito.\nIncendiar: Todos os alvos atingidos com sucesso pelo ataque sofrem o dano base de fogo e ficam em chamas (sofrendo 1d6 de dano de Fogo adicional no início de cada um de seus turnos até gastarem uma ação padrão para apagar o fogo)."
   },

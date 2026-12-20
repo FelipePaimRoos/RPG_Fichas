@@ -98,3 +98,8 @@ final maldicoesArmasProvider = FutureProvider<List<CatalogCurse>>(
 final maldicoesProtecoesProvider = FutureProvider<List<CatalogCurse>>(
   (ref) => ref.watch(catalogRepositoryProvider).loadMaldicoesProtecoes(),
 );
+
+/// Maldições de acessórios.
+final maldicoesAcessoriosProvider = FutureProvider<List<CatalogCurse>>(
+  (ref) => ref.watch(catalogRepositoryProvider).loadMaldicoesAcessorios(),
+);

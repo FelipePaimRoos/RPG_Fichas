@@ -5,7 +5,6 @@ import 'package:app_flutter/shared/widgets/app_field.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-
 /// Modal "Adicionar item do catálogo": categoria + busca + lista.
 class InventoryItemPicker extends ConsumerStatefulWidget {
   /// Cria o picker.
@@ -66,18 +65,15 @@ class _InventoryItemPickerState extends ConsumerState<InventoryItemPicker> {
           data: (itens) {
             final filtrados = itens
                 .where(
-                  (item) => _busca.isEmpty ||
-                      item.nome
-                          .toLowerCase()
-                          .contains(_busca.toLowerCase()),
+                  (item) =>
+                      _busca.isEmpty ||
+                      item.nome.toLowerCase().contains(_busca.toLowerCase()),
                 )
                 .toList();
             return CatalogListArea(
               children: [
                 if (filtrados.isEmpty)
-                  const EmptyCatalogMessage(
-                    mensagem: 'Nenhum item encontrado.',
-                  )
+                  const EmptyCatalogMessage(mensagem: 'Nenhum item encontrado.')
                 else
                   for (final item in filtrados)
                     CatalogResultRow(
@@ -85,6 +81,14 @@ class _InventoryItemPickerState extends ConsumerState<InventoryItemPicker> {
                       subtitle: item.descricao.isEmpty ? null : item.descricao,
                       details: [
                         'Espaço: ${item.espaco % 1 == 0 ? item.espaco.toInt() : item.espaco}',
+                        if (item.tipo.isNotEmpty) item.tipo,
+                        if (item.elemento.isNotEmpty) 'Elemento: ${item.elemento}',
+                        if (item.equivalenciaDeMaldicao.isNotEmpty)
+                          item.equivalenciaDeMaldicao,
+                        if (item.tipo.isEmpty &&
+                            item.elemento.isEmpty &&
+                            item.equivalenciaDeMaldicao.isEmpty)
+                          'Sem modificações',
                       ],
                       onSelect: () => widget.onSelect(item),
                     ),

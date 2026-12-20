@@ -1,178 +1,134 @@
 [
   {
-    "nome": "Componentes Ritualísticos (Sangue, Morte, Conhecimento ou Energia)",
-    "tipo": "Item Paranormal",
-    "categoria": "0",
+    "nome": "Componentes Ritualísticos de (Elemento)",
     "espaco": 1,
-    "descricao": "Conjuntos de objetos simbólicos e condutores essenciais para a conjuração de rituais de um elemento específico. Não existem componentes para o elemento Medo.",
+    "descricao": "Conjuntos de objetos simbólicos e condutores essenciais para a conjuração de rituais de um elemento específico (Sangue, Morte, Conhecimento ou Energia). Não existem componentes para o elemento Medo.",
     "efeito": "Necessários para canalizar e conjurar rituais do respetivo elemento sem penalidades mecânicas."
   },
   {
     "nome": "Amarras de (Elemento)",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
     "espaco": 1,
-    "descricao": "Cordas ou correntes imbuídas com a essência de um elemento específico (Sangue, Morte, Conhecimento ou Energia), desenvolvidas para conter e imobilizar manifestações do Outro Lado.",
-    "efeito": "Armadilha (gasta 1 ação completa e 2 SAN para armar perímetro de 3x3m; falha em Reflexos DT Int deixa Imóvel até o fim da cena) ou Laçar (gasta 1 ação padrão e 1 SAN em alcance Curto; falha em Vontade DT Agi deixa Paralisado)."
+    "descricao": "Cordas ou correntes imbuídas com a essência de um elemento específico (Sangue, Morte, Conhecimento ou Energia). Desenvolvidas especialmente para conter e imobilizar manifestações do Outro Lado que sejam vulneráveis a esse elemento.",
+    "efeito": "Você gasta as amarras, 1 ação completa e 1 SAN para armar um perímetro de 3x3m. Qualquer criatura que atravesse a área pela primeira vez em seu turno deve fazer um teste de Reflexos (DT Int). Se falhar, fica com a condição Imóvel até o final da cena. Mesmo que passe no teste, o espaço coberto conta como Terreno Difícil. Alternativamente, você pode laçar uma criatura, gaste 1 SAN e realize um teste de ataque contra uma criatura em alcance Curto (9m). A vítima deve realizar um teste de Vontade (DT Agi); se falhar, fica Paralisada até o início do seu próximo turno, instante em que pode repetir o teste para tentar se libertar. Manter a criatura enlaçada exige o gasto contínuo de 1 SAN."
   },
   {
     "nome": "Câmera de Aura Paranormal",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
     "espaco": 1,
-    "descricao": "Câmera fotográfica amaldiçoada com Energia e gravada com sigilos de Conhecimento.",
-    "efeito": "Gastar 1 ação padrão e 1 SAN para tirar uma foto instantânea que revela a presença, intensidade e elemento das auras paranormais na área."
+    "descricao": "Uma câmera fotográfica amaldiçoada com Energia e gravada com sigilos de Conhecimento, capaz de capturar em filme auras espectrais invisíveis a olho nu.",
+    "efeito": "Você pode gastar 1 ação padrão e 1 SAN para tirar uma foto instantânea. Revela a presença, a intensidade e o elemento das auras paranormais que envolvem pessoas, objetos ou locais na área enquadrada (sendo cada aura identificada pela cor característica do seu elemento)."
   },
   {
     "nome": "Lente de Revelação",
-    "tipo": "Modificação Paranormal (Para Câmera de Aura Paranormal)",
-    "categoria": "I",
-    "espaco": "+0",
-    "descricao": "Lente polida com cristais de Conhecimento e refracção de Energia.",
-    "efeito": "Passivo: Permite visualizar seres invisíveis e incorpóreos pelo visor, ignorando camuflagem e invisibilidade. Ativo: Gasta 1 ação padrão e 1 SAN para tirar foto em alcance Curto; falha em Vontade DT Pre torna a criatura corpórea e remove camuflagem/invisibilidade até o fim da cena."
+    "espaco": 0,
+    "descricao": "Uma lente especializada polida com cristais de Conhecimento e refracção de Energia, capaz de capturar e fixar a presença espectral de seres intangíveis no espectro visível.",
+    "efeito": "A câmera de aura paranormal modificada com esta lente permite ao operador visualizar seres invisíveis e incorpóreos através do visor, ignorando a camuflagem e a invisibilidade dessas entidades ao enquadrá-las. Você pode gastar uma ação padrão e 1 SAN para tirar uma foto de uma criatura em alcance Curto (9m). A criatura perde toda a camuflagem e invisibilidade e torna-se corpórea até o fim da cena, podendo ser atingida normalmente por ataques físicos e projéteis. Se a criatura afetada passar em um teste de Vontade (DT Pre) para resistir ao impacto óptico, ela resiste à alteração de fase e mantém seus estados intangíveis ou ocultos."
   },
   {
     "nome": "Escuta de Ruídos Paranormais",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
     "espaco": 1,
-    "descricao": "Microfone de recepção e captação espectral para frequências inaudíveis.",
-    "efeito": "Exige 1 ação completa e 2 SAN para gravar áudios por até 24 horas. Ouvir o material gravado concede 2 Vantagens (+1d6) em testes de Ocultismo para identificar, rastrear ou estudar criaturas da cena."
+    "descricao": "Microfone de recepção e captação espectral projetado para registrar frequências inaudíveis ao ouvido humano.",
+    "efeito": "Você pode gravar áudios em uma área de tamanho médio por até 24 horas, exige uma ação completa e 1 SAN para instalar e ativar. Analisar ou ouvir o material gravado concede 2 Vantagens em testes de Ocultismo para identificar, rastrear ou estudar criaturas paranormais ou efeitos paranormais presentes na cena gravada."
   },
   {
     "nome": "Medidor de Estabilidade da Membrana",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
     "espaco": 1,
-    "descricao": "Aparelho de diagnóstico com sensores magnéticos, térmicos e de dilatação temporal.",
-    "efeito": "Agentes Treinados em Ocultismo podem utilizá-lo para avaliar o enfraquecimento e a integridade da Membrana, pontos de afinidade e riscos de manifestação."
+    "descricao": "Aparelho de diagnóstico munido de sensores magnéticos, térmicos e de dilatação temporal.",
+    "efeito": "Um agente Treinado em Ocultismo pode utilizar o medidor para avaliar o nível de enfraquecimento e a integridade da Membrana em uma cena ou região, identificando pontos de afinidade com o Outro Lado, riscos de manifestação iminente ou locais onde a Membrana está protegida."
   },
   {
     "nome": "Catalisadores Ritualísticos",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
     "espaco": 1,
-    "descricao": "Componentes ritualísticos alterados por exposição direta à energia do Outro Lado. Consumidos ao serem utilizados (limite de 1 por ritual).",
-    "efeito": "Variantes: Ampliador (aumenta alcance ou dobra área), Perturbador (aumenta DT em +2), Potencializador (aumenta dano ou cura em +1 dado), Prolongador (dobra duração, exceto Instantânea ou Sustentada)."
+    "descricao": "Componentes ritualísticos alterados por exposição direta à energia do Outro Lado. Ao contrário de componentes comuns.",
+    "efeito": "Catalisadores são consumidos ao ser utilizados. Você deve estar empunhando o catalisador para canalizá-lo em um ritual. Limite de 1 catalisador por ritual (não pode ser improvisado por habilidades como Improvisar Componentes, embora possa ser fabricado em campo). Ampliador: Aumenta o alcance do ritual em um passo (Curto → Médio → Longo) ou dobra a área de efeito do ritual. Perturbador: Aumenta a DT de resistência do ritual em +2. Potencializador: O dano ou cura do ritual aumenta em +1 dado do mesmo tipo (ex.: um ritual que causa 4d6 passa a causar 5d6). Prolongador: Dobra a duração do ritual (ex.: de 1 cena para 2 cenas). Não afeta rituais de duração Instantânea ou Sustentada."
   },
   {
     "nome": "Pen Drive Selado",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
-    "espaco": "0 (insignificante)",
-    "descricao": "Dispositivo de armazenamento gravado com sigilos dourados de Conhecimento.",
-    "efeito": "Totalmente imune a invasões, rituais, criaturas e efeitos de Energia. Mantém dados invioláveis e permite invadir sistemas sem risco de contaminação."
+    "espaco": 0.5,
+    "descricao": "Dispositivo de armazenamento gravado com sigilos dourados de conhecimento que isolam sua estrutura lógica da Realidade.",
+    "efeito": "O dispositivo é totalmente imune a invasões, rituais, criaturas e efeitos de energia. Mantém seus dados e arquivos invioláveis e permite invadir outros sistemas digitais sem risco de contaminação por entidades ou vírus paranormais."
   },
   {
     "nome": "Valete da Salvação",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
-    "espaco": "0 (insignificante)",
-    "descricao": "Carta de baralho (valete de ouros) gravada em tinta dourada com sigilos de Conhecimento.",
-    "efeito": "Gastar 1 ação padrão para atirar ao ar; voa em alcance Médio apontando a rota de fuga mais segura antes de desaparecer. Concede sucesso automático em Cortar Caminho se consumida em perseguição."
+    "espaco": 0.5,
+    "descricao": "Uma carta de baralho (valete de ouros) gravada em tinta dourada com sigilos de Conhecimento.",
+    "efeito": "Gasta 1 ação padrão para atirar a carta ao ar. A carta flutua e voa em alcance Médio (18m), apontando a rota de fuga mais segura, rápida e eficiente da área, antes de ser completamente inexistida da Realidade. Se consumida durante uma cena de perseguição, concede sucesso automático imediato em uma ação de cortar caminho."
   },
   {
     "nome": "Amuleto Sinalizador de (Elemento)",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
-    "espaco": "0 (insignificante)",
-    "descricao": "Ornamento místico que ressoa com a presença do Outro Lado (Sangue, Morte, Conhecimento ou Energia).",
-    "efeito": "Reage automaticamente quando criatura do elemento correspondente entra em alcance Longo (36m), mesmo através de paredes (ex: goteja sangue, emite fumaça cinzenta, brilho dourado ou oscilação caótica). Conta para itens vestidos."
+    "espaco": 0.5,
+    "descricao": "Um ornamento místico preso a um cordão ou corrente, gravado para ressoar com a presença do Outro Lado. Ao adquirir o amuleto, escolha um elemento específico (Sangue, Morte, Conhecimento ou Energia).",
+    "efeito": "O amuleto reage automaticamente sempre que uma criatura do elemento correspondente entra em alcance Longo (36m) do usuário, mesmo através de paredes, obstáculos ou cobertura total. Conta para o limite de Itens Vestidos."
   },
   {
     "nome": "Carranca Caçadora",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
     "espaco": 2,
-    "descricao": "Cabeça raivosa de proporções animalescas entalhada em madeira grotesca.",
-    "efeito": "Insere-se um vestígio orgânico de uma criatura para que os olhos apontem na direção dela por 10 minutos (seguindo a rota mais perigosa). Consome o material e só pode ser usada uma vez por espécie."
+    "descricao": "Uma cabeça raivosa de proporções animalescas entalhada em madeira grotesca. Seus olhos secos parecem seguir os movimentos daqueles ao redor quando observados pela visão periférica.",
+    "efeito": "Exige inserir na boca da carranca algum vestígio material ou fragmento orgânico diretamente relacionado a uma criatura paranormal específica. Ao consumir a amostra, os olhos da carranca giram e passam a apontar continuamente na direção do caminho que leva até a criatura vinculada (ou até o último local em que ela esteve antes de ser destruída). A entidade guia o grupo optando sempre pela rota mais perigosa, sinuosa ou recheada de ameaças e emboscadas. O efeito de rastreio permanece ativo por 10 minutos. Decorrido esse tempo, a carranca mastiga e consome completamente o material em sua boca, encerrando o efeito. Uma vez consumido o material de uma determinada criatura, a Carranca Caçadora nunca mais poderá ser utilizada para rastrear esse mesmo indivíduo."
   },
   {
     "nome": "Pé de Coelho",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
-    "espaco": "1 (Item Vestido)",
-    "descricao": "Pata decepada que concede sorte ao portador ao custo de dor física.",
-    "efeito": "Gastar ação de movimento para esfregar e soprar (1x por cena): concede +1d4 em todos os testes até o fim da cena. Se o d4 der resultado ÍMPAR, o portador sofre um pequeno acidente e perde 1d4 PV."
+    "espaco": 1,
+    "descricao": "A pata decepada de um pequeno animal que representa uma companhia de sorte e proteção para trapaceiros e patifes, cobrando o seu tributo através da dor física do próprio portador.",
+    "efeito": "Deve ser equipado no corpo e conta para o limite de Itens Vestidos. Uma vez por cena, você pode gastar uma ação de movimento para esfregar a pata com uma das mãos e soprá-la. Até o fim da cena, a oscilação caótica do amuleto concede 1 Vantagem em todos os seus testes. No momento em que o seu dado de vantagem for ÍMPAR, um pequeno acidente físico acontece instantaneamente com o seu próprio pé (você bate o dedinho na quina, um detrito cai em cima, sofre uma torção leve ou uma cãibra súbita), fazendo você perder 1d4 PV."
   },
   {
     "nome": "Sal Dourado",
-    "tipo": "Item Paranormal",
-    "categoria": "I",
-    "espaco": "1 (Saleiro com 3 cargas)",
-    "descricao": "Mistura alquímica de sal refinado e resíduos de ouro consagrado que repele Energia.",
-    "efeito": "Linha de Proteção (1 carga) ou Círculo de Proteção (3 cargas). Criaturas de Energia com VD 80 ou menor que tentem cruzar devem passar em Vontade DT 20 (sucesso fica Fatigado; falha fica Enjoado e incapaz de atravessar)."
+    "espaco": 1,
+    "descricao": "Uma mistura alquímica descrita em arquivos antigos da Ordo Realitas, produzida a partir de sal refinado e resíduos de ouro consagrado em rituais de Conhecimento. A estrutura ordenada e estável do composto repele e desorienta a natureza caótica e instável das manifestações de Energia.",
+    "efeito": "Gastar uma ação padrão para espalhar uma linha em uma porta, janela ou passagem estreita (consome 1 carga do saleiro). Gastar uma ação completa para traçar um círculo protetor no chão ao redor de um ponto ou grupo de pessoas (consome 3 cargas, esvaziando o saleiro). Qualquer criatura do elemento Energia que tente cruzar a linha ou o perímetro do círculo deve realizar um teste de Vontade (DT 15), se passar a criatura consegue ultrapassar a barreira de sal normalmente, mas o esforço de romper a estabilidade do Conhecimento a deixa na condição Fatigada até o fim da cena, em contra partida a criatura é repelida, entra na condição Enjoada devido ao choque sensorial e fica completamente incapaz de atravessar a barreira de sal até o fim da cena. A critério do mestre se a manifestação for muito poderosa ela passa automaticamente no teste."
   },
   {
     "nome": "Emissor de Pulsos Paranormais",
-    "tipo": "Item Paranormal",
-    "categoria": "II",
     "espaco": 1,
-    "descricao": "Caixa selada por sigilos usada como isca ou repelente.",
-    "efeito": "Exige 1 ação completa e 1 SAN para emitir onda contínua de um elemento (atrai criaturas do elemento e repele do oposto). Criaturas afetadas resistem com Vontade DT Pre."
+    "descricao": "Uma caixa selada por sigilos que serve como isca ou repelente para entidades.",
+    "efeito": "Exige 1 ação completa e 1 SAN. O dispositivo emite uma onda contínua do elemento selecionado pelo operador: atrai criaturas do mesmo elemento e repele criaturas do elemento oprimido. As criaturas afetadas dentro do raio do pulso têm direito a um teste de Vontade (DT Pre) para resistir à atração ou repulsão."
   },
   {
     "nome": "Scanner de Manifestação Paranormal de (Elemento)",
-    "tipo": "Item Paranormal",
-    "categoria": "II",
     "espaco": 1,
-    "descricao": "Dispositivo sintonizado com um elemento específico.",
-    "efeito": "Gastar 1 ação padrão e 1 SAN por rodada para conhecer instantaneamente a direção e proximidade de manifestações paranormais do elemento em alcance Longo (36m)."
+    "descricao": "Dispositivo sintonizado com um elemento específico via sigilos e vestígios amaldiçoados.",
+    "efeito": "Ativar o scanner exige 1 ação padrão e consome 1 SAN por rodada em que permanecer ligado. Enquanto estiver ativo, o operador conhece instantaneamente a direção e a proximidade de todas as manifestações paranormais ativas (rituais, criaturas, itens amaldiçoados e etc..) do elemento sintonizado que estejam dentro de alcance Longo (36m)."
   },
   {
     "nome": "Ligação Direta Infernal",
-    "tipo": "Item Paranormal",
-    "categoria": "II",
     "espaco": 1,
-    "descricao": "Emaranhado orgânico de fios de cobre corrompidos por Sangue e Energia.",
-    "efeito": "Conecta-se a veículos para dar partida imediata. Concede RD 10, Imunidade a Sangue e 2 Vantagens (+1d6) em Pilotagem, mas falhas em Pilotagem têm consequências severamente ampliadas."
+    "descricao": "Um emaranhado orgânico de fios de cobre corrompidos por Sangue e Energia.",
+    "efeito": "Exige uma ação completa para conectar os fios a um veículo, dando partida imediata de forma autônoma e paranormal. O veículo recebe RD 10 contra todos os danos. Concede 2 Vantagens em testes de Pilotagem para conduzir o veículo enquanto o dispositivo estiver conectado. A entidade que habita o veículo tenta provocar o caos. Quaisquer falhas em testes de Pilotagem têm suas consequências severamente ampliadas pelo Mestre (geralmente dobrando danos colaterais ou penalidades sofridas). Desconectar os fios do veículo exige uma ação completa."
   },
   {
     "nome": "Medidor de Condição Vertebral",
-    "tipo": "Item Paranormal",
-    "categoria": "II",
     "espaco": 1,
-    "descricao": "Dispositivo fixado diretamente à coluna vertebral do agente (deixa Atordoado por 1 rodada ao colocar).",
-    "efeito": "Conta para itens vestidos, concede +2 em Fortitude. Mostra estado de saúde por cores (verde, amarelo, vermelho) e pulsos lilás se houver maldição. Concede 2 Vantagens (+1d6) em testes de Medicina realizados por terceiros no usuário."
+    "descricao": "Uma placa que pode ser fixado na coluna vertebral de um agente, feito para monitorar as condições do agente.",
+    "efeito": "Requer ser fixado diretamente à coluna vertebral do agente. O procedimento exige uma ação completa, causando uma dor lancinante que deixa o usuário na condição Atordoado por 1 rodada. Conta para o limite de Itens Vestidos e concede +2 em testes de Fortitude. A coluna se acende com fibras bio-luminescentes (verde para estado saudável, amarelo para machucado e vermelho para estado crítico). Se o usuário estiver sob qualquer efeito ou maldição paranormal, o item emite pulsos de luz lilás. Concede 2 Vantagens para qualquer teste de Medicina realizado por terceiros para tratar, estabilizar ou prestar primeiros socorros ao usuário do item."
   },
   {
     "nome": "Pé de Morto",
-    "tipo": "Item Paranormal",
-    "categoria": "II",
-    "espaco": "1 (Item Vestido)",
-    "descricao": "Botas macabras costuradas com pele de cadáveres impregnados por Lodo da Morte.",
-    "efeito": "Concede 2 Vantagens (+1d6) em Furtividade. Em cenas de Furtividade/Visibilidade, ações chamativas de locomoção (correr/saltar) aumentam a Visibilidade em apenas +1."
+    "espaco": 1,
+    "descricao": "Botas macabras costuradas com a pele de cadáveres impregnados pelo Lodo da Morte. A matéria orgânica amortece os impactos e abafa o som dos passos.",
+    "efeito": "Conta para o limite de Itens Vestidos. Concede 2 Vantagens em testes de Furtividade. Em cenas de Furtividade, qualquer ação chamativa que envolva apenas locomoção (como correr ou saltar) aumenta a Visibilidade menos 1."
   },
   {
     "nome": "Agrupador Ritualístico",
-    "tipo": "Item Paranormal",
-    "categoria": "II",
-    "espaco": "1",
-    "descricao": "Dispositivo tático compacto gravado com conexões condutoras para ressonância de elementos.",
-    "efeito": "Gastar ação padrão para prender até 4 componentes/catalisadores de qualquer elemento. Contam como empunhados simultaneamente, dispensando trocas de itens em combate."
+    "espaco": 1,
+    "descricao": "Um dispositivo tático compacto gravado com conexões condutoras que unificam a ressonância de múltiplos elementos do Outro Lado.",
+    "efeito": "Você pode gastar uma ação padrão para prender até 4 componentes e/ou catalisadores ritualísticos de qualquer elemento no agrupador. Enquanto você estiver empunhando o Agrupador Ritualístico em uma das mãos, todos os componentes e catalisadores presos a ele contam como empunhados simultaneamente."
   },
   {
     "nome": "Rubra",
-    "tipo": "Item Paranormal",
-    "categoria": "II",
-    "espaco": "1",
-    "descricao": "Droga paranormal em pó viscoso avermelhado-escuro.",
-    "efeito": "Esfregar em ferida aberta (gasta ação de movimento): concede +2 em perícias de Força, Agilidade e Vigor e 10 PV temporários até o fim da cena. Rebote: perde 1d3 em Atributos Físicos e risco de surto/mutação por Vontade."
+    "espaco": 1,
+    "descricao": "Uma droga paranormal visceral com a aparência de um pó viscoso e avermelhado-escuro. A substância exige contato direto com a corrente sanguínea para reagir e forçar o corpo a um estado de frenesi biológico.",
+    "efeito": "Gastar uma ação de movimento para esfregar uma dose de rubra sobre uma ferida aberta (o usuário deve ter sofrido pelo menos 1 ponto de dano na cena). Concede +2 em testes de perícia baseados em Força, Agilidade e Vigor. Concede 5 Pontos de Vida (PV) temporários. No fim da cena, os bônus encerram-se imediatamente. A menos que consuma outra dose de rubra no mesmo instante, o organismo sofre uma exaustão metabólica severa, fazendo o personagem perder 1d3 pontos em Atributos Físicos (role 1d6 para determinar cada ponto perdido: 1-2: Força, 3-4: Agilidade, 5-6: Vigor). Os pontos de atributo perdidos retornam após o descanso em uma cena de Interlúdio. Sempre que consome a droga, o personagem deve realizar um teste de Vontade (DT 7 +2 para cada uso anterior) em caso de falha o personagem entra em surto psíquico e fica Insano por 1d3 rodadas, usando todas as suas ações para atacar os seres mais próximos (ou mover-se até eles), independentemente de serem aliados ou inimigos. Se falhar por 10 ou mais, a mente do personagem é permanentemente destruída pelo Sangue. O agente perde o controle, passa a atacar de forma animalesca qualquer ser ao seu redor e torna-se um NPC irrecuperável. Se o consumo ocorrer em um local onde a Membrana esteja enfraquecida, o personagem sofre uma mutação instantânea e se transforma em uma criatura de Sangue a escolha do Mestre."
   },
   {
     "nome": "Crânio Dominador",
-    "tipo": "Item Paranormal",
-    "categoria": "III",
-    "espaco": "1",
-    "descricao": "Crânio nefasto tomado por podridão e correntes.",
-    "efeito": "Gastar 1 ação padrão e 2 SAN para lançar correntes de lodo e metal em até 2 alvos em alcance Curto; falha em Reflexos DT Pre deixa Paralisado (correntes exigem destruição física com Defesa 10, RD 5 e 20 PV). Recarga de 24 horas."
+    "espaco": 1,
+    "descricao": "O crânio nefasto de quem outrora conheceu a submissão, tomado pela podridão e pelas correntes que o aprisionavam em vida, transbordando o desejo de retribuir cada gota de sofrimento.",
+    "efeito": "Enquanto estiver empunhando o item, você pode gastar uma ação padrão e 2 SAN para manifestar correntes espectrais de lodo e metal que saltam do crânio em direção a até dois alvos em alcance Curto (9m). O alvo fica na condição Paralisado, reflexos (DT Pre) evita a condição e desvia das correntes. O alvo não pode realizar testes opostos para se libertar na sua vez. A única forma de romper o aprisionamento é destruindo fisicamente a corrente que o prende (cada conjunto de correntes possui Defesa 10 e 20 PV. O crânio entra em um estado de dormência e não pode ser ativado novamente por 24 horas. Quando o prazo expirar e o item puder ser utilizado de novo, quaisquer correntes ativas ainda existentes no mundo desaparecem instantaneamente."
   },
   {
     "nome": "Gaiola do Corvo",
-    "tipo": "Item Paranormal",
-    "categoria": "III",
-    "espaco": "2",
-    "descricao": "Gaiola de pássaros esculpida em ossos humanos com nuvem de cinzas.",
-    "efeito": "Gastar 1 ação padrão para apoiar no chão e abrir: transforma raio de 18m em Terreno Difícil com Lodo. Início de rodada causa 3d10 de dano de Morte (Fortitude DT Vig reduz à metade). Consome corpos Morrendo na área."
+    "espaco": 2,
+    "descricao": "Uma gaiola de pássaros esculpida em ossos humanos, nascida do desespero de quem teve sua liberdade ceifada pela Morte. Em seu interior, uma nuvem densa de cinzas em constante agitação sussurra sem parar os lamentos e mágoas dos que já partiram.",
+    "efeito": "Enquanto estiver empunhando o item, você pode gastar uma ação padrão para apoiá-lo no chão e abrir sua portinhola. O solo em um raio de 18m ao redor da gaiola é tomado instantaneamente por uma camada espessa de Lodo e espirais de envelhecimento, tornando toda a área afetada em Terreno Difícil. No início de cada rodada, qualquer ser que esteja dentro da área de Lodo sofre 3d10 pontos de dano de Morte, Fortitude - DT Vig reduz o dano daquela rodada à metade. Se qualquer ser entrar na condição Morrendo enquanto estiver pisando no Lodo, seu corpo é decomposto e consumido instantaneamente, transformado em cinzas e sugado para o interior da gaiola, onde sua essência permanece aprisionada para sempre. Assim que um corpo é consumido, a portinhola da gaiola se tranca sozinha e o efeito da área se encerra imediatamente. Você ou outro personagem adjacente pode gastar uma ação padrão a qualquer momento para fechar a portinhola e interromper o efeito."
   }
 ]

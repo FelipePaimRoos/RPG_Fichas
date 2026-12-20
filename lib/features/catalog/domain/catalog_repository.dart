@@ -54,4 +54,7 @@ abstract interface class CatalogRepository {
 
   /// Maldições para proteções.
   Future<List<CatalogCurse>> loadMaldicoesProtecoes();
+
+  /// Maldições para acessórios.
+  Future<List<CatalogCurse>> loadMaldicoesAcessorios();
 }

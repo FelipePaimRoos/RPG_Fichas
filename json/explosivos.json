@@ -1,111 +1,110 @@
 [
   {
-    "nome": "Granada de Atordoamento (Flashbang)",
-    "tipo": "Granada / Explosivo",
-    "alcance": "Médio (18m)",
-    "area": "Raio de 6m a partir do impacto",
-    "efeito": "Emite um estouro ensurdecedor e clarão luminoso. Seres na área ficam com a condição Atormentado ou Atordoados por 1 rodada.",
-    "resistencia": "Fortitude - DT Agi (Sucesso reduz o efeito para as condições Ofuscado e Surdo por 1 rodada)"
+    "nome": "Granada de Atordoamento",
+    "espaco": 1,
+    "mecanismo": "Você precisa empunhá-la e gastar uma ação padrão para arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "Emite um estouro ensurdecedor e um clarão luminoso. Seres na área ficam com a condição Atordoados por 1 rodada.",
+    "dano": "Nenhum",
+    "resistencia": "Fortitude - DT Agi: reduz o efeito para as condições Ofuscado e Surdo por 1 rodada."
   },
   {
     "nome": "Granada de Fragmentação",
-    "tipo": "Granada / Explosivo",
-    "alcance": "Médio (18m)",
-    "area": "Raio de 6m a partir do impacto",
+    "espaco": 1,
+    "mecanismo": "Você precisa empunhá-la e gastar uma ação padrão para arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "Causa uma explosão que afeta uma área em raio de 6m a partir do ponto de impacto.",
     "dano": "6d6 Perfuração",
-    "resistencia": "Reflexos - DT Agi (Sucesso reduz o dano à metade)"
+    "resistencia": "Fortitude - DT Agi: reduz o dano à metade."
   },
   {
     "nome": "Granada de Fumaça",
-    "tipo": "Granada / Explosivo",
-    "alcance": "Médio (18m)",
-    "area": "Raio de 6m a partir do impacto",
-    "efeito": "Libera uma nuvem espessa e escura. Seres dentro da área ficam Cegos e ganham Camuflagem Total. A fumaça dura 2 rodadas."
+    "espaco": 1,
+    "mecanismo": "Você precisa empunhá-la e gastar uma ação padrão para arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "Libera uma nuvem espessa e escura. Seres dentro da área ficam Cegos e ganham Camuflagem Total. A fumaça dura 2 rodadas.",
+    "dano": "Nenhum",
+    "resistencia": "Nenhuma"
   },
   {
-    "nome": "Granada Incendiária",
-    "tipo": "Granada / Explosivo",
-    "alcance": "Médio (18m)",
-    "area": "Raio de 6m a partir do impacto",
+    "nome": "Granada de Incendiária",
+    "espaco": 1,
+    "mecanismo": "Você precisa empunhá-la e gastar uma ação padrão para arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "A explosão afeta uma área em raio de 6m a partir do ponto de impacto. Seres atingidos ficam com a condição Em Chamas.",
     "dano": "4d6 Fogo",
-    "efeito_secundario": "Seres atingidos ficam com a condição Em Chamas.",
-    "resistencia": "Reflexos - DT Agi (Sucesso reduz o dano à metade e evita a condição Em Chamas)"
+    "resistencia": "Reflexos - DT Agi: Sucesso reduz o dano à metade e evita a condição Em Chamas."
   },
   {
     "nome": "Mina Antipessoal",
-    "tipo": "Explosivo",
     "espaco": 1,
-    "instalacao": "Exige ação completa e teste de Luta (DT 7). Define a orientação do estouro (cone de 6m).",
-    "deteccao": "Exige teste de Percepção contra a DT igual ao resultado do teste de Tática usado ao instalá-la.",
-    "detonacao": "Controle remoto (estando a até alcance Longo, gasta ação padrão).",
-    "area": "Cone de 6m",
+    "mecanismo": "Exige uma ação completa e um teste de Mecânica (DT 9). Se falhar no teste, a mina é gasta sem funcionar. Se passar, você define a orientação da explosão no momento da instalação. Encontrar uma mina instalada exige um teste de Percepção contra a DT igual ao resultado do teste de Mecânica usado ao instalá-la.",
+    "detonacao": "Controle remoto. Estando a até alcance Longo, você pode gastar uma ação padrão para detoná-la.",
+    "efeito": "Dispara uma nuvem densa de esferas de aço em um cone de 6m.",
     "dano": "8d6 Perfuração",
-    "resistencia": "Reflexos - DT Int (Sucesso reduz o dano à metade)"
+    "resistencia": "Reflexos - DT Int: Sucesso reduz o dano à metade."
   },
   {
     "nome": "Dinamite",
-    "tipo": "Explosivo",
-    "mecanismo": "Na mesma ação padrão, acende o pavio e arremessa em ponto dentro de alcance Médio (18m).",
-    "area": "Raio de 6m a partir do impacto",
-    "dano": "3d6 Impacto + 3d6 Fogo (total 6d6) a seres e objetos soltos",
-    "efeito_secundario": "Seres atingidos ficam com a condição Em Chamas.",
-    "resistencia": "Reflexos - DT Agi (Sucesso reduz o dano total à metade e evita a condição Em Chamas)"
+    "espaco": 1,
+    "mecanismo": "Na mesma ação padrão, você pode acender o pavio e arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "A explosão afeta uma área em raio de 6m a partir do ponto de impacto. Seres atingidos ficam com a condição Em Chamas.",
+    "dano": "3d6 Impacto + 3d6 Fogo",
+    "resistencia": "Reflexos - DT Agi: Sucesso reduz o dano total à metade e evita a condição Em Chamas."
   },
   {
     "nome": "Explosivo Plástico",
-    "tipo": "Explosivo",
-    "mecanismo_preparo": "Requer 2 rodadas para posicionar os pinos de ignição e afixar a massa adesiva.",
-    "detonacao": "À distância como ação livre (até alcance Longo via controle remoto) ou ao sofrer pelo menos 1 ponto de dano de Fogo ou Eletricidade.",
-    "area": "Raio de 3m a partir do ponto de fixação",
-    "dano": "10d6 Impacto a todos os seres e estruturas na área",
-    "resistencia": "Reflexos - DT Int (Sucesso reduz o dano à metade)",
-    "uso_especializado": "Se instalado por especialista (treinado em Crime ou Profissão), causa o dobro de dano contra objetos/estruturas e ignora a RD estrutural."
+    "espaco": 1,
+    "mecanismo": "Requer 2 rodadas para posicionar os pinos de ignição e afixar a massa adesiva em uma superfície. Precisa ser Veterano em Mecânica.",
+    "detonacao": "Pode ser detonado à distância como uma ação livre a até alcance Longo via controle remoto ou ao sofrer pelo menos 1 ponto de dano de Fogo ou Eletricidade.",
+    "efeito": "A explosão afeta uma área em raio de 3m a partir do ponto de fixação.",
+    "dano": "10d6 Impacto",
+    "resistencia": "Reflexos - DT Agi: Sucesso reduz o dano à metade."
   },
   {
-    "nome": "Galão Vermelho (Perigo Ambiental)",
-    "tipo": "Perigo Ambiental / Explosivo",
-    "gatilho": "Explode imediatamente ao sofrer qualquer dano de Fogo ou Balístico.",
-    "area": "Esfera de 6m de raio",
-    "dano_inicial": "8d6 Fogo",
-    "resistencia": "Reflexos - DT 20 (Sucesso reduz o dano à metade e evita a condição Em Chamas)",
-    "efeito_da_area": "Toda a área atingida entra em combustão, causando 1d6 de dano de Fogo por rodada a quem nela permanecer até o fogo ser apagado ou a cena terminar."
+    "nome": "Galão Vermelho",
+    "espaco": 2,
+    "mecanismo": "Nenhum",
+    "detonacao": "Explode imediatamente ao sofrer qualquer dano de Fogo ou Balístico.",
+    "efeito": "A explosão afeta uma área em raio de 6m a partir do ponto do galão. Seres atingidos ficam com a condição Em Chamas. Toda a área atingida pelo raio da explosão entra em combustão. Qualquer ser ou objeto que permaneça ou entre na área afetada sofre 1d6 de dano de Fogo por rodada até que o fogo seja apagado ou a cena termine.",
+    "dano": "8d6 Fogo",
+    "resistencia": "Reflexos - DT Agi: Sucesso reduz o dano à metade e evita a condição Em Chamas."
   },
   {
     "nome": "Granada de Gás Sonífero",
-    "tipo": "Granada / Explosivo",
-    "alcance": "Médio (18m)",
-    "area": "Raio de 6m a partir do impacto (permanece por 2 rodadas)",
-    "efeito": "Seres que iniciem turnos dentro da nuvem sofrem efeitos conforme a atividade: Fora de combate ficam Inconscientes; em combate ficam Exaustos por 1 rodada e depois Fatigados.",
-    "resistencia": "Fortitude - DT Agi (Sucesso reduz o efeito para a condição Fatigado por 1d4 rodadas)"
+    "espaco": 1,
+    "mecanismo": "Você precisa empunhá-la e gastar uma ação padrão para arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "Libera uma nuvem de gás denso que permanece na área por 2 rodadas, raio de 6m a partir do ponto de impacto. Seres que iniciarem seus turnos dentro da nuvem sofrem os seguintes efeitos: fora de combate ficam Inconscientes e caem no chão; em combate ficam Exaustos por 1 rodada e, em seguida, Fatigados.",
+    "dano": "Nenhum",
+    "resistencia": "Reflexos - DT Agi: Sucesso reduz o efeito para a condição Fatigado por 1d4 rodadas."
   },
   {
-    "nome": "Granada de PEM (Pulso Eletromagnético)",
-    "tipo": "Granada / Explosivo",
-    "alcance": "Médio (18m)",
-    "area": "Raio de 18m a partir do impacto",
-    "efeito_dispositivos": "Desativa e desliga todos os equipamentos eletrônicos e digitais na área até o fim da cena.",
-    "efeito_criaturas_energia": "Seres compostos puramente por Energia sofrem 5d6 de dano de Impacto e ficam Paralisadas por 1 rodada.",
-    "resistencia": "Fortitude - DT Agi (Sucesso reduz o dano à metade e evita a condição Paralisado)"
+    "nome": "Granada de PEM",
+    "espaco": 1,
+    "mecanismo": "Você precisa empunhá-la e gastar uma ação padrão para arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "Raio de 18m a partir do ponto de impacto. Desativa todos os equipamentos eletrônicos e digitais na área até o fim da cena. Seres ou entidades compostas puramente por Energia sofrem 5d6 de dano de Impacto e ficam Paralisadas por 1 rodada (este efeito afeta a mesma criatura apenas uma vez por cena).",
+    "dano": "Ver efeito",
+    "resistencia": "Reflexos - DT Agi: Sucesso reduz o dano à metade e evita a condição Paralisado."
   },
   {
     "nome": "Granada de Gás Lacrimogêneo",
-    "tipo": "Granada",
-    "categoria": "I",
     "espaco": 1,
-    "alcance": "Médio (18m)",
-    "area": "Raio de 6m (permanece por 2 rodadas)",
-    "efeito": "Causa ardência severa, irritação e sufocamento. Seres na área sofrem 2d6 de dano Químico, ficam Enjoados e entram em Asfixia.",
-    "efeito_continuo": "Ao saírem, as vítimas continuam em Asfixia por 1d4 rodadas adicionais e Enjoadas até o fim da cena.",
-    "resistencia": "Fortitude - DT Agi (Sucesso reduz o dano Químico à metade, evita Enjoado e cancela o efeito de Asfixia contínua após sair)"
+    "mecanismo": "Você precisa empunhá-la e gastar uma ação padrão para arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "Libera uma nuvem química densa que provoca ardência severa nos olhos, irritação nas vias aéreas e sufocamento. O gás afeta uma área em raio de 6m a partir do ponto de impacto e permanece no local por 2 rodadas. Seres dentro do raio sofrem 2d6 pontos de dano Químico, ficam Enjoados e entram em processo de Asfixia. Ao saírem da área do gás, as vítimas continuam em Asfixia por 1d4 rodadas adicionais e permanecem Enjoadas até o fim da cena.",
+    "dano": "2d6 Químico",
+    "resistencia": "Reflexos - DT Agi: Sucesso reduz o dano Químico à metade, evita a condição Enjoado e cancela o efeito de Asfixia contínua após sair da nuvem."
   },
   {
     "nome": "Granada de Tinta",
-    "tipo": "Granada (Caseira)",
-    "categoria": "0",
     "espaco": 1,
-    "alcance": "Médio (18m)",
-    "area": "Raio de 6m a partir do impacto",
-    "efeito": "Espalha pigmentos fosforescentes. Todos os seres na área ficam Vulneráveis, sofrem -2 desvantagens em Furtividade até o fim da cena e anula camuflagens visuais simples.",
-    "resistencia": "Reflexos - DT Agi (Sucesso evita completamente a tinta e condições associadas)"
+    "mecanismo": "Você precisa empunhá-la e gastar uma ação padrão para arremessá-la em um ponto dentro de alcance Médio (18m).",
+    "detonacao": "Imediata",
+    "efeito": "Todos os seres em um raio de 6m a partir do ponto de impacto ficam Vulneráveis e sofrem 2 desvantagens em testes de Furtividade até o fim da cena (além de anular camuflagens visuais simples).",
+    "dano": "Nenhum",
+    "resistencia": "Reflexos - DT Agi: Sucesso evita completamente a tinta e as condições associadas."
   }
 ]

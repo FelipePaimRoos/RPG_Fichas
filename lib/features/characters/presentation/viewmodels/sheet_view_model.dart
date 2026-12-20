@@ -282,10 +282,12 @@ class SheetViewModel extends AsyncNotifier<Character> {
   Future<void> setPericiaTreinamento(int index, String treinamento) =>
       edit((c) {
         final pericia = c.pericias[index];
+        final automaticoOrigem =
+            (treinamento == 'Destreinado' || treinamento == 'Treinado') &&
+            pericia.automaticoOrigem;
         c.pericias[index] = pericia.copyWith(
           treinamento: treinamento,
-          automaticoOrigem:
-              pericia.automaticoOrigem && pericia.treinamento == treinamento,
+          automaticoOrigem: automaticoOrigem,
         );
       });
 

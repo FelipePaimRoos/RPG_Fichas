@@ -1,4 +1,5 @@
 import 'dart:convert';
+
 import 'package:app_flutter/features/catalog/domain/ability.dart';
 import 'package:app_flutter/features/catalog/domain/catalog_item.dart';
 import 'package:app_flutter/features/catalog/domain/catalog_repository.dart';
@@ -11,8 +12,6 @@ import 'package:app_flutter/features/catalog/domain/protection.dart';
 import 'package:app_flutter/features/catalog/domain/ritual.dart';
 import 'package:app_flutter/features/catalog/domain/weapon.dart';
 import 'package:flutter/services.dart' show rootBundle;
-
-
 
 /// Implementação que lê os catálogos dos assets empacotados.
 ///
@@ -52,8 +51,7 @@ class AssetCatalogRepository implements CatalogRepository {
 
   @override
   Future<List<Power>> loadPoderes() async {
-    final data =
-        await _loadJsonList('json/poderes paranormais.json');
+    final data = await _loadJsonList('json/poderes paranormais.json');
     return data.map(Power.fromJson).toList(growable: false);
   }
 
@@ -62,41 +60,46 @@ class AssetCatalogRepository implements CatalogRepository {
     final data = await _loadJsonList('json/habilidades.json');
     // Normalização do backend: tier faz fallback para classificacao e
     // defaults de texto ("Nenhum"/"N/A").
-    return data.map((raw) {
-      final hab = Ability.fromJson(raw);
-      final tier =
-          (raw['tier'] ?? raw['classificacao'] ?? 'Tier I').toString().trim();
-      return Ability(
-        nome: hab.nome,
-        classificacao: tier,
-        prereq: hab.prereq.isEmpty ? 'Nenhum' : hab.prereq,
-        custo: hab.custo.isEmpty ? 'Nenhum' : hab.custo,
-        alcance: hab.alcance.isEmpty ? 'N/A' : hab.alcance,
-        efeito: hab.efeito,
-      );
-    }).toList(growable: false);
+    return data
+        .map((raw) {
+          final hab = Ability.fromJson(raw);
+          final tier = (raw['tier'] ?? raw['classificacao'] ?? 'Tier I')
+              .toString()
+              .trim();
+          return Ability(
+            nome: hab.nome,
+            classificacao: tier,
+            prereq: hab.prereq.isEmpty ? 'Nenhum' : hab.prereq,
+            custo: hab.custo.isEmpty ? 'Nenhum' : hab.custo,
+            alcance: hab.alcance.isEmpty ? 'N/A' : hab.alcance,
+            efeito: hab.efeito,
+          );
+        })
+        .toList(growable: false);
   }
 
   @override
   Future<List<Ritual>> loadRituais() async {
     final data = await _loadJsonList('json/rituais.json');
     // Normalização do backend: circulo = tier ou classificacao ("1° Círculo").
-    return data.map((raw) {
-      final ritual = Ritual.fromJson(raw);
-      final circulo = (raw['tier'] ?? raw['classificacao'] ?? '1° Círculo')
-          .toString()
-          .trim();
-      return Ritual(
-        nome: ritual.nome,
-        classificacao: circulo,
-        prereq: ritual.prereq.isEmpty ? 'Nenhum' : ritual.prereq,
-        custo: ritual.custo.isEmpty ? 'Nenhum' : ritual.custo,
-        alcance: ritual.alcance.isEmpty ? 'N/A' : ritual.alcance,
-        efeito: ritual.efeito,
-        elemento: ritual.elemento,
-        execucao: ritual.execucao,
-      );
-    }).toList(growable: false);
+    return data
+        .map((raw) {
+          final ritual = Ritual.fromJson(raw);
+          final circulo = (raw['tier'] ?? raw['classificacao'] ?? '1° Círculo')
+              .toString()
+              .trim();
+          return Ritual(
+            nome: ritual.nome,
+            classificacao: circulo,
+            prereq: ritual.prereq.isEmpty ? 'Nenhum' : ritual.prereq,
+            custo: ritual.custo.isEmpty ? 'Nenhum' : ritual.custo,
+            alcance: ritual.alcance.isEmpty ? 'N/A' : ritual.alcance,
+            efeito: ritual.efeito,
+            elemento: ritual.elemento,
+            execucao: ritual.execucao,
+          );
+        })
+        .toList(growable: false);
   }
 
   @override
@@ -114,7 +117,13 @@ class AssetCatalogRepository implements CatalogRepository {
     final data = await _loadJsonList('json/modificacoes.json');
     return data
         .map(CatalogModification.fromJson)
-        .where((mod) => mod.tipoArma.trim().isNotEmpty)
+        .where((mod) {
+          if (mod.tipoArma.trim().isNotEmpty) return true;
+          final aplicacao = mod.aplicacao.toLowerCase();
+          return aplicacao.contains('arma') ||
+              aplicacao.contains('bala') ||
+              aplicacao.contains('balestra');
+        })
         .toList(growable: false);
   }
 
@@ -132,7 +141,11 @@ class AssetCatalogRepository implements CatalogRepository {
     final data = await _loadJsonList('json/maldicoes.json');
     return data
         .map(CatalogCurse.fromJson)
-        .where((mald) => mald.tipo.contains('Arma'))
+        .where((mald) {
+          final aplicacao = mald.aplicacao.toLowerCase();
+          return aplicacao.contains('arma') ||
+              mald.tipo.toLowerCase().contains('arma');
+        })
         .toList(growable: false);
   }
 
@@ -141,7 +154,20 @@ class AssetCatalogRepository implements CatalogRepository {
     final data = await _loadJsonList('json/maldicoes.json');
     return data
         .map(CatalogCurse.fromJson)
-        .where((mald) => mald.tipo.contains('Proteç'))
+        .where((mald) {
+          final aplicacao = mald.aplicacao.toLowerCase();
+          return aplicacao.contains('prote') ||
+              mald.tipo.toLowerCase().contains('prote');
+        })
+        .toList(growable: false);
+  }
+
+  @override
+  Future<List<CatalogCurse>> loadMaldicoesAcessorios() async {
+    final data = await _loadJsonList('json/maldicoes.json');
+    return data
+        .map(CatalogCurse.fromJson)
+        .where((mald) => mald.aplicacao.toLowerCase().contains('acess'))
         .toList(growable: false);
   }
 

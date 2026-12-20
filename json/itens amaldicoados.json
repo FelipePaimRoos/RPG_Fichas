@@ -1,404 +1,538 @@
 [
   {
-    "nome": "Amarras Mortais",
-    "tipo": "Item Amaldiçoado Especial (Morte / Acessório)",
-    "espaco": 1,
-    "efeito": "Agarrar Temporal: gasta ação padrão e 2 SAN para tentar agarrar alvo Grande ou menor em alcance Curto (9m) com 2 Vantagens no teste oposto. Atração do Lodo: gasta ação de movimento para puxar o alvo agarrado para uma posição adjacente."
-  },
-  {
-    "nome": "Casaco de Lodo",
-    "tipo": "Item Amaldiçoado Especial (Morte / Vestimenta)",
-    "espaco": 1,
-    "efeito": "Amortecimento Temporal (RD): concede RD 5 contra dano de Corte, Impacto, Morte e Perfuração. Debilidade Elemental: o portador recebe Vulnerabilidade a Energia e Vulnerabilidade a dano Balístico (+50% de dano)."
-  },
-  {
-    "nome": "Coletora",
-    "tipo": "Item Amaldiçoado Especial (Morte / Arma Ágil Corpo a Corpo Simples de Uma Mão)",
-    "espaco": 1,
-    "efeito": "Ceifa de Vitalidade: gasta ação completa para apunhalar pessoa em estado Morrendo; o alvo morre instantaneamente e a arma absorve 1d8 SAN (armazena até 20 SAN para pagar custos de rituais/habilidades). Pesadelos e Insônia: condições de descanso sempre ruins."
-  },
-  {
-    "nome": "Crânio Espiral",
-    "tipo": "Item Amaldiçoado Especial (Morte / Utensílio)",
-    "espaco": 1,
-    "efeito": "Dilatação do Tempo: gasta ação livre para receber 1 Ação Padrão adicional no turno. Cobrança de Vida: exige teste de Vontade (DT 7 +5 por uso); falha envelhece 1d4 anos e o crânio fica inerte no dia."
-  },
-  {
-    "nome": "Frasco de Lodo",
-    "tipo": "Item Amaldiçoado Especial (Morte / Consumível)",
-    "espaco": 1,
-    "efeito": "Cauterização Temporal: gasta ação padrão para aplicar em ferida. Ferimento recente (até 1 rodada): recupera 6d8+20 PV. Ferimento antigo (mais de 1 rodada): 1d6 par recupera 3d8+10 PV; ímpar causa 3d8+10 de dano de Morte."
-  },
-  {
-    "nome": "Vislumbre do Fim",
-    "tipo": "Item Amaldiçoado Especial (Morte / Acessório)",
-    "espaco": 1,
-    "efeito": "Acentuação Temporal: gasta ação de movimento para focar em entidade ou pessoa. Pessoas comuns: revela contador regressivo para a morte. Marcados e criaturas: revela o pior teste de resistência e todas as Vulnerabilidades mecânicas."
-  },
-  {
-    "nome": "Ampulheta do Tempo Sofrido",
-    "tipo": "Item Amaldiçoado Especial (Morte / Utensílio)",
-    "espaco": 1,
-    "efeito": "Interlúdio Instantâneo: gasta 5 SAN para receber os benefícios de 1 Ação de Interlúdio imediatamente. Tributo Temporal: fica incapaz de reutilizar até realizar um interlúdio convencional para devolver o tempo."
-  },
-  {
-    "nome": "Injeção de Lodo",
-    "tipo": "Item Amaldiçoado Especial (Morte / Consumível)",
-    "espaco": 1,
-    "efeito": "Estase do Colapso: gasta ação padrão para aplicar em si ou aliado. Resistência Terminal: a próxima vez que for reduzido a 0 PV, vai para 1 PV em vez de Morrendo. Fragilidade Elemental: recebe Vulnerabilidade a dano Balístico e de Energia (+50% dano) até o fim da cena."
-  },
-  {
-    "nome": "Instantâneo Mortal",
-    "tipo": "Item Amaldiçoado Especial (Morte / Utensílio)",
-    "espaco": 1,
-    "efeito": "Orientação dos Mortos: ao investigar ou procurar pistas, gasta 1 SAN olhando para a imagem de um óbito. Guia Espectral: concede 1 Vantagem (+1d6) no teste se a perícia se relacionar às circunstâncias da morte."
-  },
-  {
-    "nome": "Projétil de Lodo",
-    "tipo": "Item Amaldiçoado Especial (Morte / Munição)",
-    "espaco": 1,
-    "efeito": "Conversão Temporal: converte todo o dano do ataque para dano de Morte. Degradação do Armamento: ao final da cena, a arma utilizada degrada-se e desfaz-se completamente em poeira e lodo."
-  },
-  {
-    "nome": "Rádio Chiador",
-    "tipo": "Item Amaldiçoado Especial (Morte / Utensílio)",
-    "espaco": 1,
-    "efeito": "Alarme Paranormal: com pilhas de 12 horas, emite chiados se houver criatura paranormal em alcance Extremo (90m), permitindo estimar direção e categoria. Atrai criaturas que o oucham."
-  },
-  {
-    "nome": "Sniper Fantasma",
-    "tipo": "Item Amaldiçoado Especial (Morte / Arma de Fogo Tática de Duas Mãos)",
-    "espaco": 2,
-    "efeito": "Estatísticas: Tática de Fogo (2 mãos / Longo), Dano: 2d10 Balístico + 3d4 Morte, Margem 19/x3. Mira Fantasma: Veterano em Pontaria ao Mirar recebe +5 na Margem de Ameaça (ex: 14). Apressar o Fim: alvos com 0 PV morrem se iniciarem 2 turnos no estado Morrendo."
-  },
-  {
-    "nome": "Faixas da Vidência",
-    "tipo": "Item Amaldiçoado Especial (Morte / Vestimenta)",
-    "espaco": 1,
-    "efeito": "Distorção Temporal Próxima: concede +2 na Defesa e 1 Vantagem (+1d6) em testes de resistência contra ataques/rituais a até 9m. Miopia Temporal Distante: sofre -2 na Defesa e 1 Desvantagem (-1D) contra origens além de 9m. Outros: +2 em Intimidação; gasta 1 SAN para 1 Vantagem em testes de pistas."
-  },
-  {
-    "nome": "Anel Invertido",
-    "tipo": "Item Amaldiçoado Especial (Morte / Acessório)",
-    "espaco": 0.5,
-    "efeito": "Adesão Sádica: adere ao dedo e não pode ser removido até o fim da cena. Resistência Mitigadora: ao sofrer dano de Nidere, gasta reação e 2 SAN para receber RD 4d10 contra o dano."
-  },
-  {
     "nome": "Coração Pulsante",
-    "tipo": "Item Amaldiçoado Especial (Sangue)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Mitigação de Trauma: gasta reação ao sofrer dano físico/ataque para espremer o órgão e reduzir o dano à metade. Risco de Ruptura: teste de Fortitude (DT 7 +5 por uso) ou o coração se rompe. Manutenção: o compartimento deve ser limpo 1 vez por dia para evitar estragar equipamentos."
+    "efeito": "Um coração humano banhado em Sangue, pulsando com vigor biológico grotesco como se ainda estivesse no peito de um hospedeiro. Enquanto estiver empunhando o Coração Pulsante, ao sofrer dano físico ou de ataque, você pode gastar uma reação para espremer o órgão com força, reduzindo o dano sofrido pela metade. Sempre que espreme o coração, você deve realizar um teste de Fortitude (DT 7 + 2 por uso adicional no mesmo dia): se falhar, o coração se rompe violentamente em mãos e é destruído. Como o órgão expulsa Sangue incessantemente, o compartimento ou mochila em que estiver guardado deve ser drenado e limpo 1 vez por dia, sob risco do fluido escorrer e estragar equipamentos ou consumíveis ao contato."
   },
   {
     "nome": "Coroa de Espinhos",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Item Vestido)",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Sincronia: exige 1 semana de uso contínuo. Conversão de Dor Mental: usa reação para converter Dano Mental (SAN) em Dano de Sangue (PV) de mesmo valor. Maldito Tributo: impede recuperar Sanidade por descanso em Interlúdios."
+    "efeito": "Uma coroa, colar ou bracelete entalhado em espinhos rígidos e banhados em fluido vascular permanente. Exige ser vestida continuamente por 1 semana no corpo para alinhar a dor física à aura e ativar seus efeitos. Uma vez por rodada, você pode usar uma reação para converter qualquer dano mental que iria sofrer em Dano de Sangue na proporção de 2 de dano para cada 1 de dano mental. Enquanto estiver vestindo a coroa, o trauma biológico contínuo impede você de recuperar Sanidade por descanso em cenas de Interlúdio."
   },
   {
     "nome": "Frasco de Vitalidade",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Consumível)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Armazenamento de Sangue: gasta 1 minuto e sangra até 20 PV para preencher. Consumo e Regeneração: gasta ação padrão para ingerir e recuperar a quantidade exata de PV armazenada. Efeito Colateral: teste de Fortitude (DT 20); falha deixa Enjoado por 1 rodada."
+    "efeito": "Um frasco de vidro reforçado com tampa de metal selada por símbolos viscerais de Sangue que pulsam levemente ao toque. Durante uma cena de Interlúdio ou gastando 1 minuto fora de combate, você pode realizar uma sangria controlada, sacrificando até 10 Pontos de Vida (PV) para preencher o recipiente, onde o sangue guardado permanece fresco e em estado de estase biológica indefinidamente. Em combate ou exploração, você (ou qualquer ser que empunhe o item) pode gastar uma Ação Padrão para ingerir todo o conteúdo do frasco, recuperando imediatamente a quantidade exata de PV armazenada; contudo, ao beber o fluido espesso e coagulado, o usuário deve realizar um teste de Fortitude (DT 15): se falhar, o organismo rejeita parcialmente o coquetel denso e o deixa na condição Enjoado por 1 rodada (embora a cura ocorra normalmente)."
   },
   {
     "nome": "Pérola de Sangue",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Consumível)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Absorção: gasta ação de movimento para pressionar contra a pele. Benefício: concede 2 Vantagens (+1d6) em testes de Agilidade, Força e Vigor até o final da cena. Sobrecarga Cardíaca: teste de Fortitude (DT 20) ao fim da cena; falha deixa Fatigado, falha por 5 ou mais causa parada cardíaca (Morrendo) e risco de virar criatura."
+    "efeito": "Uma esfera lisa e reluzente de 2 cm de diâmetro, avermelhada como uma gota de sangue cristalizada que pulsa com calor próprio. Você pode gastar uma Ação de Movimento para pressionar a pérola contra a própria pele, fazendo com que ela seja absorvida pela corrente sanguínea e conceda 2 Vantagens em todos os testes baseados em Agilidade, Força e Vigor (incluindo perícias e ataques ligados a esses atributos) até o final da cena. Contudo, assim que a cena terminar e o estímulo cessar, seu organismo cobra o preço e você deve realizar um teste de Fortitude (DT 15) — em caso de falha, você fica na condição Fatigado até o final do dia (ou até realizar um Interlúdio); se falhar por 5 ou mais, sofre uma parada cardíaca fulminante e entra imediatamente na condição Morrendo, sendo que, caso venha a falecer em decorrência desse colapso, seu cadáver se retorce e se transforma em uma criatura de Sangue de ameaça equivalente ao seu Nível (à escolha do Mestre)."
   },
   {
     "nome": "Punhos Enraivecidos",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Armamento)",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Combate Letal: ataques desarmados causam dano letal e recebem +1d8 de dano de Sangue. Ataques em Cadeia (Frenesi): acerto permite realizar outro ataque desarmado pagando 2 SAN adicionais por ataque prévio no turno."
+    "efeito": "Um par de soqueiras de liga metálica vermelho-vivo, entalhadas com sigilos paranormais de Sangue que aquecem conforme a fúria do portador cresce. Enquanto empunha esta arma, seus ataques desarmados passam a causar dano letal e recebem +1d8 pontos de dano de Sangue adicionais; além disso, sempre que acertar um ataque desarmado, você pode realizar imediatamente outro ataque desarmado contra o mesmo alvo pagando um custo cumulativo de 2 SAN por ataque extra já realizado no mesmo turno (1º ataque extra = 2 SAN; 2º extra = 4 SAN; 3º extra = 6 SAN, e assim por diante), encerrando a cadeia assim que você errar um ataque ou não possuir Sanidade suficiente para continuar."
   },
   {
     "nome": "Seringa de Transfiguração",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Utensílio)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Extração de Amostra: gasta ação padrão para sugar sangue de alvo adjacente. Injeção Transfiguradora: gasta ação padrão para alterar a aparência da vítima para a do doador por 1 dia. Sequela: 1 em 1d6 ao expirar faz perder 1 PV permanentemente."
+    "efeito": "Uma seringa de liga orgânica revestida por veias pulsantes que se contraem ao entrar em contato com a pele. Você pode gastar uma Ação Padrão para extrair uma amostra de sangue de um ser adjacente (exigindo um teste de ataque corpo a corpo caso o alvo não seja voluntário) e armazená-la no cilindro. Com uma segunda Ação Padrão, você pode injetar o sangue armazenado em qualquer ser adjacente (exigindo um ataque corpo a corpo contra alvos involuntários), alterando fisicamente a aparência da vítima para assumir as feições exatas do doador da amostra (equivalente ao ritual Distorcer Aparência) pela duração de 1 dia completo. Contudo, assim que o efeito expirar e os tecidos retornarem à forma original, o alvo afetado deve rolar 1d6: em um resultado 1, o processo de reversão celular é violento e traumático, fazendo com que ele perca 1 PV permanentemente."
   },
   {
     "nome": "Conector de Membros",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Utensílio)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Reconexão Vascular: gasta ação padrão para reconectar braço, perna ou cabeça decepados (ocorrido há no máximo 3 rodadas). Estabilização: remove condição Morrendo/morte por decapitação, deixando com 1 PV e Inconsciente. Autonomia Orgânica: 25% de chance de o membro ganhar vida própria (perna deixa Lento, braço impõe desvantagem, cabeça deixa Confuso)."
+    "efeito": "Um aparato bizarro composto por dois anéis metálicos de diâmetro adaptável, gravados com sigilos de Sangue e unidos por uma sanfona de tecido biológico humano pulsante. Você pode gastar uma Ação Padrão para aplicar o dispositivo e reconectar um braço, perna ou cabeça decepados de uma pessoa ou animal, desde que o desmembramento tenha ocorrido há no máximo 3 rodadas. Embora a reconexão não restaure Pontos de Vida, caso o alvo estivesse na condição Morrendo ou tivesse acabado de falecer em decorrência direta da decapitação ou mutilação, ele perde essas condições instantaneamente, permanecendo Inconsciente e estabilizado com 1 PV (contudo, se o conector for removido posteriormente, a parte reconectada solta-se novamente e entra em necrose imediata, tornando-se incapaz de ser reimplantada por este item uma segunda vez). Sempre que o aparato for utilizado, role 1d4: em um resultado 1 (25% de chance), o caos biológico desperta uma centelha de autonomia própria no membro enxertado — uma perna passa a tentar caminhar em direções opostas por conta própria, deixando o alvo na condição Lento; um braço tateia o ar e sabota os movimentos do portador, aplicando 1 Desvantagem (-1d4) em qualquer teste que exija o uso daquele membro; e uma cabeça faz com que, no início de cada cena de tensão (como combates ou perseguições), o alvo role 1d4 e entre na condição Confuso caso tire 1 (boatos ocultistas sugerem que essa autonomia grotesca pode ser purificada, mas o método exato permanece desconhecido)."
   },
   {
     "nome": "Dose d'A Praga",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Consumível)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Infusão Mutagênica: gasta ação padrão para consumir; concede os poderes Arma de Sangue, Sangue de Ferro e Sangue Vivo até o fim da cena. Efeito Colateral: teste de Fortitude (DT 10 +5 por dose); falha causa 2d4 de Dano Mental e aplica o ritual Ódio Incontrolável."
+    "efeito": "Um frasco de vidro reforçado contendo um fluido denso e avermelhado que se debate com fúria contra as paredes do recipiente. Você pode gastar uma Ação Padrão para ingerir o conteúdo ou injetá-lo em um ser adjacente (exigindo um ataque corpo a corpo caso o alvo não seja voluntário), fazendo com que o afetado receba todos os benefícios dos poderes paranormais Arma de Sangue, Sangue de Ferro e Sangue Vivo até o final da cena. Contudo, assim que o efeito se encerrar no fim da cena, o organismo cobra o preço da mutação e o ser afetado deve realizar um teste de Fortitude (DT 12 + 3 por dose consumida desde o último Interlúdio): em caso de sucesso, os poderes dissipam-se normalmente sem sequelas imediatas; porém, se falhar, o corpo sofre uma rejeição violenta que inflige 2d4 de Dano Mental (SAN) e mantém os poderes ativos até o fim da próxima cena, mas lançando o personagem imediatamente sob o efeito do ritual Ódio Incontrolável."
   },
   {
     "nome": "Mandíbula Agonizante",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Utensílio)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Isca Sonora: gasta ação padrão e arremessa a até 18m para emitir gritos que abafam sons em raio de 30m. Distração: sucesso automático em testes para criar distrações em Furtividade. Atração: criaturas de Sangue são atraídas (Vontade DT 35 para resistir)."
+    "efeito": "A mandíbula inferior de um crânio humano revestida por músculos pulsantes e sigilos pintados em sangue, emitindo murmúrios constantes de agonia. Você pode gastar uma Ação Padrão para apertar a mandíbula e arremessá-la em um ponto dentro de Alcance Médio (18m), fazendo com que o item passe a emitir gritos lancinantes que abafam completamente qualquer outro som em um raio de 30 metros até o fim da cena. Se utilizada durante uma cena de Furtividade, ela concede sucesso automático em testes para criar distrações sonoras; além disso, criaturas do elemento Sangue dentro da área são irresistivelmente atraídas pelo clamor e devem passar em um teste de Vontade (DT 18) para evitar deslocar-se imediatamente até o ponto da mandíbula com o intuito de devorá-la. Ao final da cena, os gritos cessam e a mandíbula volta a resmungar baixinho, entrando em estado de exaustão e podendo ser ativada novamente apenas após o portador realizar uma cena de Interlúdio."
   },
   {
     "nome": "Retalho Tenebroso",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Acessório)",
+    "tipo": "Acessório Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Máscara da Besta: gasta ação padrão para aplicar no rosto; concede Faro e Visão no Escuro, mas causa Vulnerabilidade a Morte (+50% dano) e -2D em interações sociais. Fúria Acumulada: +1 em dano e ataque por dia consecutivo de uso. Degradação: teste diário de Fortitude (DT 7 +5 por dia) ou perde 1d6 PV (recuperação de PV bloqueada enquanto equipado)."
+    "efeito": "Um pedaço retangular de carne crua com pele espessa e pelos bestiais esparsos, exalando um odor metálico intenso e impregnado de instintos primais. Você pode gastar uma Ação Padrão para pressionar o retalho contra o próprio rosto, fazendo com que ele se agarre à sua pele como uma máscara viva; enquanto estiver equipado, você recebe Faro e Visão no Escuro, mas sofre Vulnerabilidade a Morte e 2 Desvantagens em todos os testes de perícias de interação social, além de acumular um bônus de +1 em todas as rolagens de ataque e dano físico para cada dia consecutivo em que mantiver a máscara aderida. Contudo, o retalho tenta lentamente se alimentar e fundir-se à sua carne, exigindo que, ao final de cada dia equipado, você realize um teste de Fortitude (DT 10 + 3 por dia adicional em sequência): em caso de falha, você perde 1d6 Pontos de Vida (PV) conforme o tecido devora sua face. Para arrancar a máscara do rosto, você deve gastar uma Ação Padrão e passar em um teste de Fortitude contra a mesma DT acumulada do teste diário (em caso de falha, o tecido resiste violentamente, infligindo 1d6 de dano e permanecendo preso), sendo que nenhuma perda de PV causada pelo Retalho Tenebroso pode ser recuperada por qualquer meio enquanto ele continuar aderido ao portador, desprendendo-se automaticamente apenas se o usuário morrer."
   },
   {
     "nome": "Machado do Mutilador",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Arma Corpo a Corpo Tática de Uma Mão)",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "4 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Estatísticas: Tática 1 mão, Dano: 1d8 Corte + 1d8 Sangue, Margem 20/x3 (crítico multiplica ambos os dados). Hemorragia Múltipla: gasta 1 SAN ao acertar para deixar o alvo Sangrando (acumulativo)."
+    "efeito": "Um machado com cabo de madeira escura tratada e lâmina de tom vermelho-vivo, impregnado com as memórias vívidas de dezenas de execuções que o fazem vibrar em um anseio constante por mutilação. Esta arma tática corpo a corpo de uma mão causa 1d8 de dano de Corte + 1d8 de dano de Sangue, multiplicador crítico x3 — sendo que, em caso de acerto crítico, ambos os dados de dano (1d8 de Corte e 1d8 de Sangue) são multiplicados por 3. Além disso, sempre que atingir uma vítima com um ataque bem-sucedido, você pode gastar 1 SAN para infligir a condição Sangrando no alvo; essa hemorragia é totalmente cumulativa a cada golpe em que o custo de Sanidade for pago (por exemplo, atingir 3 vezes e gastar a Sanidade em todas fará a vítima perder 3d6 PV por sangramento no início de cada turno dela até ser estancada ou passar em um teste de Vigor DT 7 + 2 para cada sangramento)."
   },
   {
     "nome": "Arpão do Pescador",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Arma Simples Corpo a Corpo de Uma Mão / Arremesso)",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "3 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Estatísticas: Simples 1 mão / Arremesso (9m), Dano: 1d8 Perfuração + 1d12 Sangue, Margem 20/x3. Empalamento Restritivo: arremesso bem-sucedido prende a arma na carne, deixando o alvo Lento até remover (ação padrão + Atletismo)."
+    "efeito": "Um arpão de pesca rústico, impregnado de fluido vascular viscoso oriundo de uma barganha sobrenatural que pulsa a cada impacto. Esta arma simples corpo a corpo de uma mão que também pode ser arremessada em Alcance Curto (9m) causa 1d8 de dano de Perfuração + 1d12 de dano de Sangue, multiplicador crítico x3, sendo que, em caso de acerto crítico, ambos os dados de dano (1d8 de Perfuração e 1d12 de Sangue) são multiplicados por 3. Além disso, sempre que acertar um ataque de arremesso com o arpão, a farpa prende-se profundamente à carne da vítima, deixando o alvo na condição Lento até que ele (ou um aliado adjacente) gaste uma Ação Padrão e passe em um teste de Atletismo DT Força para arrancar a arma do ferimento."
   },
   {
     "nome": "Combustível de Sangue",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Municiamento e Consumível)",
+    "tipo": "Munição Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "3 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Penalidade passiva: -3D em Fortitude e Vontade contra efeitos de Sangue. Conversão Elemental: converte dano de lança-chamas/galão para Sangue e aumenta a categoria do dado de dano em um passo (ex: d6 para d8)."
+    "efeito": "Um tanque de combustível inflamável misturado a uma liga grotesca de gordura visceral e sangue coagulado, projetado especificamente para devastar a estrutura de criaturas de Conhecimento — contudo, enquanto estiver transportando ou utilizando este recipiente, sua aura instável impõe 3 Desvantagens em testes de Fortitude e Vontade contra efeitos e rituais do elemento Sangue. O conteúdo pode ser gasto como munição para um lança-chamas ou utilizado para preencher um galão de combustível, fazendo com que todo o dano causado pelo equipamento alimentado seja integralmente convertido para dano de Sangue e tenha a categoria de seus dados de dano aumentada em um passo (por exemplo, d6 torna-se d8, e d8 torna-se d10)."
   },
   {
     "nome": "Marreta Transtornada",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Arma Tática Corpo a Corpo de Duas Mãos)",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "4 Maldições de Sangue",
     "espaco": 2,
-    "efeito": "Estatísticas: Tática 2 mãos, Dano: 2d10 Impacto + 2d12 Sangue, Margem 20/x4. Tributo de Sangue: empunhar ou atacar custa 1d6 PV. Fratura Traumática: crítico força teste de Fortitude; falha deixa o alvo Fraco (ou Debilitado se já estiver Fraco)."
+    "efeito": "Uma marreta massiva envolta em espinhos metálicos e banhada em fluidos biológicos, consagrada em seis rituais de Sangue através de seis sacrifícios humanos e adorada como um pesadelo vivo. Esta arma tática corpo a corpo de duas mãos causa 2d10 de dano de Impacto + 2d12 de dano de Sangue, possui margem de ameaça 20 e multiplicador crítico x4 — sendo que, em caso de acerto crítico, ambos os dados de dano (2d10 de Impacto e 2d12 de Sangue) são multiplicados por 4. Contudo, a marreta exige a vitalidade do próprio portador para se mover, fazendo com que você perca 1d6 PV sempre que empunhá-la ou realizar um ataque com ela. Além disso, sempre que você obtiver um acerto crítico com esta arma, o alvo deve realizar um teste de Fortitude (DT 5 + Força do atacante + bônus de Luta) — em caso de falha, sua estrutura óssea se despedaça na região atingida, deixando-o na condição Fraco até receber cuidados prolongados durante uma cena de Interlúdio (ou evoluindo para a condição Debilitado caso o alvo já estivesse Fraco por este efeito e falhe novamente)."
   },
   {
     "nome": "Camiseta Psikolera",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Vestimenta)",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Fúria Ferida: se estiver Machucado (menos da metade dos PV), rolagens de dano recebem +2d8 de dano de Sangue adicionais."
+    "efeito": "Uma camiseta de banda manchada com o sangue seco de inúmeros mosh pits, impregnada pelo êxtase do caos e do combate físico. Enquanto você estiver vestindo esta peça e encontrar-se na condição de Machucado, a peça pulsa com fúria visceral e todas as suas rolagens de dano recebem +2d8 pontos de dano de Sangue adicionais."
   },
   {
     "nome": "Dupla Obsessiva",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Armas Corpo a Corpo Táticas de Uma Mão)",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "3 Maldições de Sangue",
     "espaco": 2,
-    "efeito": "Composto por Maça (2d4 Impacto/Perfuração + 1d6 Sangue, 20/x3) e Florete (1d6 Perfuração + 2d4 Sangue, 18/x2). Ataque Duplo: gasta ação padrão para atacar com ambas. Interposição Obsessiva: gasta 2 SAN como reação para se interpor por aliado em alcance Curto (9m) e +2 SAN para contra-atacar."
+    "efeito": "Um conjunto composto por uma maça e um florete cobertos por pátina e ferrugem, cujas lâminas mantêm uma atração magnética e doentia entre si, obcecadas em derramar sangue para defender quem seu portador estima. A maça é uma arma tática corpo a corpo de uma mão que causa 2d4 de dano de Impacto/Perfuração + 1d6 de dano de Sangue (x3, multiplicando ambos os dados de dano), enquanto o florete é uma arma tática ágil corpo a corpo de uma mão que causa 1d6 de dano de Perfuração + 2d4 de dano de Sangue (crítico 18/x2, multiplicando ambos os dados de dano). Enquanto estiver empunhando as duas armas simultaneamente, você pode gastar uma Ação Padrão para realizar dois ataques no mesmo turno (um com a maça e outro com o florete); além disso, sempre que um aliado em Alcance Curto (9m) for alvo de um ataque, você pode gastar 2 SAN como reação para avançar e se interpor, tornando-se o novo alvo do golpe e, caso o agressor esteja em alcance corpo a corpo após a interposição, você pode gastar +2 SAN adicionais para desferir um contra-ataque imediato contra ele com a maça."
   },
   {
-    "nome": "Armadura dos Couraças (Armadura de Guevara)",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Proteção Pesada)",
+    "nome": "Armadura de Guevara",
+    "tipo": "Proteção Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "3 Maldições de Sangue",
     "espaco": 0,
-    "efeito": "Defesa: +10 inicial (aumenta +1 por semana até +20). Isenta de carga, penalidades e proficiência. Resistências: RD 5 contra Balístico, Impacto, Perfuração e RD 10 contra Sangue; Vulnerabilidade a Morte (+50% dano). Parasitismo: teste de Vontade para não vestir compulsoriamente e teste de Fortitude para não ter o corpo dominado pelo Sangue."
+    "efeito": "Uma armadura biomecânica viva composta por placas ósseas, tecido muscular e filamentos vasculares que se abre e fecha organicamente respondendo aos impulsos do usuário. Por se movimentar com vontade própria e ajustar o próprio peso ao corpo do hospedeiro, esta proteção pesada ocupa 0 espaços, dispensa proficiência em Proteções Pesadas e não impõe penalidades em testes de perícias ou na conjuração de rituais. Enquanto vestida, concede +10 na Defesa Passiva — fundindo-se progressivamente à carne para fornecer +1 de Defesa adicional por semana contínua de uso (até o teto máximo de +20) —, além de conceder RD 5 contra dano Balístico, de Impacto e de Perfuração e RD 10 contra dano de Sangue, mas impondo Vulnerabilidade a Morte. Contudo, sua natureza parasitária exige que qualquer criatura que toque a carcaça realize um teste de Vontade (DT = 4d6), sendo compelida por um impulso visceral a vesti-la imediatamente em caso de falha; assim que for equipada, o portador deve passar em um teste de Fortitude (DT = 4d6) para manter o controle de si mesmo (em caso de falha, a entidade de Sangue assume o controle do corpo inesperadamente, agindo conforme a vontade do Mestre), sendo que ambos os testes devem ser repetidos após cada semana contínua de uso ou no início de uma nova missão, o que ocorrer primeiro. Uma vez vestida, a armadura torna-se praticamente impossível de remover, desprendendo-se apenas caso o hospedeiro sofra dano de Morte até ser reduzido a 0 PV, momento em que a carcaça rejeita o corpo moribundo e pode ser arrancada."
   },
   {
     "nome": "Larva da Fúria",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Consumível Operacional)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Consumo Frenético: gasta ação de movimento para engolir; concede +2 Vantagens em ataques e +4 de dano corpo a corpo, mas impede ações de calma/concentração. Cessa se passar 1 rodada sem atacar ou ser atacado."
+    "efeito": "Uma larva gosmenta de tom vermelho-vivo, com cerca de 15 cm de comprimento e fileiras de dentes afiados que se contorcem incessantemente buscando carne. Você pode gastar uma Ação de Movimento para engolir a criatura inteira, consumindo o item e sendo tomado por um impulso de ódio avassalador até o final da cena; enquanto o frenesi durar, você recebe 2 Vantagens nos testes de ataque e +4 nas rolagens de dano corpo a corpo, mas torna-se completamente incapaz de realizar qualquer ação que exija calma, paciência ou concentração (como conjurar rituais, preparar reações complexas ou utilizar perícias como Furtividade, Crime e Procurar). Contudo, o estado de fúria encerra-se prematuramente se, ao final de uma rodada inteira, você não tiver realizado nenhum ataque nem tiver sido alvo de qualquer ação ou efeito hostil."
   },
   {
     "nome": "Cajado da Cruz de Sangue",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Arma Simples Corpo a Corpo de Duas Mãos)",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "3 Maldições de Sangue",
     "espaco": 2,
-    "efeito": "Estatísticas: Simples 2 mãos, Dano: 1d12 Corte, Margem 20/x2 (tratado como ágil para Combater com Duas Armas). Ressonância de Ocultista: para ocultistas com rituais de Sangue, reduz custo de rituais/poderes em -1 SAN, aumenta DT em +1 e dano em +1 dado."
+    "efeito": "Um cajado ancestral e denso, forjado com ligas metálicas extraídas de ferro sanguíneo humano, cuja extremidade superior desfolha-se em lâminas recurvadas que se entrecruzam na forma do símbolo da entidade de Sangue. Esta arma simples corpo a corpo de duas mãos causa 1d12 de dano de Corte, multiplicador crítico x2, possuindo a propriedade Ágil e podendo ser utilizada em conjunto com o poder Combater com Duas Armas (e habilidades similares) para realizar ataques adicionais — sendo tratada, para esse fim específico, como uma combinação de uma arma de uma mão e uma arma leve. Além disso, caso o portador seja um Ocultista que conheça ao menos 1 ritual de Sangue, o cajado entra em ressonância com sua corrente sanguínea, reduzindo em 1 SAN o custo de todos os seus rituais e poderes de Sangue, aumentando em +1 a Dificuldade do Teste (DT) de resistência contra eles e adicionando +1 dado de dano do mesmo tipo a todos os seus rituais e poderes ofensivos de Sangue (por exemplo, um ritual que causa 3d8 passa a causar 4d8)."
   },
   {
     "nome": "Terço Maculado",
-    "tipo": "Item Amaldiçoado Especial (Sangue / Vestimenta)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Sangue",
+    "equivalencia_de_maldicao": "2 Maldições de Sangue",
     "espaco": 1,
-    "efeito": "Súplica Herdada: herda um voto do antigo dono. Fervor Obsessivo: concede 2 Vantagens em testes alinhados à súplica. Adesão Maldita: adere à carne e não pode ser removido (tentativa causa 2d10 PV de dano). Punição: ações contra a súplica causam 2d10 PV de dano."
+    "efeito": "Um símbolo religioso profanado por intenções reprimidas e desejos obsessivos, cujas contas rubras e afiadas como espinhos são unidas por uma corrente de ferro dourado que rasga e irrita continuamente a pele do portador. Ao vestir este item, você herda o voto ou súplica reprimida do seu antigo dono — definida pelo Mestre (como a promessa de proteger a filha de um devoto ou vingar a morte de um inocente) — e recebe 2 Vantagens em qualquer teste realizado em prol direto do cumprimento desse objetivo. Contudo, uma vez equipado, o terço adere profundamente à carne e não pode ser removido voluntariamente enquanto você estiver vivo: qualquer tentativa de arrancá-lo falha automaticamente e inflige 2d10 pontos de dano de Sangue, mesma penalidade aplicada caso você realize alguma ação que contrarie diretamente a súplica herdada (a critério do Mestre), só podendo ser removido se uma terceira pessoa decepar o membro ao qual o terço está enroscado ou se a súplica for integralmente cumprida — momento em que a maldição é purificada e o terço se desprende, tornando-se um objeto mundano sem propriedades paranormais."
   },
   {
-    "nome": "Jaqueta de Veríssimo",
-    "tipo": "Item Amaldiçoado Especial (Medo / Vestimenta)",
+    "nome": "Amarras Mortais",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
     "espaco": 1,
-    "efeito": "Blindagem da Realidade (RD): concede RD 15 a Dano Paranormal (Sangue, Morte, Conhecimento, Energia e Medo). Escudo Abnegado: gasta reação e 2 SAN para interceptar dano sofrido por aliado adjacente e tornar-se o alvo em seu lugar."
+    "efeito": "Um par de correntes de ferro negro gravadas com espirais temporais que se enroscam nos antebraços do portador como braceletes pesados. Uma vez por rodada, você pode gastar uma Ação Padrão e 2 SAN para projetar as correntes e tentar agarrar um alvo de tamanho Grande ou menor em Alcance Curto (9m), recebendo 2 Vantagens no teste oposto da manobra; além disso, enquanto mantiver um alvo agarrado por este item, você pode gastar uma Ação de Movimento para puxar os elos e arrastá-lo imediatamente para um espaço adjacente a você."
   },
   {
-    "nome": "Dedo Decepado",
-    "tipo": "Item Amaldiçoado Especial (Varia / Utensílio)",
+    "nome": "Casaco de Lodo",
+    "tipo": "Proteção Amaldiçoada Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Um sobretudo preto fosco de textura densa e opacidade extrema que parece absorver a luz do ambiente ao seu redor, tecido integralmente a partir de lodo paranormal ativo. Enquanto estiver vestindo esta peça, o lodo amortecedor desacelera impactos físicos e entrópicos, concedendo RD 5 contra dano de Corte, Impacto, Morte e Perfuração, mas tornando o portador extremamente suscetível a descargas cinéticas e térmicas, o que lhe impõe Vulnerabilidade a Energia e Vulnerabilidade a dano Balístico."
+  },
+  {
+    "nome": "Coletora",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Um punhal macabro de lâmina completamente fosca e empunhadura espiralada, desenhado para ceifar o tempo de vida restante de suas vítimas (estatísticas de punhal simples, ágil e corpo a corpo de uma mão). Você pode gastar uma Ação Completa para apunhalar um ser que esteja na condição Morrendo, fazendo com que ele faleça instantaneamente enquanto a lâmina absorve os resquícios de sua existência e armazena 1d8 SAN em seu interior (até o limite máximo de 20 SAN). Caso você esteja portando a arma há pelo menos 1 semana contínua, torna-se apto a consumir a Sanidade armazenada no punhal para pagar custos de rituais e habilidades como se fossem da sua própria reserva; contudo, enquanto carregar a Coletora, sua mente é continuamente atormentada por visões agonizantes do fim de suas vítimas, fazendo com que suas condições de descanso sejam sempre consideradas ruins (recuperação mínima de recursos no Interlúdio), independentemente da qualidade do abrigo ou do tempo repousado."
+  },
+  {
+    "nome": "Crânio Espiral",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Um crânio humano ossificado e retorcido em uma espiral antinatural, de onde escorre lodo negro e viscoso pelas cavidades oculares. Uma vez por rodada, enquanto estiver empunhando o crânio, você pode gastar uma Ação Livre para ativá-lo e receber 1 Ação Padrão adicional no seu turno atual; contudo, sempre que acionar o item, deve realizar um teste de Vontade (DT 10 + 3 por uso adicional no mesmo dia) — em caso de sucesso, você recebe a ação extra sem sofrer efeitos colaterais, mas se falhar, recebe a ação adicional enquanto a espiral temporal consome sua vitalidade, fazendo você envelhecer 1d4 anos instantaneamente e deixando o Crânio Espiral inerte pelo restante do dia."
+  },
+  {
+    "nome": "Frasco de Lodo",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Um pequeno recipiente de vidro selado contendo lodo vivo da Morte em estado de estase, com dose suficiente para uma única ativação. Você pode gastar uma Ação Padrão para despejar o líquido viscoso sobre uma ferida sua ou de um ser adjacente, desencadeando uma cauterização temporal que reage conforme a idade do trauma: caso o ferimento seja recente (sofrido há no máximo 1 rodada), o lodo reverte o tempo celular e regenera o tecido, recuperando 4d8+10 Pontos de Vida (PV); contudo, se aplicado sobre um ferimento antigo (sofrido há mais de 1 rodada), o efeito torna-se instável e exige a rolagem de 1d6 — em um resultado par, o lodo atua tardiamente e recupera 2d8+5 PV, mas em um resultado ímpar, a substância acelera a entropia celular e apodrece a carne, infligindo 2d8+5 pontos de dano de Morte."
+  },
+  {
+    "nome": "Vislumbre do Fim",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Um par de óculos escuros com armação metálica adornada por entalhes espiralados e símbolos da Morte. Enquanto estiver usando este acessório, você pode gastar uma Ação de Movimento para focar sua visão através das lentes em uma entidade ou pessoa visível e discernir a fragilidade de sua linha temporal: caso o alvo seja uma pessoa comum (um PNJ sem Marca), os óculos revelam um contador regressivo exato até o momento previsto de sua morte (sujeito a alterações conforme as interferências dos Marcados); já se o alvo for um Marcado ou uma criatura paranormal, você descobre imediatamente qual é o seu pior teste de resistência (entre Fortitude, Reflexos ou Vontade) e todas as suas Vulnerabilidades mecânicas."
+  },
+  {
+    "nome": "Ampulheta do Tempo Sofrido",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Uma ampulheta de madeira escura esculpida contendo areia negra que, ao ser virada, molda contornos humanoides contorcidos em desespero enquanto escorrem pela garganta do vidro. Enquanto estiver empunhando a ampulheta, você pode gastar 5 SAN (como uma Ação Completa) para receber imediatamente os benefícios de 1 Ação de Interlúdio à sua escolha (como recuperar recursos, reparar equipamentos ou analisar pistas) sem precisar transcorrer o tempo real de repouso; contudo, após ativar o item, você contrai um débito entrópico e fica incapaz de utilizá-lo novamente até realizar uma cena de Interlúdio convencional para devolver o tempo que a Morte lhe emprestou."
+  },
+  {
+    "nome": "Injeção de Lodo",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Uma seringa antiga de bronze oxidado preenchida com lodo negro pulsante, contendo dose suficiente para uma única aplicação. Você pode gastar uma Ação Padrão para injetar o conteúdo em si mesmo ou em um ser adjacente voluntário, induzindo uma estase temporal no organismo até o final da cena: durante esse período, a próxima vez que o indivíduo afetado for reduzido a 0 PV, o lodo suspende o colapso vital e o mantém com 1 PV em seu lugar, evitando que entre na condição Morrendo; contudo, a alteração entrópica enrijece seus tecidos e lhe impõe Vulnerabilidade a dano Balístico e de Energia até o encerramento da cena."
+  },
+  {
+    "nome": "Instantâneo Mortal",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Uma fotografia antiga ou pintura retratando os momentos finais da vida de um indivíduo instantes antes de sua execução ou óbito. Sempre que realizar um teste de perícia para procurar pistas ou investigar uma cena, você pode fixar os olhos na imagem e gastar 1 SAN para invocar a orientação dos mortos: caso o teste envolva uma perícia diretamente relacionada às circunstâncias do falecimento retratado (como Crime para o retrato de um condenado, ou Investigação e Medicina para um paciente terminal, a critério final do Mestre), a figura na imagem move-se discretamente e aponta em uma direção útil, concedendo 1 Vantagem na rolagem."
+  },
+  {
+    "nome": "Projétil de Lodo",
+    "tipo": "Munição Amaldiçoada Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Um pacote de munição especial (disponível nos calibres de Cartuchos, Balas Curtas ou Balas Longas) forjado com lodo negro impregnado diretamente na liga metálica. Disparar este projétil converte integralmente todo o dano do ataque para dano de Morte; contudo, o fluxo entrópico acelerado que envolve o disparo corrói irreversivelmente a estrutura do equipamento, fazendo com que, ao final da cena em que o projétil foi disparado, a arma de fogo utilizada seja consumida pelo tempo e se desfaça completamente em poeira e lodo."
+  },
+  {
+    "nome": "Rádio Chiador",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Um gravador de bolso antigo e empoeirado cujas funções convencionais de gravação e reprodução são completamente inoperantes, emitindo apenas ruídos estáticos constantes provenientes do Outro Lado. O aparelho opera com pilhas comuns que duram 12 horas contínuas antes de se dissolverem em lodo negro; enquanto estiver ligado (podendo ser alternado entre ligado ou desligado com uma Ação de Movimento), o rádio emite chiados sempre que houver qualquer criatura paranormal em Alcance Extremo (até 90m), intensificando o volume da estática conforme a aproximação das entidades e permitindo ao portador estimar sua direção e categoria de alcance aproximadas — contudo, qualquer criatura paranormal capaz de ouvir a transmissão sente-se compelida pelo som e tende a ser atraída diretamente em direção ao aparelho."
+  },
+  {
+    "nome": "Sniper Fantasma",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "4 Maldições de Morte",
+    "espaco": 2,
+    "efeito": "Um fuzil de precisão envolto em bandagens sombrias e gastas pelo tempo, emanando uma aura gélida que desacelera os batimentos cardíacos de quem o aponta. Esta arma de fogo tática de duas mãos e Alcance Longo causa 2d10 de dano Balístico + 3d4 de dano de Morte, possui multiplicador crítico x3, sendo que, em caso de acerto crítico, ambos os dados de dano (2d10 Balístico e 3d4 de Morte) são multiplicados por 3. Caso você seja Veterano na perícia Pontaria e utilize a ação Mirar com este fuzil, recebe +5 no teste de acerto para o disparo; além disso, qualquer ser reduzido a 0 PV pelo dano desta arma tem seu tempo de vida drasticamente acelerado e colapsa mais rápido, morrendo ao iniciar apenas 2 turnos na condição Morrendo (em vez dos 3 turnos padrão)."
+  },
+  {
+    "nome": "Faixas da Vidência",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "3 Maldições de Morte",
+    "espaco": 1,
+    "efeito": "Uma faixa de tecido preto fosco entalhada com pequenas espirais em suas bordas que desacelera e distorce a percepção temporal ao redor do portador, aguçando seus sentidos para ameaças imediatas ao custo de sua percepção de longo alcance. Enquanto estiver vestindo este item, você recebe +2 na Defesa Passiva e 1 Vantagem em testes de resistência contra ataques, rituais e habilidades cuja origem esteja em Alcance Curto, mas sofre -2 na Defesa Passiva e 1 Desvantagem em testes de resistência contra fontes situadas além de 9m. Além disso, sua aura deslocada no tempo lhe concede +2 em testes de Intimidação, e sempre que realizar um teste de perícia para encontrar uma pista, você pode gastar 1 SAN para receber 1 Vantagem na rolagem."
+  },
+  {
+    "nome": "Anel Invertido",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Morte",
+    "equivalencia_de_maldicao": "2 Maldições de Morte",
     "espaco": 0.5,
-    "efeito": "Sintonia Prolongada: exige transporte ou uso contínuo por 1 semana. Poder Herdado: garante 1 Poder Paranormal do antigo dono. Insônia e Assombração: rola 1d4 ao Dormir ou Relaxar (resultado 1 impede recuperar PV ou SAN). Repulsa Social: impõe 1 Desvantagem e -2 em Diplomacia e reações hostis."
-  },
-  {
-    "nome": "Selos Paranormais",
-    "tipo": "Item Amaldiçoado Especial (Varia / Consumível Utensílio)",
-    "espaco": 0.5,
-    "efeito": "Ativação por Leitura: empunha e recita sigilos em voz alta (ação padrão ou do ritual). Requisito: automático se já conhece, ou teste de Ocultismo (DT 10 + custo SAN) se não conhece. Consome o selo para conjurar o ritual imediatamente, dispensando componentes ritualísticos e permitindo versões Discente/Verdadeira se já o conhecer."
-  },
-  {
-    "nome": "A Primeira Adaga",
-    "tipo": "Item Amaldiçoado Especial (Medo / Arma Simples Ágil Corpo a Corpo de Uma Mão)",
-    "espaco": 1,
-    "efeito": "Estatísticas: Simples Ágil 1 mão / Arremesso (9m), Dano: 1d4 Perfuração + 1d6 Medo, Margem x2. Catalisador Primordial: aplica os efeitos dos 4 catalisadores (Ampliador, Perturbador, Potencializador, Prolongador) ao conjurar um ritual. Sincronia Temporal: tempo de conjuração fixado em 1 rodada. Preço do Sacrifício: perde metade dos PV totais ou sacrifica vítima indefesa adjacente."
-  },
-  {
-    "nome": "A Antena",
-    "tipo": "Item Amaldiçoado Especial (Medo / Arma Simples Corpo a Corpo de Duas Mãos)",
-    "espaco": 2,
-    "efeito": "Estatísticas: Simples 2 mãos (Improvisada), aplica 1 Desvantagem em ataques, Dano: 1d6 Impacto, Margem x2. Foco Amplificador: aumenta a DT de todos os rituais em +3 (ou +1d6 no Step Dice). Armazenamento de Ritual: retém 1 único ritual para liberação posterior com ação padrão sem gastar SAN ou ações adicionais."
-  },
-  {
-    "nome": "Arcabuz dos Moretti",
-    "tipo": "Item Amaldiçoado Especial (Energia / Arma Simples de Fogo de Uma Mão)",
-    "espaco": 1,
-    "efeito": "Acurácia Melindrosa: concede +2 em testes de ataque. Munição Infinita: não necessita de munição convencional. Inconstância Energética: sempre que dispara, rola 1d6 para definir o dado de dano de Energia (1: 2d4, 2: 2d6, 3: 2d8, 4: 2d10, 5: 2d12, 6: 2d20); margem 20/x3."
-  },
-  {
-    "nome": "Bateria Reversa",
-    "tipo": "Item Amaldiçoado Especial (Energia / Utensílio)",
-    "espaco": 1,
-    "efeito": "Dreno Elétrico: gasta ação padrão e 2 SAN para absorver a carga de dispositivo em alcance Curto, descarregando-o e carregando a bateria. Transferência Energética: transfere carga para dispositivo descarregado. Sobrecarga Explosiva: teste de Ocultismo (DT 7 +5 por uso); falha causa 12d6 de dano de Energia em raio de 3m."
-  },
-  {
-    "nome": "Peitoral da Segunda Chance",
-    "tipo": "Item Amaldiçoado Especial (Energia / Vestimenta)",
-    "espaco": 1,
-    "efeito": "Desfibrilação Caótica: se reduzido a 0 PV, reanima automaticamente consumindo 5 SAN e restaurando 4d10 PV. Risco de Vaporização: probabilidade de 1 em 10 de matar instantaneamente e incinerar o corpo e equipamentos em plasma puro."
-  },
-  {
-    "nome": "Relógio de Arnaldo",
-    "tipo": "Item Amaldiçoado Especial (Energia / Utensílio)",
-    "espaco": 1,
-    "efeito": "Propriedade Única: apenas 1 agente no grupo pode portar. Alteração da Sorte: gasta 1 SAN para rolar novamente qualquer dado cujo resultado tenha sido 1. Custo Escalável: aumenta em +1 SAN por cada uso adicional no mesmo dia."
-  },
-  {
-    "nome": "Talismã da Sorte",
-    "tipo": "Item Amaldiçoado Especial (Energia / Acessório)",
-    "espaco": 1,
-    "efeito": "Intervenção Caótica: ao sofrer dano, gasta reação e 3 SAN para rolar 1d4 (2 ou 3 evita totalmente o dano; 4 evita o dano mas destrói o talismã; 1 sofre o dobro do dano e destrói o talismã)."
-  },
-  {
-    "nome": "Teclado de Conexão Neural",
-    "tipo": "Item Amaldiçoado Especial (Energia / Utensílio)",
-    "espaco": 1,
-    "efeito": "Interface Cerebral: conecta a terminal para operar sem barreiras de idioma, concede 2 Vantagens em Tecnologia/Hackear e reduz pela metade o tempo para localizar arquivos. Sobrecarga Sináptica: causa 1d6 de Dano Mental (SAN) por rodada de uso ativo."
-  },
-  {
-    "nome": "Tela do Pesadelo",
-    "tipo": "Item Amaldiçoado Especial (Energia / Utensílio)",
-    "espaco": 1,
-    "efeito": "Armadilha Ilusória: gasta ação padrão e 2 SAN para armar. O próximo ser que tocar sofre teste de Vontade; falha causa Atordoamento, 4d6 de Dano Mental e repete o teste a cada turno até passar ou a tela ser destruída."
-  },
-  {
-    "nome": "Veículo Energizado",
-    "tipo": "Item Amaldiçoado Especial (Energia / Veículo)",
-    "espaco": "N/A (Veículo)",
-    "efeito": "Imune à necessidade de combustíveis convencionais. Intangibilidade de Emergência: condutor gasta reação e passa em teste de Pilotagem (DT 25) no impacto para desmaterializar o veículo e ocupantes em energia pura, atravessando obstáculos sólidos e evitando dano."
-  },
-  {
-    "nome": "Arreio Neural",
-    "tipo": "Item Amaldiçoado Especial (Energia / Vestimenta)",
-    "espaco": 1,
-    "efeito": "Conversão Bioelétrica: ao sofrer 5 ou mais pontos de dano de Eletricidade ou Energia, recupera 1 SAN. Limite Biológico: o máximo recuperável por dia é o dobro do Vigor."
-  },
-  {
-    "nome": "Centrifugador Existencial",
-    "tipo": "Item Amaldiçoado Especial (Energia / Utensílio)",
-    "espaco": 1,
-    "efeito": "Bifurcação Quântica: gasta ação padrão e 3 SAN para dividir a existência em duas linhas temporais, recebendo 1 turno adicional na última Iniciativa. Resolução: sorteia qual versão dissipa ao final da rodada. Erosão Atributiva: teste de Ocultismo (DT 7 +5 por uso); falha divide os atributos pela metade até o Interlúdio."
-  },
-  {
-    "nome": "Espelho Refletor",
-    "tipo": "Item Amaldiçoado Especial (Energia / Utensílio)",
-    "espaco": 1,
-    "efeito": "Percepção Impossível: gasta ação de movimento para observar pontos fora do campo de visão em alcance Médio com 1 Vantagem e ignorar cobertura total. Deflexão Energética: sacrifica o espelho ao sofrer dano de Energia para virar cinzas, anular o dano e refleti-lo de volta à origem."
-  },
-  {
-    "nome": "Fuzil Alheio",
-    "tipo": "Item Amaldiçoado Especial (Energia / Arma de Fogo Tática de Duas Mãos)",
-    "espaco": 2,
-    "efeito": "Estatísticas: Tática de Fogo (2 mãos / Longo - 30m), Dano: 2d10 Energia, Margem 19/x3. Munição Infinita: não exige consumo de munição balística convencional."
-  },
-  {
-    "nome": "Manoplas do Colosso",
-    "tipo": "Item Amaldiçoado Especial (Energia / Arma Tática Corpo a Corpo de Uma Mão)",
-    "espaco": 3,
-    "efeito": "Estatísticas: Tática 1 mão por manopla, Dano: 1d8 Impacto + 1d10 Energia por manopla, Margem 20/x3. Sintonia Dupla: exige o par equipado. Versatilidade Marcial: contam simultaneamente como armas fabris/objetos e como Ataques Desarmados."
-  },
-  {
-    "nome": "Elmo do Colosso",
-    "tipo": "Item Amaldiçoado Especial (Energia / Vestimenta)",
-    "espaco": 3,
-    "efeito": "Blindagem Eletrostática (RD): concede RD 10 a Dano Geral. Equipamento de Imersão: conta como Traje de Mergulho completo para ambientes subaquáticos ou vácuo."
-  },
-  {
-    "nome": "Skate Caótico",
-    "tipo": "Item Amaldiçoado Especial (Energia / Utensílio, Arma Improvisada ou Proteção Pesada)",
-    "espaco": 2,
-    "efeito": "Modos de Operação (ação de movimento): Meio de Transporte (+3m de deslocamento para treinados); Arma Improvisada (2 mãos, 1d12 Impacto, x2); Escudo/Proteção Caótica (+2 na Defesa, dispensa proficiência em Proteções Pesadas)."
-  },
-  {
-    "nome": "Tênis Lépidos",
-    "tipo": "Item Amaldiçoado Especial (Energia / Vestimenta)",
-    "espaco": 1,
-    "efeito": "Mobilidade Ampliada: concede 2 Vantagens em Atletismo e +3m de deslocamento. Movimentação Sobrenatural: gasta 2 SAN para ignorar Terreno Difícil, receber escalada igual ao deslocamento e imunidade a dano de queda de até 9m. Penalidade passiva: -3D em Reflexos e Agilidade contra Energia."
-  },
-  {
-    "nome": "Granada Ctrl+C Ctrl+V",
-    "tipo": "Item Amaldiçoado Especial (Energia / Consumível Operacional / Explosivo)",
-    "espaco": 1,
-    "efeito": "Arremesso de Fragmentação: alcance Médio (18m), área de 6m de raio causa 8d6 de dano de Energia (Reflexos reduz à metade). Replicação em Cadeia: rola 1d4 após a explosão (par duplica o artefato gerando outra granada instantânea até o limite de 4 explosões)."
+    "efeito": "Um anel de liga escura e aparência sinistra que se ajusta com firmeza ao dedo do portador, fortalecendo sua resistência apenas para garantir que sua agonia se prolongue diante de ameaças temporais. Uma vez equipado, o adorno molda-se à carne e não pode ser removido voluntariamente até o encerramento da cena atual; enquanto estiver usando este anel, sempre que sofrer dano provocado por um Nidere, você pode gastar uma Reação e 2 SAN para receber RD 4d10 contra aquela instância específica de dano."
   },
   {
     "nome": "Anéis do Elo Mental",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Acessório)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Sincronia: exige uso simultâneo por 24 horas. Rede Telepática: mantém efeito contínuo de Invadir Mente (Ligação Telepática) entre os usuários. Mente Compartilhada: testes de Vontade usam a melhor reserva de dados e bônus entre ambos. Feedback Psíquico: dano mental sofrido por um é replicado integralmente no outro, assim como condições mentais e de medo."
+    "efeito": "Um par de anéis de ouro entalhados com sigilos arcanos do ritual Ligação Telepática. Para estabelecer o vínculo paranormal, os dois anéis devem ser equipados por duas pessoas simultaneamente durante 24 horas contínuas; uma vez ativado, o par mantém permanentemente o efeito do ritual Invadir Mente (Ligação Telepática) entre os dois portadores enquanto ambos permanecerem usando as alianças. Enquanto o elo estiver ativo, ambos compartilham sua resiliência psíquica utilizando sempre o melhor dado base e os maiores bônus de Vontade disponíveis entre os dois para qualquer teste dessa perícia, mas sofrem uma ressonância trágica: todo dano mental sofrido por um dos portadores é replicado integralmente no outro (por exemplo, se uma mesma fonte causar 10 de dano mental a ambos simultaneamente, cada um perderá 20 SAN no total), além de qualquer condição mental ou de medo aplicada a um deles afetar instantaneamente o outro."
   },
   {
     "nome": "Lanterna Reveladora",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Utensílio)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Foco da Verdade: gasta 1 ação padrão e 1 SAN para acender feixe por 1 cena (revela detalhes ocultos como Terceiro Olho). Repulsão de Sangue: criaturas de Sangue iluminadas são forçadas a focar seus ataques prioritariamente no portador da lanterna."
+    "efeito": "Uma lanterna dourada revestida com incrustações similares do elemento Conhecimento. Você pode gastar uma Ação Padrão e 1 SAN para acender seu feixe dourado por 1 cena, projetando uma luz geométrica que ilumina o ambiente e revela manifestações e detalhes ocultos de forma equivalente aos efeitos do ritual Terceiro Olho. Contudo, a ordenação racional dessa luminosidade perturba profundamente a natureza caótica do elemento Sangue, fazendo com que qualquer criatura de Sangue iluminada pelo feixe sinta-se compelida a focar seus ataques prioritariamente contra o portador da lanterna em detrimento de qualquer outro alvo situado na mesma categoria de alcance."
   },
   {
     "nome": "Máscara das Pessoas nas Sombras",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Acessório)",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Barreira Cognitiva: concede RD 5 a Conhecimento. Passagem Umbrática: gasta ação de movimento e 2 SAN para fundir-se a uma sombra e teletransportar-se para outra sombra visível em alcance Médio (18m). Vínculo Obscuro: pacto implícito com o Conhecimento."
+    "efeito": "A máscara icônica utilizada pelos membros da Seita das Máscaras, capaz de canalizar a consciência coletiva da penumbra e estabilizar a mente do portador. Enquanto estiver vestindo este acessório, você recebe RD 5 contra dano de Conhecimento e pode gastar uma Ação de Movimento e 2 SAN para fundir seu corpo a uma sombra adjacente, teletransportando-se instantaneamente para qualquer outra sombra visível em Alcance Médio (18m). Contudo, portar esta peça equivale a selar um pacto implícito com a entidade de Conhecimento: ações que contrariem os desígnios do equilíbrio ou atraiam a atenção direta da Mente Única das Máscaras podem acarretar repercussões severas na sanidade e no destino do agente, a critério do Mestre."
   },
   {
     "nome": "Munição Jurada",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Munição)",
+    "tipo": "Munição Amaldiçoada Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Ritual de Vinculação: exige 1 hora para vincular a um ser específico. Disparo Jurado: contra o alvo vinculado, fornece 2 Vantagens no ataque, dobra a Margem de Ameaça e causa +6d12 de dano de Conhecimento. Obsessão Mutiladora: sofre -2 na Defesa e 1 Desvantagem nos ataques contra outros alvos que não a vítima vinculada."
+    "efeito": "Um projétil de arma de fogo gravado com um sigilo espiralado de Conhecimento que consome obsessivamente a mente de quem o carrega. Você pode realizar um ritual de 1 hora para vincular esta munição a um ser específico que você conheça; uma vez vinculado, disparar este projétil contra o alvo designado concede 2 Vantagens no teste de ataque, dobra a Margem de Ameaça da arma utilizada e inflige +6d12 pontos de dano de Conhecimento adicionais. Contudo, enquanto estiver carregando uma Munição Jurada vinculada, sua mente permanece inteiramente fixada na execução da vítima escolhida, impondo -2 na Defesa Passiva e 1 Desvantagem em todos os testes de ataque realizados contra qualquer outro alvo que não seja o ser vinculado."
   },
   {
     "nome": "Pergaminho da Pertinácia",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Utensílio)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Injeção de Conhecimento: gasta ação padrão para olhar os sigilos, recebendo 5 SAN temporários até o fim da cena. Instabilidade Cognitiva: teste de Ocultismo (DT 7 +5 por uso); falha desfaz o pergaminho em poeira, sucesso mantém-no intacto."
+    "efeito": "Um pergaminho amarelado e antigo cujos sigilos dourados reluzem através do tecido vegetal mesmo quando enrolado. Enquanto estiver empunhando este utensílio, você pode gastar uma Ação Padrão para fixar os olhos nas inscrições arcanas e absorver conhecimento bruto, recebendo 5 SAN temporários que duram até o encerramento da cena. Contudo, sempre que ativar o item, você deve realizar um teste de Ocultismo (DT 10 + 3 por uso adicional no mesmo dia) para estabilizar o fluxo de informações: em caso de sucesso, o artefato permanece intacto para usos futuros; caso falhe, sua mente rejeita a sobrecarga cognitiva e o Pergaminho da Pertinácia se desfaz instantaneamente em poeira dourada."
   },
   {
     "nome": "Câmera Obscura",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Utensílio)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Lente de Revelação Ampliada: possui a lente paranormal com DT para resistir aumentada em +10. Erasura Espectral: se o alvo falhar no teste, sofre 6d6 de dano de Frio (restrito a criaturas com Invisibilidade, Incorporeidade ou Camuflagem)."
+    "efeito": "Uma versão ancestral de câmera de aura paranormal (modelo Polaroid Model 95) cuja lente acumulou tantas capturas espirituais ao longo de décadas que se tornou um catalisador letal contra entidades etéreas. Este utensílio conta intrinsecamente com os benefícios da modificação Lente de Revelação Paranormal, mas sua potência aprimorada eleva a Dificuldade do Teste (DT) para as criaturas resistirem ao disparo luminoso em +5; além disso, caso uma criatura que possua qualquer habilidade de Invisibilidade, Incorporeidade ou Camuflagem falhe no teste de resistência contra o flash da câmera, partes de sua estrutura astral são completamente erradicadas pelo conhecimento imposto à matéria, fazendo-a sofrer 6d6 pontos de dano de Frio instantaneamente."
   },
   {
     "nome": "Enxame Fantasmagórico",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Vestimenta)",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Camuflagem Absoluta: portador permanece sob a condição Invisível enquanto vestido. Alimento do Enxame: sofre 1 ponto de Dano Mental (SAN) no início de cada turno (ignora RD e imunidade a dano psíquico)."
+    "efeito": "Um manto leve e quase imperceptível composto por centenas de traças e mariposas de tom esbranquiçado, tecido por um ocultista de séculos passados para ocultar a presença física de seu portador. Enquanto mantiver esta vestimenta equipada, você permanece continuamente sob a condição Invisível; contudo, os insetos paranormais devoram lentamente a consciência do hospedeiro para sustentar o véu cognitivo, fazendo com que você sofra 1 ponto de dano mental no início de cada um dos seus turnos — uma drenagem psíquica que ignora completamente qualquer Resistência a Dano (RD) ou imunidade a dano mental."
   },
   {
     "nome": "Repositório do Fracasso",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Utensílio)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Coleta de Falhas: acumula 1 carga para cada resultado '1' obtido por criaturas paranormais em alcance Médio (limite de 6 cargas). Dreno de Energia Mental: consome 1 carga para recuperar 1d4 SAN. Erosão da Mente: cada carga consumida aplica penalidade cumulativa de -1 em Vontade até o próximo Interlúdio."
+    "efeito": "Uma pequena caixa de madeira trabalhada no formato de um porta-joias antigo, decorada com figuras espectrais entalhadas que expressam agonia e desespero. Sempre que uma criatura paranormal em Alcance Médio (18m) realizar um teste de perícia, ataque ou resistência, o repositório absorve os lapsos de sua mente e acumula 1 carga para cada resultado \"1\" obtido nos dados da rolagem (até o limite máximo de 6 cargas). Uma vez por rodada, enquanto estiver empunhando ou vestindo o artefato, você pode gastar uma Ação Livre para consumir 1 carga armazenada na caixa e recuperar 1d4 SAN; contudo, cada fragmento de fracasso absorvido corrói sua própria estabilidade psíquica, impondo uma penalidade cumulativa de -1 em testes de Vontade por carga consumida até a realização do seu próximo Interlúdio."
   },
   {
     "nome": "Tábula do Saber Custoso",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Utensílio)",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "2 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Compreensão Instantânea: ativada ao realizar um teste para receber os benefícios de ser Treinado na perícia exigida. Custo Psicológico: perde imediatamente pontos de Sanidade (SAN) iguais ao valor do atributo-chave da perícia utilizada."
+    "efeito": "Uma placa rígida marcada com sigilos geométricos de Conhecimento que injeta sabedoria ancestral diretamente na mente do portador ao custo de sua estabilidade psíquica. Enquanto estiver empunhando a tábula, você pode ativá-la no momento em que for realizar qualquer teste de perícia (como uma Ação Livre) para receber instantaneamente os benefícios de ser Treinado naquela perícia exclusivamente para essa rolagem; contudo, a assimilação forçada de conhecimento corrói sua mente e faz você perder imediatamente uma quantidade de Sanidade (SAN) igual ao valor do atributo-chave vinculado à perícia utilizada (por exemplo, 3 SAN para um teste baseado em Agilidade 3, ou 4 SAN para um teste baseado em Intelecto 4)."
   },
   {
     "nome": "Punhal X",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Arma Simples Ágil Corpo a Corpo de Uma Mão / Arremesso)",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "4 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Estatísticas: Simples Ágil 1 mão / Arremesso (9m), Dano: 1d4 Perfuração + 1d6 Conhecimento, Margem x3. Golpe das Sombras: gasta 2 SAN para deixar o alvo Desprevenido contra o ataque e, se acertar, Cego por 1 rodada (1 vez por cena por alvo)."
+    "efeito": "Uma lâmina imponente de cabo sombrio e guarda dourada reluzente, gravada com sigilos geométricos que ofuscam e cegam a percepção de quem cruza seu caminho. Esta arma simples ágil corpo a corpo de uma mão — que também pode ser arremessada em Alcance Curto (9m) — causa 1d4 de dano de Perfuração + 1d6 de dano de Conhecimento e possui multiplicador crítico x3, sendo que, em caso de acerto crítico, ambos os dados de dano (1d4 de Perfuração e 1d6 de Conhecimento) são multiplicados por 3. Ao realizar um ataque com o Punhal X, você pode gastar 2 SAN para invocar um clarão cognitivo: o alvo é considerado sob a condição Desprevenido contra esse ataque específico e, caso o golpe acerte, sua mente é invadida por uma luz sigilar intensa que o deixa sob a condição Cego por 1 rodada — sendo que um mesmo alvo só pode ser afetado pela condição Cego imposta por esta arma uma única vez por cena."
   },
   {
     "nome": "Joias da Mente",
-    "tipo": "Item Amaldiçoado Especial (Conhecimento / Vestimenta)",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Conhecimento",
+    "equivalencia_de_maldicao": "3 Maldições de Conhecimento",
     "espaco": 1,
-    "efeito": "Foco Diplomático: concede +2 em Diplomacia. Proteção Psíquica (RD): concede RD 10 contra Dano Mental (SAN). Requisito: exige o uso simultâneo de ambas as peças (piercing e brinco) como um único item. Penalidade passiva: -3D em Vontade e Intuição contra efeitos e rituais de Conhecimento."
+    "efeito": "Um piercing e um brinco forjados em ouro puro, minuciosamente entalhados com sigilos de Conhecimento em toda a sua extensão. Ambas as peças contam juntas como um único item de vestimenta (espaço 1 para o conjunto completo) e concedem seus benefícios apenas enquanto o portador estiver utilizando o piercing e o brinco simultaneamente: quando vestidos em conjunto, ordenam a clareza de pensamento e a eloquência do usuário, concedendo +2 em testes de Diplomacia e RD 10 contra dano mental (SAN); contudo, a ressonância das 3 Maldições de Conhecimento gravadas no metal impõe 3 Desvantagens em testes de Vontade e Intuição contra efeitos, habilidades e rituais do elemento Conhecimento."
+  },
+  {
+    "nome": "Arcabuz dos Moretti",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Uma arma de fogo ancestral e fissurada do século XV que reluz em tons rosados por entre suas rachaduras, carregando no cabo a insígnia gravada com a letra M. Esta arma simples de fogo de uma mão e Alcance Curto (9m) dispensa o uso de munição convencional, concede +2 em testes de ataque graças à sua acurácia melindrosa e possui multiplicador de crítico x3. Devido à sua inconstância energética, sempre que disparar o Arcabuz dos Moretti, você deve rolar 1d6 para determinar a categoria de dado de dano base do disparo, convertido integralmente para dano de Energia: um resultado 1 causa 2d4, 2 causa 2d6, 3 causa 2d8, 4 causa 2d10, 5 causa 2d12 e 6 causa 2d20 pontos de dano de Energia."
+  },
+  {
+    "nome": "Bateria Reversa",
+    "tipo": "Item Amaldiçoado Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Uma bateria acumuladora envolvida por sigilos instáveis de Energia que pulsam de forma errática. Enquanto estiver empunhando este utensílio, você pode gastar uma Ação Padrão e 2 SAN para absorver a carga de qualquer dispositivo eletrônico em Alcance Curto (9m) (como um celular, computador ou automóvel), descarregando-o instantaneamente e armazenando essa energia na bateria; alternativamente, caso a bateria já esteja carregada, você pode gastar uma Ação Padrão para descarregar seu conteúdo em um dispositivo sem energia em Alcance Curto (9m), reenergizando-o totalmente de forma imediata. Contudo, sempre que ativar qualquer uma das funções da Bateria Reversa, você deve realizar um teste de Ocultismo (DT 10 + 3 por uso adicional no mesmo dia) para conter a instabilidade da corrente: em caso de sucesso, a transferência ocorre com segurança; caso falhe, o acumulador entra em colapso e explode imediatamente, destruindo o item e causando 12d6 pontos de dano de Energia a todos os seres em um raio de 3 metros (Reflexos reduz à metade)."
+  },
+  {
+    "nome": "Peitoral da Segunda Chance",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Um colete ajustável dotado de um núcleo de circuitos expostos, capacitores e fios entrelaçados diretamente sobre o esterno e o coração. Enquanto estiver vestindo este equipamento, sempre que você for reduzido a 0 Pontos de Vida (PV), o colete dispara automaticamente uma desfibrilação caótica que consome 5 SAN para reanimar seu corpo com um surto elétrico vigoroso, restaurando 4d10 PV instantaneamente — caso você não possua ao menos 5 SAN disponíveis no momento do colapso, o mecanismo falha e não se ativa. Contudo, toda vez que a reanimação for acionada, você deve rolar 1d10: em um resultado \"1\", a descarga energética torna-se descontrolada e avassaladora, matando-o instantaneamente e incinerando seu corpo e todos os seus equipamentos em plasma de Energia pura (restando intacto apenas o próprio colete)."
+  },
+  {
+    "nome": "Relógio de Arnaldo",
+    "tipo": "Item Amaldiçoado Especial (Utensílio - Único)",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Um relógio de bolso em ouro marcado por queimaduras antigas que guarda em seu interior a fotografia de um homem de barba e óculos ao lado de uma criança sorridente; por sua natureza singular, apenas 1 agente no grupo pode portar este item por vez. Uma vez por rodada, enquanto estiver carregando o relógio, você pode gastar 1 SAN (como uma Ação Livre) para alterar sutilmente as probabilidades e rolar novamente qualquer dado recém-rolado cujo resultado tenha sido \"1\"; contudo, forçar o fluxo do acaso sobrecarrega a mente do portador, fazendo com que o custo em Sanidade aumente em +1 SAN para cada uso adicional realizado no mesmo dia (1 SAN no primeiro uso, 2 SAN no segundo, 3 SAN no terceiro, e assim por diante)."
+  },
+  {
+    "nome": "Talismã da Sorte",
+    "tipo": "Acessório Amaldiçoado Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Uma moeda antiga, pé de coelho ou adorno banal imbuído de um fluxo probabilístico imprevisível do Outro Lado. Enquanto estiver vestindo este acessório, sempre que você sofrer dano de qualquer fonte, pode gastar uma Reação e 3 SAN para forçar uma intervenção caótica na realidade e rolar 1d4: em um resultado 2 ou 3, você altera o rumo da probabilidade e evita completamente o dano; em um resultado 4, você evita completamente o dano, mas a sobrecarga energética queima o talismã e o reduz a cinzas (destruindo o item); e em um resultado 1, a sorte reverte-se catastroficamente contra você, fazendo com que sofra o dobro do dano original enquanto o talismã se incinera e vira cinzas."
+  },
+  {
+    "nome": "Teclado de Conexão Neural",
+    "tipo": "Utensílio Amaldiçoado Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Um teclado USB revestido por glifos pulsantes de Energia que zumbem em baixa frequência. Enquanto estiver empunhando este utensílio, você pode gastar uma Ação de Movimento para conectá-lo a um terminal eletrônico e estabelecer uma interface cerebral direta, enviando pulsos eletromagnéticos para suas sinapses que permitem operar o sistema sem barreiras de idioma ou travas tecnológicas convencionais, concedem 2 Vantagens (+1d6) em testes de Tecnologia (incluindo ações para hackear) e reduzem pela metade o tempo necessário para localizar arquivos e diretórios; contudo, o estresse neurológico provocado pela conexão direta faz você sofrer 1d6 pontos de dano mental (SAN) no início de cada rodada em que mantiver a interface ativa."
+  },
+  {
+    "nome": "Tela do Pesadelo",
+    "tipo": "Utensílio Amaldiçoado Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Um monitor, tablet ou smartphone cujas bordas são revestidas com sigilos minúsculos do Outro Lado que oscilam sutilmente sob o vidro. Enquanto estiver empunhando este utensílio, você pode gastar uma Ação Padrão e 2 SAN para armar uma armadilha ilusória no visor: o próximo ser que tocar no dispositivo verá uma abominação visual projetar-se da tela diretamente contra sua mente, devendo realizar imediatamente um teste de Vontade (DT do usuário + 5). Em caso de falha, a vítima fica sob a condição Atordoado, sofre 4d6 pontos de dano mental (SAN) e deve repetir o teste de resistência no início de cada um de seus próximos turnos — sofrendo o dano e mantendo a condição a cada falha até que obtenha sucesso no teste, enlouqueça ou a tela seja destruída; uma vez acionada, a Tela do Pesadelo torna-se inerte até que seja armada novamente."
+  },
+  {
+    "nome": "Veículo Energizado",
+    "tipo": "Item Amaldiçoado Especial (Veículo)",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 0,
+    "efeito": "Um veículo cujo motor foi profundamente modificado por rituais de Energia, tornando-se autossuficiente e completamente imune à necessidade de combustíveis convencionais (espaço: Nenhum). No momento iminente de qualquer impacto ou colisão, o condutor pode gastar uma Reação e realizar um teste de Pilotagem (DT 15) para desencadear uma intangibilidade de emergência: em caso de sucesso, o veículo e todos os seus ocupantes desmaterializam-se momentaneamente em uma forma de energia pura, atravessando obstáculos sólidos como paredes, rochas ou outros veículos como se fossem incorpóreos e evitando integralmente qualquer dano provocado pela colisão."
+  },
+  {
+    "nome": "Arreio Neural",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Um aparato vitoriano composto por correias de couro gasto e fivelas metálicas que se fixam firmemente à cabeça do usuário, mantendo a arcada dentária exposta e as pálpebras forçadamente abertas por ganchos rígidos enquanto converte descargas elétricas em sobrecargas de estímulo neurológico. Enquanto estiver vestindo este equipamento, sempre que você sofrer 5 ou mais pontos de dano de Eletricidade ou Energia provenientes de uma única fonte, recupera imediatamente 1 SAN através da conversão bioelétrica da dor; contudo, devido à exaustão sináptica do organismo, a quantidade máxima de Sanidade que pode ser recuperada por este método no mesmo dia é igual ao dobro do seu valor de Vigor."
+  },
+  {
+    "nome": "Centrifugador Existencial",
+    "tipo": "Utensílio Amaldiçoado Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Dois anéis concêntricos de cobre forjado do século XVII que giram em sentidos opostos, criando uma fenda probabilística na realidade ao redor do portador. Enquanto estiver empunhando este utensílio, você pode gastar uma Ação Padrão e 3 SAN para dividir temporariamente a sua existência em duas linhas temporais simultâneas, recebendo 1 turno adicional na última contagem de Iniciativa da rodada atual e existindo brevemente em dois locais ao mesmo tempo — sendo que a sua instância duplicada não conta como uma pessoa adicional para efeitos de rituais, habilidades ou posicionamento de aliados. Ao final da rodada, ambas as instâncias são consideradas a sua versão verdadeira e você deve sortear (1d2) qual das duas projeções se dissipa, mantendo sobre o seu personagem todas as condições, danos ou efeitos de jogo aplicados a qualquer uma das duas versões. Além disso, sempre que ativar o artefato, você deve realizar um teste de Ocultismo (DT 10 + 3 por uso adicional no mesmo dia) para estabilizar a convergência quântica: em caso de sucesso, a bifurcação se encerra sem sequelas para a sua estrutura vital; caso falhe, o colapso fragmenta a sua essência e reduz pela metade todos os seus atributos (arredondado para baixo), recuperando 1 ponto em cada atributo afetado ao término de cada cena de Interlúdio."
+  },
+  {
+    "nome": "Espelho Refletor",
+    "tipo": "Utensílio Amaldiçoado Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Uma placa metálica de geometria irregular polida ritualisticamente, extraída da carcaça de entidades cibernéticas do Outro Lado. Enquanto estiver empunhando este utensílio, você pode gastar uma Ação de Movimento para angular sua superfície espelhada e observar pontos, cantos ou alvos situados fora do seu campo de visão direto em Alcance Médio (18m), recebendo 1 Vantagem em testes de Percepção e tornando-se capaz de visualizar normalmente alvos ou objetos sob cobertura total. Além disso, sempre que você sofrer dano do elemento Energia (e estiver empunhando o espelho), pode declarar como uma Reação que sacrifica o artefato: a placa metálica se reduz instantaneamente a cinzas, você evita completamente todo o dano que receberia e reflete a mesma quantidade de dano de volta à fonte originária do ataque."
+  },
+  {
+    "nome": "Fuzil Alheio",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 2,
+    "efeito": "Um fuzil de precisão com estrutura exótica e desconhecida, recuperado de entidades extraterrenas associadas ao Estrangeiro, dotado de mira telescópica e apontador laser integrados que sintetizam projéteis de plasma puro sem necessidade de carregadores convencionais. Esta arma de fogo tática de duas mãos e Alcance Longo (30m) dispensa o uso de munição balística comum, causa 2d10 pontos de dano de Energia, possui margem de ameaça 19 e multiplicador crítico x3 — sendo que, em caso de acerto crítico, os próprios dados de dano de Energia (2d10, totalizando 6d10) são multiplicados por 3."
+  },
+  {
+    "nome": "Manoplas do Colosso",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "4 Maldições de Energia",
+    "espaco": 3,
+    "efeito": "Um par de manoplas massivas forjadas em ligas metálicas reluzentes, percorridas por faíscas e arcos elétricos que crepitam violentamente a cada movimento. Cada manopla funciona como uma arma tática corpo a corpo de uma mão que causa 1d8 de dano de Impacto + 1d10 de dano de Energia, possuindo multiplicador de crítico x3 — sendo que, em caso de acerto crítico, ambos os dados de dano (1d8 de Impacto e 1d10 de Energia) são multiplicados por 3. O equipamento exige sintonia dupla e concede seus benefícios apenas quando ambas as manoplas estiverem equipadas em par, contando simultaneamente como armas/objetos e como Ataques Desarmados — de modo que todas as habilidades, manobras ou efeitos aplicáveis a ataques desarmados ou a armas convencionais funcionam integralmente com as Manoplas do Colosso."
+  },
+  {
+    "nome": "Elmo do Colosso",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "3 Maldições de Energia",
+    "espaco": 3,
+    "efeito": "Um elmo pesado de escafandro forjado em metal denso, impregnado por uma carga eletrostática constante que estala ao redor de sua cúpula de vidro reforçado. Enquanto estiver vestindo este equipamento, o campo elétrico contínuo dissipa impactos físicos e energéticos contra o portador, concedendo RD 10 contra dano geral; além disso, caso seja utilizado em conjunto com qualquer fragmento ou vestígio de equipamento de escafandro ou traje aquático adaptado, o elmo integra-se a eles e passa a funcionar como um Traje de Mergulho completo, garantindo pressurização estável e suprimento contínuo de respiração em ambientes subaquáticos profundos ou no vácuo."
+  },
+  {
+    "nome": "Skate Caótico",
+    "tipo": "Item Amaldiçoado Especial (Utensílio, Arma Improvisada ou Proteção Pesada)",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "Não especificada",
+    "espaco": 2,
+    "efeito": "Um skate de visual urbano marcado por sigilos cintilantes e raios verdes em sua parte inferior, imbuído por um fluxo caótico de Energia que reage aos impulsos do portador. Você pode alternar entre os três modos de operação do artefato gastando uma Ação de Movimento: utilizado como meio de transporte, permite que um portador Treinado em Acrobacia, Atletismo ou Pilotagem o equipe nos pés para receber +3m de deslocamento; empunhado como arma improvisada, funciona como uma arma corpo a corpo de duas mãos que causa 1d12 pontos de dano de Impacto com multiplicador crítico x2; e posicionado como proteção, atua como um escudo reativo animado por uma consciência caótica que concede +2 na Defesa sem exigir proficiência em Proteções Pesadas — sendo que, para fins de aplicação de modificações e maldições adicionais, o Skate Caótico é considerado estritamente uma Proteção Pesada."
+  },
+  {
+    "nome": "Tênis Lépidos",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "3 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Um par de tênis em estilo urbano com marcas superficiais de queimadura elétrica e cabos emissores de luz neon serpenteando ao redor do solado. Enquanto estiver vestindo este equipamento, o impulso eletrocinético constante concede +2 Vantagens em testes de Atletismo e +3m de deslocamento terrestre, mas a ressonância das 3 Maldições de Energia impõe 3 Desvantagens em testes de Reflexos e Agilidade contra efeitos, habilidades e rituais do elemento Energia. Além disso, no início ou durante o seu turno, você pode gastar 2 SAN (como uma Ação Livre) para sobrecarregar o fluxo cinético dos cabos até o final do turno atual: enquanto o efeito durar, você ignora penalidades provocadas por Terreno Difícil, recebe deslocamento de escalada igual ao seu deslocamento terrestre atual e torna-se completamente imune a dano por queda de até 9m."
+  },
+  {
+    "nome": "Granada Ctrl+C Ctrl+V",
+    "tipo": "Explosivo Amaldiçoado Especial",
+    "elemento": "Energia",
+    "equivalencia_de_maldicao": "2 Maldições de Energia",
+    "espaco": 1,
+    "efeito": "Uma granada de fragmentação de invólucro translúcido, envolvida por fios de cobre e emissores eletrostáticos que oscilam entre a matéria sólida e a energia pura. Enquanto estiver empunhando este artefato, você pode gastar uma Ação Padrão para arremessá-lo em um ponto visível em Alcance Médio (18m), detonando uma explosão de 6m de raio que causa 8d6 pontos de dano de Energia a todos os seres dentro da área (Reflexos contra a DT do usuário reduz o dano à metade). Imediatamente após a detonação inicial, role 1d4 para testar a instabilidade quântica do invólucro: em um resultado par, a sobrecarga duplica o artefato no espaço-tempo, gerando uma segunda granada idêntica que explode instantaneamente em outro ponto à sua escolha dentro da área de efeito original — processo que pode se repetir sucessivamente a cada novo resultado par até o limite máximo de 4 explosões consecutivas na mesma ação, encerrando-se definitivamente assim que um resultado ímpar for obtido."
+  },
+  {
+    "nome": "Jaqueta de Veríssimo",
+    "tipo": "Vestimenta Amaldiçoada Especial",
+    "elemento": "Medo",
+    "equivalencia_de_maldicao": "4 Maldições de Medo",
+    "espaco": 1,
+    "efeito": "Uma jaqueta em estilo aviador confeccionada em couro marrom denso com gola forrada de pele branca, passada de mão em mão entre os veteranos e líderes da Ordem ao longo de gerações e impregnada com a memória de batalhas históricas e sacrifícios altruístas — sendo que apenas 1 agente no grupo pode portar este item por vez. Por ser vinculada ao elemento Medo, a peça não possui elemento oposto e não impõe penalidades passivas em testes de resistência; enquanto estiver vestindo-a, a aura protetora da Realidade concede RD 15 contra dano paranormal (incluindo Sangue, Morte, Conhecimento, Energia e Medo) e permite que, sempre que um aliado adjacente a você for sofrer dano de qualquer fonte ou tipo, você gaste uma Reação e 2 SAN para interceptar o impacto e tornar-se o alvo integral desse dano em seu lugar."
+  },
+  {
+    "nome": "Dedo Decepado",
+    "tipo": "Utensílio Amaldiçoado Especial",
+    "elemento": "Varia (definido pelo Poder Paranormal contido no item)",
+    "equivalencia_de_maldicao": "2 Maldições (do elemento correspondente ao Poder Paranormal)",
+    "espaco": 0.5,
+    "efeito": "O apêndice mumificado e ressequido de um antigo agente com histórico severo de exposição ao Outro Lado. O artefato exige sintonia prolongada e precisa ser transportado ou vestido continuamente por 1 semana ininterrupta antes que suas faculdades paranormais comecem a surtir efeito; uma vez sintonizado, garante ao portador o acesso a 1 Poder Paranormal específico que pertenceu ao antigo dono do dedo (obedecendo a seus pré-requisitos normais, caso aplicável). Contudo, a presença macabra da relíquia cobra um preço contínuo: sempre que você utilizar as ações Dormir ou Relaxar durante uma cena de Interlúdio, deve rolar 1d4 e, em um resultado \"1\", as memórias fragmentadas e os pesadelos do cadáver invadem sua mente, impedindo que você recupere qualquer PV ou SAN durante esse descanso; além disso, exibir abertamente o dedo mumificado causa ojeriza imediata, impondo 1 Desvantagem e -2 em testes de Diplomacia, além de desencadear reações hostis ou desconfiadas de PNJs, a critério do Mestre."
+  },
+  {
+    "nome": "Selos Paranormais",
+    "tipo": "Utensílio Amaldiçoado Especial",
+    "elemento": "Varia (definido pelo ritual armazenado no selo)",
+    "equivalencia_de_maldicao": "Varia por círculo (1 Maldição para 1º Círculo; 2 Maldições para 2º Círculo; 3 Maldições para 3º Círculo; 4 Maldições para 4º Círculo, todas do elemento correspondente ao ritual contido no selo)",
+    "espaco": 0.5,
+    "efeito": "Inscrições arcanas gravadas em um suporte físico pequeno como um pergaminho, moeda antiga, gema ou fragmento ósseo que armazenam um ritual específico pronto para ser liberado, dispensando integralmente o uso de Componentes Ritualísticos. Para acionar o selo, você deve empunhá-lo e recitar os sigilos em voz alta gastando uma Ação Padrão ou o tempo de conjuração exigido pelo ritual (o que for maior): caso você já conheça o ritual inscrito, a conjuração é automática e permite aplicar suas próprias habilidades de classe ao efeito, além de habilitar suas versões Discente ou Verdadeira mediante o pagamento apenas do custo adicional de Sanidade necessário; caso contrário, você deve obter sucesso em um teste de Ocultismo (DT 10 + custo em SAN do ritual) para ativá-lo. Em ambos os casos, assim que o ritual é conjurado, o selo se reduz imediatamente a cinzas e você sofre normalmente as regras padrão de Custo do Paranormal e Invocando o Medo aplicáveis à execução daquele ritual."
+  },
+  {
+    "nome": "A Primeira Adaga",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Medo",
+    "equivalencia_de_maldicao": "4 Maldições de Medo",
+    "espaco": 1,
+    "efeito": "Uma lâmina de pedra lascada e polida com cabo de madeira crua e amarras primitivas, tratando-se da primeiríssima adaga utilizada pela humanidade para realizar um sacrifício ritualístico ao Outro Lado — um artefato aparentemente tosco, mas cujo horror primordial é reconhecido de imediato por qualquer ocultista. Por ser vinculada ao elemento Medo, a arma não possui elemento oposto e não impõe penalidades passivas em testes de resistência; ela funciona como uma arma simples ágil corpo a corpo de uma mão que também pode ser arremessada em Alcance Curto (9m), causando 1d4 pontos de dano de Perfuração + 1d6 pontos de dano de Medo, com multiplicador crítico x2. Quando empregada como componente ritualístico na conjuração de qualquer ritual, a lâmina atua como um catalisador primordial que fixa o tempo de conjuração em 1 rodada (mesmo sob regras de Conjuração Complexa ou Combate Narrativo) e aplica simultaneamente os efeitos dos quatro catalisadores ritualísticos — Ampliador (aumenta a área de efeito), Perturbador (aumenta a DT para resistir), Potencializador (maximiza ou adiciona dados de efeito/dano) e Prolongador (dobra a duração) —, mas exige um tributo de sangue devastador no momento da conjuração: o conjurador perde instantaneamente metade de seus Pontos de Vida (PV) totais (perda considerada dano sofrido para fins de cálculo de Dano Massivo), a menos que canalize o sacrifício executando ou esfaqueando uma vítima indefesa adjacente durante a conjuração para que ela pague esse custo vital em seu lugar."
+  },
+  {
+    "nome": "A Antena",
+    "tipo": "Arma Amaldiçoada Especial",
+    "elemento": "Medo",
+    "equivalencia_de_maldicao": "4 Maldições de Medo",
+    "espaco": 2,
+    "efeito": "Uma antena parabólica metálica rusticamente adaptada e encaixada na extremidade de um bastão de ferro pesado que, apesar da estética improvisada e bizarra, irradia uma frequência constante de pavor primal vinda do Outro Lado. Por ser vinculada ao elemento Medo, a arma não possui elemento oposto e não impõe penalidades passivas em testes de resistência; ela funciona como uma arma simples corpo a corpo de duas mãos (tratada como arma improvisada, impondo 1 Desvantagem nos testes de ataque devido à sua estrutura desbalanceada) que causa 1d6 pontos de dano de Impacto, com multiplicador crítico x2. Enquanto estiver empunhada por um conjurador, a estrutura metálica sintoniza as vibrações do Medo e aumenta em +3 a DT para resistir a todos os seus rituais, além de atuar como um acumulador paranormal no qual você pode conjurar um ritual diretamente pagando seus custos normais na conjuração, mas retendo o efeito no interior do dispositivo sem dispará-lo para liberá-lo instantaneamente em qualquer momento posterior com o gasto apenas de uma Ação Padrão (sem custo adicional de ações ou SAN), sendo que A Antena consegue manter no máximo 1 único ritual armazenado por vez."
   }
 ]

@@ -1,194 +1,200 @@
 [
   {
-    "nome": "Emulsificante Químico",
-    "aplicacao": "Medicamentos (incluindo Cicatrizante e aplicadores similares)",
-    "efeito": "Substância estabilizadora que permite a fusão de diferentes compostos ativos em uma única fórmula sem perder a eficácia.",
-    "mecanica_detalhada": "Permite escolher o efeito de outro medicamento de Categoria original menor ou igual à do medicamento base. Ao ministrar a dose, o efeito secundário ativa-se simultaneamente com o principal."
-  },
-  {
-    "nome": "Potencializador Químico",
-    "aplicacao": "Medicamentos (incluindo Cicatrizante e aplicadores similares)",
-    "efeito": "Agente reativo que amplifica a biodisponibilidade e o impacto biológico da fórmula primária.",
-    "mecanica_detalhada": "Conforme o tipo de medicamento, oferece um bônus: se concede Vantagens/Bônus, adiciona +1 Vantagem (+1d6); se concede PV temporários, aumenta em +1d8 PV temporários; se recupera PV, a cura aumenta em +1d8 PV; se possui limitação por cena, passa a poder beneficiar o mesmo personagem até duas vezes por cena."
-  },
-  {
-    "nome": "Antibombas",
-    "aplicacao": "Apenas Proteções Pesadas",
-    "efeito": "A armadura é quimicamente tratada para resistir ao calor e revestida com preenchimentos densos para amortecer estilhaços e ondas de choque, acompanhada por um capacete com viseira e abafadores de ruído.",
-    "mecanica_detalhada": "Concede +2 em testes de resistência contra efeitos e explosões em área."
-  },
-  {
-    "nome": "Blindada",
-    "aplicacao": "Apenas Proteções Pesadas",
-    "efeito": "A estrutura é reforçada internamente com placas rígidas de cerâmica e aço de alta densidade.",
-    "mecanica_detalhada": "A Resistência a Dano (RD) física aumenta para 5 e o item passa a ocupar +1 Espaço."
-  },
-  {
-    "nome": "Discreta",
-    "aplicacao": "Apenas Proteções Leves",
-    "efeito": "Fabricada com malha densa e perfil ultrafino para ocultação sob roupas comuns.",
-    "mecanica_detalhada": "Reduz o Espaço ocupado em 1 (mínimo 1) e concede +2 em testes de Crime para mantê-la oculta, permitindo realizar este teste mesmo sem ser treinado na perícia."
-  },
-  {
-    "nome": "Reforçada",
-    "aplicacao": "Proteções Leves e Pesadas",
-    "efeito": "Camadas estruturais extras e costuras industriais aumentam a proteção oferecida.",
-    "mecanica_detalhada": "Aumenta a Defesa fornecida em +1 e o Espaço ocupado em +1. Nota: Não pode possuir as modificações Reforçada e Discreta simultaneamente."
-  },
-  {
-    "nome": "Adesiva",
-    "aplicacao": "Granadas",
-    "efeito": "A granada é revestida com uma resina tática de altíssima fixação que se adere à primeira superfície ou alvo que atingir.",
-    "mecanica_detalhada": "Para prender num ser, exige teste de ataque à distância (Pontaria) contra a Defesa. Se acertar, o alvo falha automaticamente em qualquer teste de resistência (Reflexos ou Fortitude) contra os efeitos. Se errar, gruda no chão do espaço ocupado. Efeitos contínuos movem-se junto com o alvo até que ele gaste uma ação padrão para desprendê-la."
-  },
-  {
-    "nome": "Dupla",
-    "aplicacao": "Granadas",
-    "efeito": "A granada é modificada com uma câmara dupla de carga para liberar dois efeitos simultâneos ao detonar.",
-    "mecanica_detalhada": "Permite combinar o efeito principal com o de outra granada de categoria original menor ou igual. Ambos os efeitos ativam-se juntos na mesma área e os alvos realizam os testes de resistência para cada efeito separadamente."
-  },
-  {
-    "nome": "Programada",
-    "aplicacao": "Granadas",
-    "efeito": "Equipada com um detonador digital de precisão ou temporizador tático ajustável.",
-    "mecanica_detalhada": "Permite programar exatamente em quantos turnos ou rodadas a granada deverá ser ativada, desde a detonação imediata até um atraso prolongado."
-  },
-  {
     "nome": "Alongada",
-    "tipo_arma": "Armas de Fogo e de Disparo",
-    "efeito": "O cano estendido e calibrado melhora a estabilidade e a trajetória do projétil.",
-    "mecanica_detalhada": "Concede um bônus de +2 nos testes de ataque."
+    "descricao": "O cano estendido e calibrado melhora a estabilidade e a trajetória do projétil.",
+    "aplicacao": "Armas de Fogo",
+    "efeito": "A arma fornece um bônus de +2 nos testes de ataque."
   },
   {
     "nome": "Calibre Grosso",
-    "tipo_arma": "Armas de Fogo",
-    "efeito": "A arma é alterada para disparar munição de maior potência e calibre.",
-    "mecanica_detalhada": "Aumenta o dano da arma em +1 dado do mesmo tipo (ex.: 2d6 passa a 3d6). Exige o uso exclusivo de pacotes de Munição de Calibre Grosso."
+    "descricao": "A arma de fogo é alterada para disparar munição de maior potência e calibre.",
+    "aplicacao": "Armas de Fogo",
+    "efeito": "A arma tem seu dano aumentado em +1 dado do mesmo tipo."
   },
   {
     "nome": "Certeira",
-    "tipo_arma": "Armas Corpo a Corpo e de Arremesso",
-    "efeito": "O peso balanceado e a ergonomia aprimorada facilitam o manuseio e a precisão dos golpes.",
-    "mecanica_detalhada": "Concede um bônus de +2 nos testes de ataque."
+    "descricao": "O peso balanceado e a ergonomia aprimorada facilitam o manuseio e a precisão dos golpes.",
+    "aplicacao": "Armas Corpo a Corpo e de Arremesso",
+    "efeito": "A arma fornece um bônus de +2 nos testes de ataque."
   },
   {
     "nome": "Compensador",
-    "tipo_arma": "Armas de Fogo Automáticas (Fuzil de Assalto, Submetralhadora e Metralhadora)",
-    "efeito": "Sistema interno de amortecimento e saídas de gás que reduz o coice e a elevação do cano.",
-    "mecanica_detalhada": "Anula a penalidade de -1D nos testes de ataque ao utilizar o Modo Rajada."
+    "descricao": "Um sistema interno de amortecimento e saídas de gás reduz drasticamente o coice e a elevação do cano durante os disparos.",
+    "aplicacao": "Armas de Fogo Automáticas",
+    "efeito": "A arma anula a penalidade de desvantagem nos testes de ataque ao utilizar o modo rajada."
   },
   {
     "nome": "Cruel",
-    "tipo_arma": "Armas Corpo a Corpo e de Arremesso",
-    "efeito": "Lâminas afiadas ao extremo ou materiais de altíssima densidade para maximizar o estrago.",
-    "mecanica_detalhada": "Concede um bônus de +2 nas rolagens de dano."
+    "descricao": "Com lâminas afiadas ao extremo, serrilhados táticos ou materiais de altíssima densidade, a arma maximiza o estrago a cada impacto.",
+    "aplicacao": "Armas Corpo a Corpo e de Arremesso",
+    "efeito": "Fornece um bônus de +2 nas rolagens de dano."
   },
   {
     "nome": "Discreta",
-    "tipo_arma": "Qualquer Arma (Corpo a Corpo, Disparo ou Fogo)",
-    "efeito": "Mecanismos retráteis ou partes desmontáveis para passar despercebida e ocupar menos espaço.",
-    "mecanica_detalhada": "Concede +2 nos testes de Crime para ocultá-la (permite o teste mesmo sem ser treinado). Reduz em 1 o Espaço ocupado no inventário (mínimo de 0 Espaços)."
-  },
-  {
-    "nome": "Dum Dum",
-    "tipo_arma": "Armas de Fogo que utilizem Balas Curtas ou Balas Longas",
-    "efeito": "Projétil de ponta cega/oca projetado para se expandir ao atingir o alvo e causar estragos internos.",
-    "mecanica_detalhada": "Aumenta o multiplicador de crítico da arma em +1 (ex.: de x3 passa para x4)."
-  },
-  {
-    "nome": "Explosiva",
-    "tipo_arma": "Armas de Fogo que utilizem Balas Curtas ou Balas Longas",
-    "efeito": "Projéteis contendo pequenas cápsulas com substâncias reativas que detonam no impacto.",
-    "mecanica_detalhada": "Concede um bônus de +2d6 de dano adicional (do mesmo tipo de dano da arma, Fogo ou Impacto)."
+    "descricao": "A arma conta com mecanismos retráteis, materiais dobráveis ou partes facilmente desmontáveis para ocupar menos espaço e passar despercebida.",
+    "aplicacao": "Armas",
+    "efeito": "Concede +2 nos testes de Crime para ocultá-la no corpo ou em pertences (e permite que você realize esse teste mesmo sem ser treinado na perícia). Reduz em 1 o número de Espaços ocupados pela arma no inventário (mínimo de 0,5 Espaços)."
   },
   {
     "nome": "Ferrolho Automático",
-    "tipo_arma": "Armas de Fogo não automáticas (Pistolas, Revólveres ou Fuzis de Precisão)",
-    "efeito": "Mecanismo de disparo e câmara de ação modificados para permitir disparo contínuo.",
-    "mecanica_detalhada": "Transforma a arma em automática, permitindo o uso do Modo Rajada (-1 desvantagem no teste de ataque para causar +1 dado de dano do mesmo tipo)."
+    "descricao": "O mecanismo de disparo e a câmara de ação da arma são modificados para permitir rajadas contínuas.",
+    "aplicacao": "Armas de Fogo não automáticas",
+    "efeito": "A arma se torna uma arma automática, passando a permitir o uso do Modo Rajada (1 desvantagem no teste de ataque para causar +1 dado de dano do mesmo tipo no acerto)."
   },
   {
     "nome": "Mira Laser",
-    "tipo_arma": "Armas de Fogo e de Disparo",
-    "efeito": "Feixe laser que projeta um ponto de visada sobre o alvo.",
-    "mecanica_detalhada": "Concede +4 nos testes de ataque contra alvos em alcance Curto (até 9m). Em distâncias maiores não concede bônus."
+    "descricao": "Um feixe laser projeta um ponto de visada sobre o alvo, acelerando o enquadramento do disparo em combates aproximados.",
+    "aplicacao": "Armas de Fogo e de Disparo",
+    "efeito": "A arma fornece +4 nos testes de ataque, mas este bônus se aplica apenas contra alvos em alcance Curto (até 9m). Em distâncias maiores, o ponto de luz perde visibilidade e a modificação não concede nenhum bônus."
   },
   {
     "nome": "Mira Telescópica",
-    "tipo_arma": "Armas de Fogo e de Disparo",
-    "efeito": "Luneta de alta precisão com retículo graduado.",
-    "mecanica_detalhada": "Aumenta o alcance da arma em uma categoria (Curto->Médio, Médio->Longo, Longo->Extremo). Permite utilizar Ataque Furtivo em qualquer alcance com linha de visão desimpedida."
+    "descricao": "A arma é equipada com uma luneta de alta precisão contendo retículo graduado e marcações de distância.",
+    "aplicacao": "Armas de Fogo e de Disparo",
+    "efeito": "Aumenta o alcance da arma em uma categoria (Apenas de Curto passa para Médio, Médio para Longo). Permite utilizar a habilidade Ataque Furtivo ou Flanquear em qualquer alcance, desde que você tenha linha de visão desimpedida para o alvo."
   },
   {
     "nome": "Perigosa",
-    "tipo_arma": "Armas Corpo a Corpo e de Arremesso",
-    "efeito": "Afiação no limite molecular ou estrutura recalibrada com materiais maciços para atravessar proteções.",
-    "mecanica_detalhada": "Ignora 2 pontos de Redução de Dano (RD) do mesmo tipo de dano da arma (Corte, Perfuração ou Impacto)."
+    "descricao": "A lâmina recebe uma afiação no limite molecular ou a estrutura do impacto é recalibrada com materiais maciços de alta densidade, permitindo que a arma atravesse proteções rígidas com facilidade.",
+    "aplicacao": "Armas Corpo a Corpo e de Arremesso",
+    "efeito": "A arma passa a ignorar 4 pontos de Redução de Dano (RD) do mesmo tipo de dano da arma (Corte, Perfuração ou Impacto)."
   },
   {
     "nome": "Silenciador",
-    "tipo_arma": "Armas de Fogo",
-    "efeito": "Supressor acoplado ao cano que abafa o ruído e oculta o clarão do disparo.",
-    "mecanica_detalhada": "Concede +1D6 em Furtividade ao tentar se esconder ou permanecer oculto no mesmo turno em que realizou o ataque."
+    "descricao": "Um supressor acoplado ao cano abafa o ruído do disparo e oculta o clarão do fogacho.",
+    "aplicacao": "Armas de Fogo",
+    "efeito": "Ao disparar esta arma, você ganha Vantagem em Furtividade ao tentar se esconder ou permanecer oculto no mesmo turno em que realizou o ataque."
   },
   {
     "nome": "Tática",
-    "tipo_arma": "Qualquer Arma (Corpo a Corpo, Disparo ou Fogo)",
-    "efeito": "Cabo texturizado, bandoleira de saque rápido e design ergonômico.",
-    "mecanica_detalhada": "Permite sacar ou guardar a arma como uma ação livre (em vez de uma ação de movimento)."
+    "descricao": "Com cabo texturizado de alta aderência, bandoleira de saque rápido e design ergonômico, a arma é projetada para pronto emprego em situações de crise.",
+    "aplicacao": "Armas",
+    "efeito": "Você pode sacar ou guardar a arma como uma ação livre."
   },
   {
     "nome": "Visão de Calor",
-    "tipo_arma": "Armas de Fogo e de Disparo",
-    "efeito": "Sistema óptico que sobrepõe imagens em infravermelho para destacar assinaturas térmicas.",
-    "mecanica_detalhada": "Ignora completamente qualquer tipo de Camuflagem do alvo (escuridão, fumaça, neblina ou folhagem), desde que o alvo emita assinatura de calor."
+    "descricao": "A mira conta com um sistema eletrônico óptico que sobrepõe imagens em infravermelho do espectro visível, destacando assinaturas térmicas contra o ambiente.",
+    "aplicacao": "Armas de Fogo e de Disparo",
+    "efeito": "Ao disparar com a arma, você ignora completamente qualquer tipo de camuflagem do alvo, desde que o alvo emita uma assinatura de calor detectável."
   },
   {
     "nome": "Carregador Rápido",
-    "tipo_arma": "Armas de Fogo, Bestas e Balestras",
-    "efeito": "Sistema de encaixe aprimorado, presilhas táticas ou carretel/pente de alimentação rápida.",
-    "mecanica_detalhada": "Armas de fogo: Recarrega como ação livre (1x por rodada). Bestas e Balestras: Magazine integrado para 5 virotes, permitindo recarregar como ação livre com uma mão (após 5 tiros exige ação de movimento por virote)."
+    "descricao": "Um sistema de encaixe aprimorado, presilhas táticas ou um carretel/pente de alimentação rápida reduz drasticamente o tempo necessário para colocar novas munições no mecanismo da arma.",
+    "aplicacao": "Armas de Fogo e de Disparo",
+    "efeito": "Permite recarregar armas de fogo como uma ação livre. A arma de disparo acomoda um magazine integrado com capacidade para até 5 munições. Permite realizar até 5 recargas como ação livre exigindo apenas uma mão livre. Após esgotar esses 5 disparos, o carregador precisa ser alimentado manualmente (exigindo uma ação de movimento por virote inserido)."
   },
   {
     "nome": "Encaixe",
-    "tipo_arma": "Armas Corpo a Corpo (Apenas Armas Leves ou de Uma Mão, Simples ou Táticas)",
-    "efeito": "Cabo alterado com travas rápidas e trilhos mecânicos para conexão com outra arma compatível.",
-    "mecanica_detalhada": "Unir ou separar as armas exige uma ação de movimento. Quando encaixadas, contam como uma única arma acoplável de duas mãos."
+    "descricao": "O cabo ou empunhadura da arma é alterado com travas rápidas e trilhos mecânicos, permitindo que ela se conecte firmemente a outra arma que possua a mesma modificação.",
+    "aplicacao": "Armas Corpo a Corpo",
+    "efeito": "Unir ou separar duas armas com a modificação Encaixe requer uma ação de movimento. Quando encaixadas, as duas armas contam como uma única arma de duas mãos, permitindo ao usuário alternar a mão principal de ataque ou combinar os tipos de dano do par unificado dependendo da forma do encaixe (como duas adagas/espadas curtas transformadas em um bastão duplo/lâmina dupla). Como o item é formado por duas armas distintas, no momento de cada rolagem de ataque você declara qual das extremidades está liderando o golpe. O ataque utiliza os atributos, modificações e maldições/encantamentos pertencentes à metade selecionada naquele ataque específico."
   },
   {
-    "nome": "Acoplável (Propriedade)",
-    "tipo_arma": "Fusão de Duas Armas de Uma Mão com a modificação Encaixe",
-    "efeito": "Lâmina/arma unificada formada pela fusão de duas armas independentes.",
-    "mecanica_detalhada": "Gasta ação de movimento para unir/separar. A arma unificada é sempre considerada tática de duas mãos. Dano aumenta em +1 dado do mesmo tipo, multiplicador de crítico aumenta em +1, e o Espaço ocupado no inventário dobra. Pode ser usada com Combater com Duas Armas como se fosse uma mão e leve simultaneamente. Cada ataque escolhe qual metade/extremidade lidera o golpe para aplicar seus atributos/encantamentos."
+    "nome": "Acoplável",
+    "descricao": "Uma arma acoplável é a fusão de duas armas de uma mão unidas através do mecanismo de Encaixe.",
+    "aplicacao": "Armas com Encaixe",
+    "efeito": "Como o item é formado por duas armas distintas, no momento de cada rolagem de ataque você declara qual das extremidades está liderando o golpe. O ataque utiliza os atributos, modificações e maldições/encantamentos pertencentes à metade selecionada naquele ataque específico. Quando separadas, funcionam normalmente como duas armas independentes; quando unidas, passam a contar como um único item de duas mãos. Gastar uma ação de movimento permite acoplar (unir as duas em uma arma de duas mãos) ou desacoplar (voltar a ter duas armas independentes). Enquanto unidas, a arma resultante é sempre considerada uma arma tática de duas mãos, independentemente de suas formas originais serem simples ou táticas. Ao unir as armas, a estrutura resultante recebe as seguintes alterações mecânicas: Mão: Passa a ser de Duas Mãos. Dano Aumentado: O dano base aumenta em +1 dado do mesmo tipo da arma escolhida (ex.: uma arma de 1d8 passa a causar 2d8). Crítico Aprimorado: O multiplicador de crítico aumenta em +1 (ex.: de x2 para x3). Espaço: O número de Espaços ocupados no inventário dobra. Manejo Duplo: Pode ser usada com a habilidade Combater com Duas Armas (e similares) para realizar ataques adicionais, sendo tratada para esse propósito como se fosse simultaneamente uma arma de uma mão e uma arma leve."
+  },
+  {
+    "nome": "Dum Dum",
+    "descricao": "Os projéteis possuem pontas ocas ou perfurações planejadas para se expandirem ao atingir o alvo, causando estragos internos devastadores.",
+    "aplicacao": "Balas Curtas ou Balas Longas",
+    "efeito": "A arma tem seu multiplicador de crítico aumentado em +1 (ex.: um crítico x3 passa a ser x4)."
+  },
+  {
+    "nome": "Munição de Calibre Grosso",
+    "descricao": "Os projéteis são adaptados para serem usados em armas com a modificação Calibre Grosso.",
+    "aplicacao": "Balas Curtas ou Balas Longas",
+    "efeito": "A arma tem seu dano aumentado em +1 dado do mesmo tipo."
+  },
+  {
+    "nome": "Explosiva",
+    "descricao": "Os projéteis contêm pequenas cápsulas incrustadas com substâncias altamente reativas que se detonam no momento do impacto.",
+    "aplicacao": "Balas Curtas ou Balas Longas",
+    "efeito": "A arma recebe um bônus de +2d6 de dano adicional (do mesmo tipo de dano da arma ou de Fogo/Impacto)."
+  },
+  {
+    "nome": "Antibombas",
+    "descricao": "A armadura é quimicamente tratada para resistir ao calor e revestida com preenchimentos densos para amortecer estilhaços e ondas de choque, acompanhada por um capacete com viseira e abafadores de ruído.",
+    "aplicacao": "Proteções Pesadas e Escudos",
+    "efeito": "Concede +2 em testes de resistência contra efeitos e explosões em área."
+  },
+  {
+    "nome": "Blindada",
+    "descricao": "A estrutura é reforçada internamente com placas rígidas de cerâmica e aço de alta densidade.",
+    "aplicacao": "Proteções Pesadas e Escudos",
+    "efeito": "A Resistência a Dano (RD) física aumenta para 7 e o item passa a ocupar +1 Espaço."
+  },
+  {
+    "nome": "Discreta",
+    "descricao": "Fabricada com malha densa e perfil ultrafino para ocultação sob roupas comuns.",
+    "aplicacao": "Proteções Leves",
+    "efeito": "Reduz o Espaço ocupado em 1 (mínimo 1) e concede +2 em testes de Crime para mantê-la oculta, permitindo realizar este teste mesmo sem ser treinado na perícia."
+  },
+  {
+    "nome": "Reforçada",
+    "descricao": "Camadas estruturais extras e costuras industriais aumentam a proteção oferecida.",
+    "aplicacao": "Proteções",
+    "efeito": "Aumenta a Defesa fornecida em +2 e o Espaço ocupado em +1. Uma proteção não pode possuir as modificações Reforçada e Discreta simultaneamente."
   },
   {
     "nome": "Aprimorado",
-    "aplicacao": "Kits de Perícia, Utensílios e Vestimentas",
-    "efeito": "O bônus na perícia concedido pelo acessório aumenta de +2 para +5.",
-    "mecanica_detalhada": "Aumenta o bônus de perícia. Pode ser aplicado uma segunda vez caso o acessório possua a modificação Função Adicional."
+    "descricao": "Melhora a eficiência de um acessório em determinada perícia.",
+    "aplicacao": "Acessórios",
+    "efeito": "O bônus na perícia concedido pelo acessório aumenta de +2 para +4. Caso o acessório possua a modificação Função Adicional ou beneficie 2 perícias, você pode escolher Aprimorado uma segunda vez para aplicar a essa segunda perícia."
   },
   {
     "nome": "Discreto",
-    "aplicacao": "Kits de Perícia, Utensílios e Vestimentas",
-    "efeito": "O item é miniaturizado ou camuflado em um objeto cotidiano inócuo (como um relógio, caneta ou broche).",
-    "mecanica_detalhada": "Reduz em 1 o espaço ocupado (mínimo 0). Concede +2 em testes de Crime para escondê-lo e permite realizar o teste sem ser treinado."
+    "descricao": "O item é miniaturizado ou camuflado em um objeto cotidiano inócuo (como um relógio, caneta ou broche).",
+    "aplicacao": "Acessórios",
+    "efeito": "Reduz em 1 o espaço ocupado (mínimo 0,5). Concede +2 em testes de Crime para escondê-lo e permite realizar este teste mesmo que você não seja treinado na perícia."
   },
   {
     "nome": "Função Adicional",
-    "aplicacao": "Kits de Perícia, Utensílios e Vestimentas",
-    "efeito": "O acessório passa a fornecer +2 em uma segunda perícia à sua escolha (exceto Luta ou Pontaria).",
-    "mecanica_detalhada": "Adiciona bônus em uma nova perícia, sujeita à aprovação do Mestre."
+    "descricao": "O item é alterado para atender melhor às exigências do utilizador.",
+    "aplicacao": "Acessórios",
+    "efeito": "O acessório passa a fornecer +2 em uma segunda perícia à sua escolha (sujeita à aprovação do Mestre e não se aplica a Luta ou Pontaria)."
   },
   {
     "nome": "Instrumental",
-    "aplicacao": "Kits de Perícia, Utensílios e Vestimentas",
-    "efeito": "O acessório é adaptado para funcionar e ser utilizado simultaneamente como um Kit de Perícia específico.",
-    "mecanica_detalhada": "Elimina a necessidade de carregar um kit de perícia separado para a perícia escolhida."
+    "descricao": "O acessório é adaptado para funcionar e ser utilizado simultaneamente como um Kit de Perícia específico.",
+    "aplicacao": "Acessórios",
+    "efeito": "O uso do acessório elimina a necessidade de carregar um kit separado para aquela perícia."
   },
   {
     "nome": "Bateria Potente",
-    "aplicacao": "Dispositivos Eletrônicos (Celulares, Notebooks, Lanternas, Tasers e similares)",
-    "efeito": "O objeto é equipado com uma célula de energia de alta capacidade para otimizar a eficiência elétrica.",
-    "mecanica_detalhada": "Lanterna, Celular e Notebook: Dobra a duração da bateria e o alcance da luz (ex: 4,5m para 9m). Taser: Dobra os usos/cargas, aumenta o dano para 1d8 e concede +2 na DT do teste de resistência de atordoamento."
+    "descricao": "O objeto é equipado com uma célula de energia de alta capacidade, otimizando a eficiência elétrica e o rendimento do equipamento.",
+    "aplicacao": "Acessórios Eletrônicos",
+    "efeito": "Dobra a duração da bateria do aparelho e dobra o alcance da luz emitida (ex.: a iluminação em cone do celular/notebook passa de 4,5m para 9m). Dobra a quantidade de usos/cargas do dispositivo, aumenta o seu dano de impacto/choque para 1d8 e concede +2 na DT do teste de resistência contra seus efeitos de atordoamento (Tazer). Pode ser adaptado para diferentes aparelhos propostos pelos jogadores, mediante avaliação e aprovação do Mestre."
+  },
+  {
+    "nome": "Adesiva",
+    "descricao": "A granada é revestida com uma resina tática de altíssima fixação que se adere à primeira superfície ou alvo que atingir.",
+    "aplicacao": "Granadas",
+    "efeito": "Aumenta o espaço do explosivo em +1. Para prender a granada em um ser específico, você deve realizar um teste de ataque à distância (Pontaria) contra a Defesa do alvo, ele falha automaticamente em qualquer teste de resistência (Reflexos ou Fortitude) contra os efeitos da granada. Se passar a granada cai e gruda no chão/superfície do espaço ocupado pelo alvo, funcionando como um lançamento comum. Caso o efeito da granada não seja instantâneo (como nuvens de fumaça ou gás), ela se move junto com o alvo até que ele gaste uma ação padrão para desprendê-la e descartá-la."
+  },
+  {
+    "nome": "Dupla",
+    "descricao": "A granada é modificada com uma câmara dupla de carga para liberar dois efeitos simultâneos ao detonar.",
+    "aplicacao": "Granadas",
+    "efeito": "Aumenta o espaço do explosivo em +1. Ao aplicar esta modificação, escolha o efeito de outra granada de espaço original menor ou igual ao espaço base do item (excluindo itens amaldiçoados). Quando a granada explode, ambos os efeitos ativam-se juntos na mesma área. Alvos realizam os testes de resistência correspondentes para cada efeito separadamente."
+  },
+  {
+    "nome": "Programada",
+    "descricao": "O explosivo é equipado com um detonador digital de precisão ou temporizador tático ajustável.",
+    "aplicacao": "Granadas",
+    "efeito": "Aumenta o espaço do explosivo em +1. Ao arremessar ou posicionar a granada, você programa exatamente em quantos turnos ou rodadas ela deverá ser ativada (desde a detonação imediata no início do seu próximo turno até um atraso prolongado)."
+  },
+  {
+    "nome": "Emulsificante Químico",
+    "descricao": "Uma substância estabilizadora que permite a fusão de diferentes compostos ativos em uma única fórmula sem perder a eficácia.",
+    "aplicacao": "Medicamentos",
+    "efeito": "Ao aplicar esta modificação, escolha o efeito de outro medicamento de espaço original menor ou igual à do medicamento base (exceto itens amaldiçoados). Ao ministrar a dose, o efeito secundário ativa-se simultaneamente com o efeito principal no alvo. Os efeitos combinados devem ser diferentes."
+  },
+  {
+    "nome": "Potencializador Químico",
+    "descricao": "Um agente reativo que amplifica a biodisponibilidade e o impacto biológico da fórmula primária.",
+    "aplicacao": "Medicamentos",
+    "efeito": "A vantagem concedida pelo medicamento aumenta em 1 Vantagem adicional nos testes afetados. Ou, o ganho de PVs temporários concedidos pelo medicamento aumenta em +1d8 PV temporários. Ou, a cura do medicamento aumenta em +1d8 PV adicionais. Ou, o medicamento passa a poder beneficiar o mesmo personagem até duas vezes por cena."
   }
 ]

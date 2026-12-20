@@ -24,10 +24,13 @@ class _WeaponPickerState extends ConsumerState<WeaponPicker> {
   String _proficiencia = '';
   String _tipo = '';
   String _busca = '';
+  final Set<String> _modificacoesSelecionadas = <String>{};
 
   @override
   Widget build(BuildContext context) {
     final catalogo = ref.watch(armasCatalogoProvider);
+    final modificacoes = ref.watch(modificacoesArmasProvider);
+    final maldicoes = ref.watch(maldicoesArmasProvider);
 
     return catalogo.when(
       loading: () => const EmptyCatalogMessage(mensagem: 'Carregando armas...'),
@@ -107,14 +110,47 @@ class _WeaponPickerState extends ConsumerState<WeaponPicker> {
                         'Dano: ${arma.danoBase}',
                         'Crítico: ${arma.critico}',
                         'Espaço: ${arma.espaco.toInt()}',
+                        _modificacoesSelecionadas.isEmpty
+                            ? 'Sem modificações'
+                            : 'Com modificações (${_modificacoesSelecionadas.length})',
                       ],
                       description: arma.habilidades.isEmpty
                           ? null
                           : arma.habilidades,
-                      onSelect: () =>
-                          widget.onSelect(arma.copyWith(personalizada: false)),
+                      onSelect: () => widget.onSelect(
+                        arma.copyWith(
+                          personalizada: false,
+                          modificacoes: _modificacoesSelecionadas.toList(
+                            growable: false,
+                          ),
+                        ),
+                      ),
                     ),
               ],
+            ),
+            const SizedBox(height: 10),
+            modificacoes.when(
+              loading: () => const Text(
+                'Carregando modificações...',
+                style: TextStyle(color: AppColors.textMuted),
+              ),
+              error: (_, stack) => const Text(
+                'Não foi possível carregar as modificações.',
+                style: TextStyle(color: AppColors.warnText),
+              ),
+              data: (modificacoesArma) => _WeaponModificationSelector(
+                modificacoes: modificacoesArma
+                    .map((modificacao) => modificacao.nome)
+                    .toList(growable: false),
+                selecionadas: _modificacoesSelecionadas,
+                onChanged: (nome, selecionada) => setState(() {
+                  if (selecionada) {
+                    _modificacoesSelecionadas.add(nome);
+                  } else {
+                    _modificacoesSelecionadas.remove(nome);
+                  }
+                }),
+              ),
             ),
             const Divider(
               color: AppColors.cardBorder,
@@ -131,8 +167,20 @@ class _WeaponPickerState extends ConsumerState<WeaponPicker> {
             ),
             const SizedBox(height: 8),
             WeaponForm(
-              onSave: (arma) =>
-                  widget.onSelect(arma.copyWith(personalizada: true)),
+              modificacoes: modificacoes.maybeWhen(
+                data: (lista) => lista,
+                orElse: () => const <CatalogModification>[],
+              ),
+              maldicoes: maldicoes.maybeWhen(
+                data: (lista) => lista,
+                orElse: () => const <CatalogCurse>[],
+              ),
+              onSave: (arma) => widget.onSelect(
+                arma.copyWith(
+                  personalizada: true,
+                  modificacoes: arma.modificacoes,
+                ),
+              ),
             ),
           ],
         );
@@ -144,10 +192,22 @@ class _WeaponPickerState extends ConsumerState<WeaponPicker> {
 /// Formulário de arma manual ("Criar Nova Arma (só nesta ficha)").
 class WeaponForm extends StatefulWidget {
   /// Cria o formulário.
-  const WeaponForm({required this.onSave, this.initial, super.key});
+  const WeaponForm({
+    required this.onSave,
+    this.initial,
+    this.modificacoes = const [],
+    this.maldicoes = const [],
+    super.key,
+  });
 
   /// Arma inicial (edição).
   final Weapon? initial;
+
+  /// Modificações disponíveis no catálogo.
+  final List<CatalogModification>? modificacoes;
+
+  /// Maldições disponíveis no catálogo.
+  final List<CatalogCurse> maldicoes;
 
   /// Salvar (não fecha o modal — quem chama decide).
   final ValueChanged<Weapon> onSave;
@@ -162,11 +222,15 @@ class _WeaponFormState extends State<WeaponForm> {
   late String _tipo;
   late String _empunhadura;
   late int _espaco;
+  late final Set<String> _modificacoesSelecionadas;
+  late final Set<String> _maldicoesSelecionadas;
 
   @override
   void initState() {
     super.initState();
     final initial = widget.initial;
+    _modificacoesSelecionadas = {...initial?.modificacoes ?? const <String>[]};
+    _maldicoesSelecionadas = {...initial?.maldicoes ?? const <String>[]};
     _text = {
       'nome': TextEditingController(text: initial?.nome ?? ''),
       'dano': TextEditingController(text: initial?.danoBase ?? ''),
@@ -291,6 +355,54 @@ class _WeaponFormState extends State<WeaponForm> {
           style: const TextStyle(color: Colors.white, fontSize: 12.8),
         ),
         const SizedBox(height: 15),
+        _WeaponModificationSelector(
+          modificacoes: (widget.modificacoes ?? const <CatalogModification>[])
+              .map((modificacao) => modificacao.nome)
+              .toList(growable: false),
+          selecionadas: _modificacoesSelecionadas,
+          onChanged: (nome, selecionada) => setState(() {
+            if (selecionada) {
+              _modificacoesSelecionadas.add(nome);
+            } else {
+              _modificacoesSelecionadas.remove(nome);
+            }
+          }),
+        ),
+        const SizedBox(height: 15),
+        const Text(
+          'Maldições',
+          style: TextStyle(color: AppColors.textMuted, fontSize: 13.6),
+        ),
+        const SizedBox(height: 6),
+        if (widget.maldicoes.isEmpty)
+          const Text(
+            'Nenhuma maldição disponível.',
+            style: TextStyle(color: AppColors.textMuted, fontSize: 12.8),
+          )
+        else
+          Wrap(
+            spacing: 12,
+            runSpacing: 6,
+            children: [
+              for (final maldicao in widget.maldicoes)
+                WebCheckbox(
+                  value: _maldicoesSelecionadas.contains(maldicao.nome),
+                  label: maldicao.nome,
+                  labelStyle: const TextStyle(
+                    color: AppColors.text,
+                    fontSize: 12.8,
+                  ),
+                  onChanged: (selecionada) => setState(() {
+                    if (selecionada) {
+                      _maldicoesSelecionadas.add(maldicao.nome);
+                    } else {
+                      _maldicoesSelecionadas.remove(maldicao.nome);
+                    }
+                  }),
+                ),
+            ],
+          ),
+        const SizedBox(height: 15),
         Row(
           mainAxisAlignment: MainAxisAlignment.end,
           children: [
@@ -309,12 +421,64 @@ class _WeaponFormState extends State<WeaponForm> {
                     alcance: _text['alcance']!.text.trim(),
                     espaco: _espaco.toDouble(),
                     habilidades: _text['habilidades']!.text,
+                    modificacoes: _modificacoesSelecionadas.toList(
+                      growable: false,
+                    ),
+                    maldicoes: _maldicoesSelecionadas.toList(growable: false),
                   ),
                 );
               },
             ),
           ],
         ),
+      ],
+    );
+  }
+}
+
+class _WeaponModificationSelector extends StatelessWidget {
+  const _WeaponModificationSelector({
+    required this.modificacoes,
+    required this.selecionadas,
+    required this.onChanged,
+  });
+
+  final List<String> modificacoes;
+  final Set<String> selecionadas;
+  final void Function(String nome, bool selecionada) onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const Text(
+          'Modificações',
+          style: TextStyle(color: AppColors.textMuted, fontSize: 13.6),
+        ),
+        const SizedBox(height: 6),
+        if (modificacoes.isEmpty)
+          const Text(
+            'Nenhuma modificação disponível.',
+            style: TextStyle(color: AppColors.textMuted, fontSize: 12.8),
+          )
+        else
+          Wrap(
+            spacing: 12,
+            runSpacing: 6,
+            children: [
+              for (final nome in modificacoes)
+                WebCheckbox(
+                  value: selecionadas.contains(nome),
+                  label: nome,
+                  labelStyle: const TextStyle(
+                    color: AppColors.text,
+                    fontSize: 12.8,
+                  ),
+                  onChanged: (selecionada) => onChanged(nome, selecionada),
+                ),
+            ],
+          ),
       ],
     );
   }

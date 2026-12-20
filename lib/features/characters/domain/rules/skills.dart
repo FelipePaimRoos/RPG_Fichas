@@ -300,8 +300,8 @@ abstract final class SkillRules {
 
   /// Reconcilia as perícias quando a origem muda — réplica exata da regra
   /// do backend Python: perícia concedida pela origem fica Treinada com
-  /// `automaticoOrigem`; quando não é mais concedida e estava marcada como
-  /// automática de origem com Treinado, volta a Destreinada.
+  /// `automaticoOrigem`; quando não é mais concedida, a marca automática
+  /// é removida e uma graduação automática Treinado volta a Destreinado.
   static List<SkillState> reconciliarOrigem(
     List<SkillState> pericias,
     List<String> concedidas,
@@ -309,12 +309,23 @@ abstract final class SkillRules {
     return [
       for (final pericia in pericias)
         if (concedidas.contains(pericia.nome))
-          if (pericia.treinamento == 'Destreinado')
-            pericia.copyWith(treinamento: 'Treinado', automaticoOrigem: true)
-          else
-            pericia
-        else if (pericia.automaticoOrigem && pericia.treinamento == 'Treinado')
-          pericia.copyWith(treinamento: 'Destreinado', automaticoOrigem: false)
+          switch (pericia.treinamento) {
+            'Destreinado' => pericia.copyWith(
+              treinamento: 'Treinado',
+              automaticoOrigem: true,
+            ),
+            'Treinado' => pericia.copyWith(automaticoOrigem: true),
+            _ => pericia,
+          }
+        else if (pericia.automaticoOrigem)
+          pericia.copyWith(
+            treinamento:
+                pericia.treinamento == 'Treinado' ||
+                    pericia.treinamento == 'Destreinado'
+                ? 'Destreinado'
+                : pericia.treinamento,
+            automaticoOrigem: false,
+          )
         else
           pericia,
     ];

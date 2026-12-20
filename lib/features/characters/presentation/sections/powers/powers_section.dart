@@ -23,14 +23,11 @@ class PowersSection extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final character =
-        ref.watch(sheetProvider(characterId)).requireValue;
+    final character = ref.watch(sheetProvider(characterId)).requireValue;
     final vm = ref.read(sheetProvider(characterId).notifier);
 
     final sorted = [...character.poderes]
-      ..sort(
-        (a, b) => a.nome.toLowerCase().compareTo(b.nome.toLowerCase()),
-      );
+      ..sort((a, b) => a.nome.toLowerCase().compareTo(b.nome.toLowerCase()));
 
     return SectionCard(
       title: 'Poderes Paranormais',
@@ -44,10 +41,11 @@ class PowersSection extends ConsumerWidget {
           for (final poder in sorted)
             _PowerRow(
               poder: poder,
-              afinidadeAtiva: normalizeElement(character.afinidadeElemento)
-                      ?.name ==
+              afinidadeAtiva:
+                  normalizeElement(character.afinidadeElemento)?.name ==
                   normalizeElement(poder.elemento)?.name,
-              onTap: () => _abrirModal(context, vm, character.poderes.indexOf(poder)),
+              onTap: () =>
+                  _abrirModal(context, vm, character.poderes.indexOf(poder)),
               onDelete: () => vm.removePoder(character.poderes.indexOf(poder)),
             ),
         ],
@@ -66,9 +64,7 @@ class PowersSection extends ConsumerWidget {
           onSelect: (poder) {
             Navigator.of(dialogContext).pop();
             if (poder.nome.isEmpty) {
-              unawaited(
-                Future<void>.delayed(Duration.zero),
-              );
+              unawaited(Future<void>.delayed(Duration.zero));
               _abrirModal(context, vm, null);
             } else {
               unawaited(vm.addPoder(poder));
@@ -135,9 +131,7 @@ class _PowerRow extends StatelessWidget {
           bottom: 14,
         ),
         foregroundDecoration: BoxDecoration(
-          border: Border(
-            left: BorderSide(color: color, width: 4),
-          ),
+          border: Border(left: BorderSide(color: color, width: 4)),
           borderRadius: BorderRadius.circular(AppRadii.box),
         ),
         decoration: BoxDecoration(
@@ -160,9 +154,10 @@ class _PowerRow extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  [poder.elemento, poder.prereq]
-                      .where((s) => s.isNotEmpty)
-                      .join(' · '),
+                  [
+                    poder.elemento,
+                    poder.prereq,
+                  ].where((s) => s.isNotEmpty).join(' · '),
                   style: const TextStyle(
                     color: AppColors.textMuted,
                     fontSize: 12,
@@ -196,8 +191,9 @@ class _PowerRow extends StatelessWidget {
                             : AppColors.textMuted,
                         fontSize: 12.5,
                         height: 1.45,
-                        fontWeight:
-                            afinidadeAtiva ? FontWeight.w600 : FontWeight.w400,
+                        fontWeight: afinidadeAtiva
+                            ? FontWeight.w600
+                            : FontWeight.w400,
                       ),
                     ),
                   ),

@@ -668,7 +668,7 @@ class QuickCharacterGenerator {
         continue;
       }
       final novoEspaco = nome == 'discreta'
-          ? max(0, espaco - 1).toDouble()
+          ? max(0.5, espaco - 1).toDouble()
           : espaco;
       if (cargaUsada + novoEspaco > cargaMaxima) continue;
       aplicadas.add(modificacao.nome);
@@ -681,7 +681,11 @@ class QuickCharacterGenerator {
     Weapon arma,
     CatalogModification modificacao,
   ) {
-    final requisito = _normalizar(modificacao.tipoArma);
+    final requisito = _normalizar(
+      modificacao.tipoArma.isNotEmpty
+          ? modificacao.tipoArma
+          : modificacao.aplicacao,
+    );
     final tipo = _normalizar(arma.tipo);
     final nome = _normalizar(arma.nome);
     final corpoACorpo = tipo.contains('corpo a corpo');
@@ -693,6 +697,10 @@ class QuickCharacterGenerator {
     if (requisito.isEmpty || requisito.contains('fusao de duas armas')) {
       return false;
     }
+    if (requisito.contains('armas com encaixe')) {
+      return false;
+    }
+    if (requisito == 'armas') return true;
     if (requisito.contains('armas de fogo automaticas')) {
       return [
         'fuzil de assalto',
@@ -765,9 +773,12 @@ class QuickCharacterGenerator {
     for (final modificacao in _shuffled(
       catalogo.where((item) {
         final aplicacao = _normalizar(item.aplicacao);
-        if (categoria == 'leve') return aplicacao.contains('leves');
+        if (aplicacao == 'protecoes') return true;
+        if (categoria == 'leve') {
+          return aplicacao.contains('leves');
+        }
         if (categoria == 'pesada' || categoria == 'escudo') {
-          return aplicacao.contains('pesadas');
+          return aplicacao.contains('pesadas') || aplicacao.contains('escudos');
         }
         return false;
       }).toList(),
