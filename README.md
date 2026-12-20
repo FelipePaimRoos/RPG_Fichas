@@ -12,15 +12,22 @@
 
 1. Instale as dependências:
    ```bash
-   pip install -r requirements.txt
+   python -m venv .venv
+   .venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
 
 2. Inicie o servidor FastAPI:
    ```bash
-   uvicorn main:app --reload
+   .venv\Scripts\python.exe -m uvicorn main:app --reload
    ```
 
 3. Abra `http://localhost:8000/` para acessar o painel local. Ele mostra o nome e nível das fichas e permite acessá-las, importar, exportar ou excluir. As alterações são salvas automaticamente no navegador enquanto você edita; use “Minhas fichas” para voltar ao painel. A interface desta branch não exibe login; as fichas ficam no IndexedDB do navegador, não no SQLite do servidor. Os campos “Origem” e “Arquétipo” oferecem as opções dos catálogos JSON.
+
+No painel local, use **Exportar PDF** para abrir a impressão formatada da ficha e escolha **Salvar como PDF** no navegador. Se a ficha estiver sem nome, o PDF deixa o cabeçalho em branco para preenchimento à mão. O PDF pode ser compartilhado sem instalar o aplicativo.
+
+Use **Ficha rápida** no painel para informar o nível e gerar uma ficha semi-aleatória, com origem e perfil sorteados e escolhas limitadas pelas regras de progressão. O atributo máximo começa em 3 no nível 1 e aumenta a cada marco de atributo; os rituais respeitam o grau de Ocultismo (Treinado: 1º círculo, Veterano: até o 2º, Expert: até o 3º). A ficha abre para revisão e pode ser renomeada depois.
+
+Estas regras se aplicam somente à Ficha rápida; a seleção manual continua livre. Armas simples podem ser usadas sem treinamento; táticas exigem Veterano e pesadas exigem Expert em Luta ou Pontaria, conforme o alcance. Modificações são sorteadas em quantidade aleatória de zero a duas por equipamento: armas simples modificadas exigem Treinado na perícia correspondente, e armas táticas modificadas exigem Expert. Proteções leves e escudos são livres, proteções pesadas exigem Veterano em Fortitude e modificações em proteções ou escudos exigem Treinado em Fortitude.
 
 4. A documentação interativa da API fica disponível em:
    - `http://localhost:8000/docs`
@@ -29,7 +36,7 @@ No inventário, além de armas, proteções e itens personalizados, é possível
 
 ## Usar no navegador sem internet
 
-1. Instale Python e as dependências de `requirements.txt`, depois execute `Iniciar RPG Fichas Offline.bat`. A página abre em `http://localhost:8000/` e usa automaticamente o armazenamento local do navegador, sem login.
+1. Instale Python e as dependências de `requirements.txt` conforme as instruções acima, depois execute `Iniciar RPG Fichas Offline.bat`. A página abre em `http://localhost:8000/` e usa automaticamente o armazenamento local do navegador, sem login.
 2. Deixe a página carregar os catálogos enquanto o servidor está ativo. Em navegador compatível, use **Fixar como aplicativo** ou o menu do navegador para instalar; no iPhone/iPad, use **Compartilhar → Adicionar à Tela de Início**. A instalação e o cache offline dependem de um endereço seguro (HTTPS ou `localhost`).
 3. As fichas são armazenadas no IndexedDB deste navegador e perfil, sem sincronização. Use **Exportar** para backup/transferência e **Importar ficha** no outro navegador. Limpar os dados do navegador pode apagar as fichas.
 

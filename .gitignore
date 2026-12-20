@@ -5,3 +5,11 @@ __pycache__/
 .env.*
 .venv/
 venv/
+.dart_tool/
+build/
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+.flutter-plugins
+.flutter-plugins-dependencies
+android/local.properties
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java

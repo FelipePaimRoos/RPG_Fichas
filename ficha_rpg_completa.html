@@ -1006,6 +1006,7 @@
               placeholder="Nome do novo personagem (opcional)"
               aria-label="Nome do novo personagem (opcional)">
       <button id="create-character-button" type="submit">Criar ficha</button>
+      <button id="quick-character-button" type="button" class="secondary">Ficha rápida</button>
     </form>
     <p id="dashboard-message" class="dashboard-message" role="status" aria-live="polite"></p>
     <section id="character-list" aria-label="Fichas cadastradas"></section>
@@ -2833,7 +2834,9 @@ function renderCards(tipo) {
       !item.automatico && item.classificacao ? item.classificacao : '',
       item.prereq ? `Pré-requisito: ${item.prereq}` : '',
       item.custo ? `Custo: ${item.custo}` : '',
-      item.alcance ? `Alcance: ${item.alcance}` : ''
+      item.alcance ? `Alcance: ${item.alcance}` : '',
+      tipo === 'ritual' && item.elemento ? `Elemento: ${item.elemento}` : '',
+      tipo === 'ritual' && item.execucao ? `Execução: ${item.execucao}` : ''
     ].filter(Boolean);
     const efeito = item.efeito || '';
     const classeDensidade = efeito.length > 700
@@ -2848,6 +2851,9 @@ function renderCards(tipo) {
       <div class="card-title">${escaparHTML(item.nome || '(Sem Nome)')}</div>
       <div class="card-subtitle">${escaparHTML(subtitulo)}</div>
       ${tipo === 'habilidade' && detalhes.length
+        ? `<div class="ability-card-details">${detalhes.map(detalhe => `<span class="ability-card-detail">${escaparHTML(detalhe)}</span>`).join('')}</div>`
+        : ''}
+      ${tipo === 'ritual' && detalhes.length
         ? `<div class="ability-card-details">${detalhes.map(detalhe => `<span class="ability-card-detail">${escaparHTML(detalhe)}</span>`).join('')}</div>`
         : ''}
       ${tipo === 'habilidade' && efeito
@@ -2897,7 +2903,9 @@ function salvarModal() {
     estadoModal.index !== null &&
     listas[estadoModal.tipo][estadoModal.index].automatico
   ) return;
+  const itemAnterior = estadoModal.index === null ? {} : listas[estadoModal.tipo][estadoModal.index];
   const novoItem = {
+    ...itemAnterior,
     nome: document.getElementById('modal-nome').value,
     classificacao: document.getElementById('modal-classificacao').value,
     prereq: document.getElementById('modal-prereq').value,
@@ -4131,11 +4139,15 @@ async function carregarListaPersonagens() {
     remove.addEventListener("click", () => excluirFicha(character.id, character.nome));
     actions.append(access);
     if (modoLocal) {
+      const pdfButton = document.createElement("button");
+      pdfButton.type = "button";
+      pdfButton.textContent = "Exportar PDF";
+      pdfButton.addEventListener("click", () => exportarFichaPDF(character.id));
       const exportButton = document.createElement("button");
       exportButton.type = "button";
       exportButton.textContent = "Exportar";
       exportButton.addEventListener("click", () => exportarFichaLocal(character.id));
-      actions.append(exportButton);
+      actions.append(pdfButton, exportButton);
     }
     actions.append(remove);
     card.append(info, actions);
@@ -4165,6 +4177,239 @@ async function exportarFichaLocal(characterId) {
   } catch (error) {
     document.getElementById("dashboard-message").textContent = error.message;
   }
+}
+
+function escaparTextoPDF(valor) {
+  return String(valor === null || valor === undefined ? "" : valor)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function exportarFichaPDF(characterId) {
+  const janela = window.open("", "_blank");
+  if (!janela) {
+    document.getElementById("dashboard-message").textContent =
+      "Permita pop-ups para gerar o PDF da ficha.";
+    return;
+  }
+
+  buscarFichaLocal(characterId).then(character => {
+    if (!character) throw new Error("A ficha selecionada não foi encontrada neste navegador.");
+
+    const texto = (valor, vazio = "—") => {
+      if (valor === null || valor === undefined || valor === "") return escaparTextoPDF(vazio);
+      return escaparTextoPDF(valor);
+    };
+    const campo = (rotulo, valor) =>
+      `<div class="field"><strong>${escaparTextoPDF(rotulo)}</strong><span>${texto(valor)}</span></div>`;
+    const cartao = (titulo, conteudo) =>
+      `<section class="card"><h2>${escaparTextoPDF(titulo)}</h2>${conteudo}</section>`;
+    const listaVazia = mensagem => `<p class="empty">${escaparTextoPDF(mensagem)}</p>`;
+    const linhas = valores => valores.length
+      ? `<div class="fields">${valores.join("")}</div>`
+      : listaVazia("Nenhum registro.");
+    const nomeArquivo = (character.nome || "ficha")
+      .replace(/[<>:"/\\|?*]+/g, "_")
+      .trim() || "ficha";
+    const nomeCabecalho = typeof character.nome === "string" ? character.nome.trim() : "";
+
+    const atributos = Array.isArray(character.atributos) ? character.atributos : [];
+    const nomesAtributos = {
+      forca: "Força",
+      agilidade: "Agilidade",
+      intelecto: "Intelecto",
+      presenca: "Presença",
+      vigor: "Vigor"
+    };
+    const valoresAtributos = Object.entries(nomesAtributos).map(([nome, rotulo]) => {
+      const atributo = atributos.find(item => item.nome === nome);
+      return campo(rotulo, atributo ? atributo.valor : "—");
+    });
+
+    const pericias = Array.isArray(character.pericias) ? character.pericias : [];
+    const periciasTreinadas = pericias
+      .filter(pericia => pericia.treinamento && pericia.treinamento !== "Destreinado")
+      .map(pericia => {
+        const faces = { Treinado: 6, Veterano: 8, Expert: 10 }[pericia.treinamento];
+        const valor = faces ? `${pericia.treinamento} · d${faces}` : pericia.treinamento;
+        return campo(pericia.nome, valor);
+      });
+    const valorMedioTreinamento = nome => {
+      const pericia = pericias.find(item => item.nome === nome);
+      const faces = { Destreinado: 4, Treinado: 6, Veterano: 8, Expert: 10 }[
+        pericia ? pericia.treinamento : "Destreinado"
+      ];
+      return Math.floor(faces / 2 + 0.5) + (Number(pericia && pericia.bonus) || 0);
+    };
+
+    const habilidades = (character.habilidades || []).map(item =>
+      `<article class="entry"><h3>${texto(item.nome, "Sem nome")}</h3><div class="multiline">${texto(item.efeito)}</div></article>`
+    );
+
+    const rituais = (character.rituais || []).map(item => {
+      const efeitoOriginal = String(item.efeito || "");
+      let elemento = item.elemento || "";
+      let execucao = item.execucao || "";
+      const efeito = [];
+      efeitoOriginal.split(/\r?\n/).forEach(linha => {
+        const metadado = linha.match(/^\s*(Elemento|Execução|Resistência):\s*(.*)\s*$/i);
+        if (metadado) {
+          if (metadado[1].toLowerCase() === "elemento" && !elemento) elemento = metadado[2];
+          if (metadado[1].toLowerCase() === "execução" && !execucao) execucao = metadado[2];
+          return;
+        }
+        efeito.push(linha);
+      });
+      return `<article class="entry">
+        <h3>${texto(item.nome, "Sem nome")}</h3>
+        <div class="fields compact">
+          ${campo("Círculo", item.classificacao)}
+          ${campo("Elemento", elemento)}
+          ${campo("Custo", item.custo)}
+          ${campo("Alcance", item.alcance)}
+          ${campo("Execução", execucao)}
+        </div>
+        <div class="multiline"><strong>Efeito:</strong><br>${texto(efeito.join("\n"))}</div>
+      </article>`;
+    });
+
+    const itens = (character.inventario || []).map(item =>
+      `<article class="entry">
+        <h3>${texto(item.nome, "Sem nome")}</h3>
+        <div class="fields compact">${campo("Espaço", item.espaco)}</div>
+        <div class="multiline"><strong>Efeito:</strong><br>${texto(item.descricao)}</div>
+      </article>`
+    );
+
+    const armas = (character.armas || []).map(item => {
+      const modificacoes = Array.isArray(item.modificacoes) ? item.modificacoes : [];
+      const maldicoes = Array.isArray(item.maldicoes) ? item.maldicoes : [];
+      return `<article class="entry">
+        <h3>${texto(item.nome, "Sem nome")}</h3>
+        <div class="fields compact">
+          ${campo("Crítico", item.critico)}
+          ${campo("Alcance", item.alcance)}
+          ${campo("Espaço", item.espaco)}
+          ${campo("Dano", [item.dano_base, item.tipo_dano].filter(Boolean).join(" · "))}
+        </div>
+        <div class="multiline"><strong>Efeitos:</strong><br>${texto(item.habilidades)}</div>
+        ${modificacoes.length ? `<p><strong>Modificações:</strong> ${modificacoes.map(texto).join(", ")}</p>` : ""}
+        ${maldicoes.length ? `<p><strong>Maldições:</strong> ${maldicoes.map(texto).join(", ")}</p>` : ""}
+      </article>`;
+    });
+
+    const protecoes = (character.protecoes || []).map(item =>
+      `<article class="entry">
+        <h3>${texto(item.nome, "Sem nome")}</h3>
+        <div class="fields compact">
+          ${campo("Bônus de proteção", item.bonus_defesa)}
+          ${campo("RD", item.resistencia_dano)}
+          ${campo("Espaço", item.espaco)}
+        </div>
+      </article>`
+    );
+
+    const atributosPorNome = Object.fromEntries(atributos.map(item => [item.nome, item]));
+    const itensInventario = (character.inventario || []).filter(item =>
+      !(character.protecoes || []).some(protecao =>
+        item.nome === `${protecao.nome} 🛡` &&
+        (Number(item.espaco) || 1) === 1 &&
+        !String(item.descricao || "").trim()
+      )
+    );
+    const cargaAtual = itensInventario.reduce((total, item) => total + (Number(item.espaco) || 0), 0)
+      + (character.armas || []).reduce((total, item) => total + (Number(item.espaco) || 0), 0)
+      + (character.protecoes || []).reduce((total, item) => total + (Number(item.espaco) || 0), 0);
+    const cargaMaxima = Number(character.carga_maxima) || 0;
+    const cargaEfetiva = atributosPorNome.forca && atributosPorNome.forca.debilitado
+      ? Math.floor(cargaMaxima / 2)
+      : cargaMaxima;
+    const excessoCarga = Math.max(0, cargaAtual - cargaEfetiva);
+    const penalidadeCarga = Math.floor(excessoCarga / 2) * 3;
+    const penalidadeAgilidade = atributosPorNome.agilidade && atributosPorNome.agilidade.debilitado ? 3 : 0;
+    const deslocamentoBase = Number(character.deslocamento_base) || 9;
+    const deslocamentoEfetivo = Math.max(0, deslocamentoBase - penalidadeCarga - penalidadeAgilidade);
+    const defesa = Number(character.defesa_atual) || 10;
+    const esquiva = defesa + valorMedioTreinamento("Reflexos");
+    const bloqueio = valorMedioTreinamento("Fortitude");
+
+    const conteudo = `
+      ${cartao("Informações gerais", linhas([
+        campo("Nível", character.nivel),
+        campo("Origem", character.origem),
+        campo("Perfil", character.perfil)
+      ]))}
+      ${cartao("Atributos base", `<div class="fields">${valoresAtributos.join("")}</div>`)}
+      ${cartao("Status e defesa", linhas([
+        campo("Vida", `${character.vida_atual ?? "—"} / ${character.vida_max ?? "—"}`),
+        campo("Sanidade", `${character.sanidade_atual ?? "—"} / ${character.sanidade_max ?? "—"}`),
+        campo("Defesa", defesa),
+        campo("Deslocamento", `${deslocamentoEfetivo} m`),
+        campo("Esquiva", esquiva),
+        campo("Bloqueio", bloqueio)
+      ]))}
+      ${cartao("Perícias treinadas", linhas(periciasTreinadas))}
+      ${cartao("Habilidades", habilidades.length ? habilidades.join("") : listaVazia("Nenhuma habilidade."))}
+      ${cartao("Rituais", rituais.length ? rituais.join("") : listaVazia("Nenhum ritual."))}
+      ${cartao("Inventário", `<p class="load"><strong>Carga:</strong> ${texto(cargaAtual)} / ${texto(cargaEfetiva)}</p>${itens.length ? itens.join("") : listaVazia("Nenhum item.")}`)}
+      ${cartao("Armas", armas.length ? armas.join("") : listaVazia("Nenhuma arma."))}
+      ${cartao("Proteções", protecoes.length ? protecoes.join("") : listaVazia("Nenhuma proteção."))}
+      ${cartao("Trilha paranormal", linhas([
+        campo("Nível de Exposição Alcançado", `${Number(character.exposicao_paranormal) || 5}%`)
+      ]))}
+    `;
+
+    janela.document.open();
+    janela.document.write(`<!doctype html>
+      <html lang="pt-BR">
+      <head>
+        <meta charset="utf-8">
+        <title>${escaparTextoPDF(nomeArquivo)}</title>
+        <style>
+          @page { size: A4; margin: 14mm; }
+          * { box-sizing: border-box; }
+          body { margin: 0; color: #20232a; font: 10pt/1.45 Arial, sans-serif; }
+          header { border-bottom: 3px solid #394b73; margin-bottom: 18px; padding-bottom: 12px; }
+          h1 { color: #202c43; font-size: 23pt; margin: 0 0 4px; overflow-wrap: anywhere; }
+          header p { color: #586174; margin: 0; }
+          h1.nome-em-branco { border-bottom: 1px solid #aeb5c2; min-height: 34px; }
+          .card { border: 1px solid #cbd1db; border-radius: 6px; margin: 0 0 13px; padding: 11px 13px; }
+          h2 { border-bottom: 1px solid #d5dae2; color: #263858; font-size: 13pt; margin: 0 0 9px; padding-bottom: 5px; }
+          h3 { color: #263858; font-size: 10.5pt; margin: 0 0 6px; }
+          .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px 12px; }
+          .fields.compact { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-bottom: 7px; }
+          .field { min-width: 0; }
+          .field strong { color: #566176; display: block; font-size: 8pt; text-transform: uppercase; }
+          .field span { overflow-wrap: anywhere; }
+          .entry { border-top: 1px solid #e3e6eb; margin-top: 9px; padding-top: 9px; break-inside: avoid; }
+          .entry:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+          .entry p { margin: 5px 0 0; }
+          .multiline { margin-top: 6px; overflow-wrap: anywhere; white-space: pre-wrap; }
+          .load { background: #edf0f5; border-radius: 4px; margin: 0 0 5px; padding: 6px 8px; }
+          .empty { color: #687286; font-style: italic; margin: 0; }
+          @media print { a { color: inherit; text-decoration: none; } }
+        </style>
+      </head>
+      <body>
+        <header>
+          <h1${nomeCabecalho ? "" : ' class="nome-em-branco"'}>${escaparTextoPDF(nomeCabecalho)}</h1>
+          <p>Nível ${texto(character.nivel)} · ${texto(character.origem, "Origem não informada")} · ${texto(character.perfil, "Perfil não informado")}</p>
+        </header>
+        <main>${conteudo}</main>
+      </body>
+      </html>`);
+    janela.document.close();
+    janela.onafterprint = () => janela.close();
+    janela.focus();
+    setTimeout(() => janela.print(), 300);
+    document.getElementById("dashboard-message").textContent =
+      'Na janela de impressão, escolha "Salvar como PDF".';
+  }).catch(error => {
+    janela.close();
+    document.getElementById("dashboard-message").textContent = error.message;
+  });
 }
 
 async function importarFichaLocal(file) {
@@ -4330,6 +4575,720 @@ document.getElementById("new-character-form").addEventListener("submit", async (
     status.textContent = error.message;
   } finally {
     button.disabled = false;
+  }
+});
+
+function sortearFichaRapida(lista) {
+  if (!lista.length) return null;
+  return lista[Math.floor(Math.random() * lista.length)];
+}
+
+function sortearVariosFichaRapida(lista, quantidade) {
+  const disponiveis = [...lista];
+  const selecionados = [];
+  while (selecionados.length < quantidade && disponiveis.length) {
+    const indice = Math.floor(Math.random() * disponiveis.length);
+    selecionados.push(disponiveis.splice(indice, 1)[0]);
+  }
+  return selecionados;
+}
+
+function normalizarTextoFichaRapida(texto) {
+  return String(texto || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[().]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function espacoFichaRapida(valor) {
+  const texto = String(valor === null || valor === undefined ? 1 : valor).trim();
+  const numerico = Number(texto.replace(",", "."));
+  if (Number.isFinite(numerico)) return Math.max(0, numerico);
+  const encontrado = texto.match(/\d+(?:[.,]\d+)?/);
+  return encontrado ? Number(encontrado[0].replace(",", ".")) : 1;
+}
+
+function obterLimiteCirculoRitual(treinamento) {
+  return {
+    treinado: 1,
+    veterano: 2,
+    expert: 3
+  }[normalizarTextoFichaRapida(treinamento)] || 0;
+}
+
+function obterCirculoRitual(ritual) {
+  const circulo = String(ritual && (ritual.circulo || ritual.tier || ritual.classificacao) || "");
+  const encontrado = circulo.match(/\d+/);
+  return encontrado ? Number(encontrado[0]) : 0;
+}
+
+function grauPericiaFichaRapida(ficha, nomePericia) {
+  const graus = { destreinado: 0, treinado: 1, veterano: 2, expert: 3 };
+  const pericia = (ficha.pericias || []).find(item =>
+    normalizarTextoFichaRapida(item.nome) === normalizarTextoFichaRapida(nomePericia)
+  );
+  return graus[normalizarTextoFichaRapida(pericia && pericia.treinamento)] || 0;
+}
+
+function periciaArmaFichaRapida(arma) {
+  const alcance = normalizarTextoFichaRapida(arma.alcance);
+  const tipo = normalizarTextoFichaRapida(arma.tipo);
+  if (alcance.includes("pessoal")) return "Luta";
+  if (alcance || tipo.includes("fogo") || tipo.includes("disparo") || tipo.includes("arremesso")) {
+    return "Pontaria";
+  }
+  return "Luta";
+}
+
+function armaPodeSerUsadaFichaRapida(arma, ficha) {
+  const proficiencia = normalizarTextoFichaRapida(arma.proficiencia);
+  const grau = grauPericiaFichaRapida(ficha, periciaArmaFichaRapida(arma));
+  if (proficiencia === "simples") return true;
+  if (proficiencia === "tatica") return grau >= 2;
+  if (proficiencia === "pesada") return grau >= 3;
+  return false;
+}
+
+function armaPodeSerModificadaFichaRapida(arma, ficha) {
+  const proficiencia = normalizarTextoFichaRapida(arma.proficiencia);
+  const grau = grauPericiaFichaRapida(ficha, periciaArmaFichaRapida(arma));
+  if (proficiencia === "simples") return grau >= 1;
+  if (proficiencia === "tatica" || proficiencia === "pesada") return grau >= 3;
+  return false;
+}
+
+function modificacaoCompativelComArmaFichaRapida(arma, modificacao) {
+  const requisito = normalizarTextoFichaRapida(modificacao.tipo_arma);
+  const tipo = normalizarTextoFichaRapida(arma.tipo);
+  const nome = normalizarTextoFichaRapida(arma.nome);
+  const corpoACorpo = tipo.includes("corpo a corpo");
+  const arremesso = tipo.includes("arremesso") ||
+    normalizarTextoFichaRapida(arma.alcance).includes("arremesso");
+  const fogo = tipo.includes("fogo");
+  const disparo = tipo.includes("disparo");
+
+  if (!requisito || requisito.includes("fusao de duas armas")) return false;
+  if (requisito.includes("armas de fogo automaticas")) {
+    return ["fuzil de assalto", "submetralhadora", "metralhadora"]
+      .some(nomeAutomatico => nome.includes(nomeAutomatico));
+  }
+  if (requisito.includes("armas de fogo nao automaticas")) {
+    return fogo && ["pistola", "revolver", "fuzil de precisao"]
+      .some(nomeCompativel => nome.includes(nomeCompativel));
+  }
+  if (requisito.includes("balas curtas") || requisito.includes("balas longas")) {
+    return fogo && !["espingarda", "bazuca", "lanca-chamas", "lancador de granadas", "lanca-nitrogenio"]
+      .some(nomeIncompativel => nome.includes(nomeIncompativel));
+  }
+  if (requisito.includes("qualquer arma")) return true;
+  if (requisito.includes("bestas e balestras")) {
+    return fogo || nome.includes("besta") || nome.includes("balestra");
+  }
+  if (requisito.includes("armas de fogo e de disparo")) return fogo || disparo;
+  if (requisito.includes("armas de fogo")) return fogo;
+  if (requisito.includes("armas corpo a corpo apenas")) {
+    const empunhadura = normalizarTextoFichaRapida(arma.empunhadura);
+    return corpoACorpo && (empunhadura.includes("leve") || empunhadura.includes("uma mao")) &&
+      ["simples", "tatica"].includes(normalizarTextoFichaRapida(arma.proficiencia));
+  }
+  if (requisito.includes("armas corpo a corpo e de arremesso")) return corpoACorpo || arremesso;
+  if (requisito.includes("armas corpo a corpo")) return corpoACorpo;
+  return false;
+}
+
+function categoriaProtecaoFichaRapida(protecao) {
+  const nome = normalizarTextoFichaRapida(protecao.nome);
+  if (nome.includes("escudo")) return "escudo";
+  if (nome.includes("pesada")) return "pesada";
+  if (nome.includes("leve")) return "leve";
+  return "";
+}
+
+function protecaoPodeSerUsadaFichaRapida(protecao, ficha) {
+  const categoria = categoriaProtecaoFichaRapida(protecao);
+  return categoria === "leve" || categoria === "escudo" ||
+    (categoria === "pesada" && grauPericiaFichaRapida(ficha, "Fortitude") >= 2);
+}
+
+function modificacaoCompativelComProtecaoFichaRapida(protecao, modificacao) {
+  const categoria = categoriaProtecaoFichaRapida(protecao);
+  const aplicacao = normalizarTextoFichaRapida(modificacao.aplicacao);
+  if (categoria === "leve") return aplicacao.includes("leves");
+  if (categoria === "pesada" || categoria === "escudo") {
+    return aplicacao.includes("pesadas");
+  }
+  return false;
+}
+
+function aplicarModificacoesFichaRapida(equipamento, modificacoes, cargaUsada, cargaMaxima, tipo) {
+  const quantidade = Math.floor(Math.random() * 3);
+  if (!quantidade || !modificacoes.length) return;
+
+  for (const modificacao of sortearVariosFichaRapida(modificacoes, modificacoes.length)) {
+    if (equipamento.modificacoes.length >= quantidade) break;
+    const nome = normalizarTextoFichaRapida(modificacao.nome);
+    const nomesAtuais = equipamento.modificacoes.map(normalizarTextoFichaRapida);
+    if (nomesAtuais.includes(nome)) continue;
+    if ((nome === "discreta" && nomesAtuais.includes("reforcada")) ||
+        (nome === "reforcada" && nomesAtuais.includes("discreta"))) continue;
+
+    let novoEspaco = equipamento.espaco;
+    if (nome === "discreta") {
+      novoEspaco = Math.max(tipo === "protecao" ? 1 : 0, novoEspaco - 1);
+    } else if (tipo === "protecao" && ["reforcada", "blindada"].includes(nome)) {
+      novoEspaco += 1;
+    }
+    if (cargaUsada + novoEspaco > cargaMaxima) continue;
+
+    equipamento.modificacoes.push(modificacao.nome);
+    equipamento.espaco = novoEspaco;
+  }
+}
+
+function requisitoFichaRapidaAtendido(requisito, ficha, elementoPoder = "") {
+  const texto = normalizarTextoFichaRapida(requisito);
+  if (!texto || texto === "nenhum") return true;
+
+  const atributos = Object.fromEntries(
+    (ficha.atributos || []).map(item => [normalizarTextoFichaRapida(item.nome), Number(item.valor) || 0])
+  );
+  const pericias = new Map((ficha.pericias || []).map(item => [
+    normalizarTextoFichaRapida(item.nome),
+    item.treinamento || "Destreinado"
+  ]));
+  const grausTreinamento = { destreinado: 0, treinado: 1, veterano: 2, expert: 3 };
+  const nomesHabilidades = new Set([
+    ...(ficha.habilidades || []).map(item => normalizarTextoFichaRapida(item.nome)),
+    ...(ficha.habilidadesAutomaticas || []).map(item => normalizarTextoFichaRapida(item.nome))
+  ]);
+  const nomesPoderes = new Set((ficha.poderes || []).map(item => normalizarTextoFichaRapida(item.nome)));
+
+  const nexRequisito = texto.match(/\bnex\s*(\d+)\s*%?/);
+  if (nexRequisito && (Number(ficha.exposicao_paranormal) || 5) < Number(nexRequisito[1])) {
+    return false;
+  }
+  const semNex = texto.replace(/\bnex\s*\d+\s*%?/g, " ");
+  const grupos = semNex.split(/[,;]|\s+e\s+/).map(item => item.trim()).filter(Boolean);
+
+  const termoAtendido = termo => {
+    const atributo = termo.match(/^(forca|agilidade|intelecto|presenca|vigor|percepcao)\s*(\d+)$/);
+    if (atributo) {
+      if (atributo[1] === "percepcao") {
+        return (grausTreinamento[normalizarTextoFichaRapida(pericias.get("percepcao"))] || 0) >=
+          Number(atributo[2]);
+      }
+      return (atributos[atributo[1]] || 0) >= Number(atributo[2]);
+    }
+
+    const grauPoder = termo.match(/^(sangue|morte|energia|conhecimento|elemento)\s*(\d+)$/);
+    if (grauPoder) {
+      const elemento = grauPoder[1] === "elemento"
+        ? elementoPoder
+        : grauPoder[1];
+      const adquiridos = (ficha.poderes || []).filter(poder =>
+        !elemento || normalizarTextoFichaRapida(poder.elemento) === elemento
+      ).length;
+      return adquiridos >= Number(grauPoder[2]) - 1;
+    }
+
+    if (termo.includes("afinidade")) {
+      if (!ficha.afinidade_elemento) return false;
+      const elemento = ["sangue", "morte", "energia", "conhecimento"]
+        .find(nome => termo.includes(nome));
+      return !elemento ||
+        normalizarTextoFichaRapida(ficha.afinidade_elemento) === elemento;
+    }
+    if (termo.includes("especializada em instrumentos")) return false;
+    if (/\britua(?:l|is)\b/.test(termo)) {
+      const elemento = ["sangue", "morte", "energia", "conhecimento"]
+        .find(nome => termo.includes(nome));
+      const circulo = termo.match(/(\d+)\s*(?:º|°)?\s*circulo/);
+      return (ficha.rituais || []).some(ritual =>
+        (!elemento || normalizarTextoFichaRapida(ritual.elemento) === elemento) &&
+        (!circulo || new RegExp(`^${circulo[1]}(?:º|°)?`).test(
+          normalizarTextoFichaRapida(ritual.classificacao || ritual.circulo)
+        ))
+      );
+    }
+    if (termo.startsWith("habilidade ")) {
+      return nomesHabilidades.has(termo.slice("habilidade ".length).trim());
+    }
+    if (termo.startsWith("poder ")) {
+      return nomesPoderes.has(termo.slice("poder ".length).trim());
+    }
+    if (termo.includes("especialista em elemento")) {
+      return Boolean(elementoPoder) && (ficha.poderes || []).some(poder =>
+        normalizarTextoFichaRapida(poder.elemento) === elementoPoder
+      );
+    }
+
+    const treinamento = termo.match(/^(treinamento|expert|veterano|treinado)\s+(?:(?:em|na|no|de)\s+)?(?:pericia\s+)?(.+)$/);
+    const nomePericia = normalizarTextoFichaRapida(
+      treinamento ? treinamento[2].replace(/\s*\(.*\)\s*$/, "") : termo
+    );
+    const nomePericiaNormalizado = nomePericia === "investigacao" || nomePericia === "investigar"
+      ? "procurar"
+      : nomePericia;
+    const treinamentoAtual = pericias.get(nomePericiaNormalizado);
+    if (treinamentoAtual) {
+      const requerido = treinamento
+        ? treinamento[1] === "treinamento" ? "treinado" : treinamento[1]
+        : "treinado";
+      return (grausTreinamento[normalizarTextoFichaRapida(treinamentoAtual)] || 0) >=
+        (grausTreinamento[requerido] || 0);
+    }
+    return nomesHabilidades.has(termo) || nomesPoderes.has(termo);
+  };
+
+  return grupos.every(grupo =>
+    grupo.split(/\s+ou\s+/).some(alternativa => termoAtendido(alternativa.trim()))
+  );
+}
+
+function poderRapidoJaAdquirido(poder, elemento, poderes) {
+  const existentes = poderes.filter(item =>
+    normalizarTextoFichaRapida(item.nome) === normalizarTextoFichaRapida(poder.nome)
+  );
+  if (!existentes.length) return false;
+  const podeRepetir = /pode ser escolhido m[uú]ltiplas vezes/i.test(poder.efeito || "");
+  if (!podeRepetir) return true;
+  const elementosDiferentes = /desde que para elementos diferentes/i.test(poder.efeito || "");
+  return elementosDiferentes && existentes.some(item =>
+    normalizarTextoFichaRapida(item.elemento) === elemento
+  );
+}
+
+function construirFichaRapida(nivel, catalogos) {
+  const progressao = progressaoNiveis.filter(item => item.nivel <= nivel);
+  const aumentosAtributo = progressao.filter(item => item.categoria === "Atributo").length;
+  const pontosAtributo = 4 + aumentosAtributo;
+  const limiteAtributo = 3 + aumentosAtributo;
+  const valoresAtributos = {
+    forca: 1,
+    agilidade: 1,
+    intelecto: 1,
+    presenca: 1,
+    vigor: 1
+  };
+  const chavesAtributos = Object.keys(valoresAtributos);
+  for (let ponto = 0; ponto < pontosAtributo; ponto += 1) {
+    const atributosElegiveis = chavesAtributos.filter(nome =>
+      valoresAtributos[nome] < limiteAtributo
+    );
+    if (!atributosElegiveis.length) {
+      throw new Error("Não há espaço para distribuir todos os pontos de atributo deste nível.");
+    }
+    valoresAtributos[sortearFichaRapida(atributosElegiveis)] += 1;
+  }
+  const atributos = [
+    { nome: "forca", valor: valoresAtributos.forca, debilitado: false },
+    { nome: "agilidade", valor: valoresAtributos.agilidade, debilitado: false },
+    { nome: "intelecto", valor: valoresAtributos.intelecto, debilitado: false },
+    { nome: "presenca", valor: valoresAtributos.presenca, debilitado: false },
+    { nome: "vigor", valor: valoresAtributos.vigor, debilitado: false }
+  ];
+
+  const origem = sortearFichaRapida(catalogos.origens);
+  const perfil = sortearFichaRapida(catalogos.perfis);
+  if (!origem || !perfil) throw new Error("Não foi possível sortear uma origem e um perfil.");
+
+  const periciasDaOrigem = new Set((origem.pericias_treinadas || []).filter(nome =>
+    PERICIAS_BASE.some(pericia => pericia.nome === nome)
+  ));
+  const possuiEscolhaDoMestre = (origem.pericias_treinadas || []).some(nome =>
+    normalizarTextoFichaRapida(nome).includes("escolha")
+  );
+  if (possuiEscolhaDoMestre) {
+    const escolhas = sortearVariosFichaRapida(
+      PERICIAS_BASE.map(pericia => pericia.nome).filter(nome => !periciasDaOrigem.has(nome)),
+      2
+    );
+    escolhas.forEach(nome => periciasDaOrigem.add(nome));
+  }
+
+  const limitePericias = Math.min(
+    PERICIAS_BASE.length,
+    3 + valoresAtributos.intelecto + periciasDaOrigem.size
+  );
+  const periciasSelecionadas = new Set(periciasDaOrigem);
+  const periciasRestantes = sortearVariosFichaRapida(
+    PERICIAS_BASE.map(pericia => pericia.nome).filter(nome => !periciasSelecionadas.has(nome)),
+    Math.max(0, limitePericias - periciasSelecionadas.size)
+  );
+  periciasRestantes.forEach(nome => periciasSelecionadas.add(nome));
+  const treinamentoPorPericia = new Map(
+    [...periciasSelecionadas].map(nome => [nome, "Treinado"])
+  );
+  if (nivel >= 7) {
+    const periciaVeterana = sortearFichaRapida([...periciasSelecionadas]);
+    if (periciaVeterana) treinamentoPorPericia.set(periciaVeterana, "Veterano");
+  }
+  if (nivel >= 14) {
+    const candidatasExpert = [...periciasSelecionadas].filter(nome =>
+      treinamentoPorPericia.get(nome) !== "Veterano"
+    );
+    const periciaExpert = sortearFichaRapida(candidatasExpert);
+    if (periciaExpert) treinamentoPorPericia.set(periciaExpert, "Expert");
+  }
+  const pericias = PERICIAS_BASE.map(pericia => ({
+    nome: pericia.nome,
+    treinamento: treinamentoPorPericia.get(pericia.nome) || "Destreinado",
+    bonus: 0,
+    automatico_origem: (origem.pericias_treinadas || []).includes(pericia.nome)
+  }));
+
+  const ficha = {
+    nome: "",
+    nivel,
+    origem: origem.nome,
+    perfil: perfil.nome,
+    marcadores_analise: 0,
+    impeto: 0,
+    vida_atual: 10 + valoresAtributos.vigor * nivel,
+    vida_max: 10 + valoresAtributos.vigor * nivel,
+    sanidade_atual: 10 + valoresAtributos.presenca * nivel,
+    sanidade_max: 10 + valoresAtributos.presenca * nivel,
+    defesa_atual: 5 + valoresAtributos.agilidade,
+    bonus_protecoes: 0,
+    deslocamento_base: 9,
+    carga_maxima: valoresAtributos.forca * 5,
+    resistencias: "",
+    proficiencias: "",
+    exposicao_paranormal: 5,
+    afinidade_elemento: "",
+    crises_contador: 0,
+    dado_paranormal_idx: 0,
+    desc_aparencia: "",
+    desc_personalidade: "",
+    desc_historico: "",
+    desc_objetivo: "",
+    desc_anotacoes: "",
+    atributos,
+    pericias,
+    inventario: [],
+    armas: [],
+    protecoes: [],
+    habilidades: [],
+    rituais: [],
+    poderes: []
+  };
+
+  const treinamentoOcultismo = pericias.find(item => item.nome === "Ocultismo").treinamento;
+  const limiteCirculo = obterLimiteCirculoRitual(treinamentoOcultismo);
+  if (limiteCirculo > 0) {
+    const rituais = catalogos.rituais.filter(item => {
+      const circulo = obterCirculoRitual(item);
+      return circulo > 0 && circulo <= limiteCirculo &&
+        (origem.nome !== "Cultista Arrependido" || circulo === 1);
+    });
+    const ritual = sortearFichaRapida(rituais);
+    if (ritual) {
+      const elementos = ["sangue", "morte", "energia", "conhecimento"].filter(elemento =>
+        normalizarTextoFichaRapida(ritual.elemento).includes(elemento)
+      );
+      ficha.rituais.push({
+        nome: ritual.nome,
+        classificacao: ritual.circulo || ritual.tier || ritual.classificacao || "",
+        prereq: "",
+        custo: ritual.custo || "",
+        alcance: ritual.alcance || "",
+        execucao: ritual.execucao || "",
+        elemento: sortearFichaRapida(elementos) || normalizarTextoFichaRapida(ritual.elemento),
+        efeito: ritual.efeito || ""
+      });
+    }
+  }
+
+  const vagasHabilidade = progressao
+    .filter(item => item.categoria === "Habilidade")
+    .map(item => ({ nivel: item.nivel, tier: item.tier || "Tier I" }));
+  const limitePoderes = Math.min(vagasHabilidade.length, Math.max(0, ficha.sanidade_max - 1));
+  const vagasParaPoderes = sortearVariosFichaRapida(
+    vagasHabilidade,
+    Math.floor(Math.random() * (limitePoderes + 1))
+  );
+  const elementosPoder = ["sangue", "morte", "energia", "conhecimento"];
+  for (let indice = 0; indice < vagasParaPoderes.length; indice += 1) {
+    const candidatas = catalogos.poderes.flatMap(poder => {
+      const elementos = String(poder.elemento || "").startsWith("Variável")
+        ? elementosPoder
+        : [normalizarTextoFichaRapida(poder.elemento)];
+      return elementos.map(elemento => ({ poder, elemento })).filter(({ poder, elemento }) =>
+        elemento &&
+        !poderRapidoJaAdquirido(poder, elemento, ficha.poderes) &&
+        requisitoFichaRapidaAtendido(poder.prereq, ficha, elemento)
+      );
+    });
+    const sorteada = sortearFichaRapida(candidatas);
+    if (!sorteada) break;
+    ficha.poderes.push({
+      nome: sorteada.poder.nome,
+      elemento: sorteada.elemento,
+      prereq: sorteada.poder.prereq || "",
+      custo: sorteada.poder.custo || "",
+      alcance: sorteada.poder.alcance || "",
+      efeito: sorteada.poder.efeito || "",
+      afinidade: sorteada.poder.afinidade || ""
+    });
+  }
+  const vagasDePoderUsadas = vagasParaPoderes.slice(0, ficha.poderes.length);
+  const vagasRestantes = [
+    ...vagasHabilidade.filter(vaga => !vagasDePoderUsadas.includes(vaga)),
+    ...vagasParaPoderes.slice(ficha.poderes.length)
+  ].sort((a, b) => a.nivel - b.nivel);
+  ficha.exposicao_paranormal = 5 + ficha.poderes.length * 5;
+  if (ficha.exposicao_paranormal >= 50) {
+    ficha.afinidade_elemento = sortearFichaRapida(elementosPoder);
+  }
+  ficha.sanidade_atual = ficha.sanidade_max - ficha.poderes.length;
+
+  const habilidadesAutomaticas = [perfil.nome, origem.habilidade && origem.habilidade.nome].filter(Boolean);
+  const nomesHabilidade = new Set(habilidadesAutomaticas.map(normalizarTextoFichaRapida));
+  for (const vaga of vagasRestantes) {
+    const candidatas = catalogos.habilidades.filter(habilidade =>
+      normalizarTier(habilidade.tier || habilidade.classificacao) === normalizarTier(vaga.tier) &&
+      !nomesHabilidade.has(normalizarTextoFichaRapida(habilidade.nome)) &&
+      requisitoFichaRapidaAtendido(habilidade.prereq, {
+        ...ficha,
+        habilidadesAutomaticas,
+        habilidades: ficha.habilidades
+      })
+    );
+    const habilidade = sortearFichaRapida(candidatas);
+    if (!habilidade) continue;
+    ficha.habilidades.push({
+      nome: habilidade.nome,
+      classificacao: habilidade.tier || habilidade.classificacao || vaga.tier,
+      prereq: habilidade.prereq || "",
+      custo: habilidade.custo || "",
+      alcance: habilidade.alcance || "",
+      efeito: habilidade.efeito || "",
+      automatico: false,
+      nivel_desbloqueio: null
+    });
+    nomesHabilidade.add(normalizarTextoFichaRapida(habilidade.nome));
+  }
+
+  const opcoesArmas = catalogos.armas.filter(item =>
+    espacoFichaRapida(item.espaco) <= ficha.carga_maxima &&
+    armaPodeSerUsadaFichaRapida(item, ficha)
+  );
+  const arma = sortearFichaRapida(opcoesArmas);
+  let cargaUsada = 0;
+  if (arma) {
+    const armaFicha = {
+      nome: arma.nome,
+      proficiencia: arma.proficiencia || "",
+      tipo: arma.tipo || "",
+      empunhadura: arma.empunhadura || "",
+      dano_base: arma.dano_base || "",
+      critico: arma.critico || "",
+      tipo_dano: arma.tipo_dano || "",
+      alcance: arma.alcance || "",
+      espaco: espacoFichaRapida(arma.espaco),
+      habilidades: arma.habilidades || "",
+      modificacoes: [],
+      maldicoes: [],
+      personalizada: false
+    };
+    if (armaPodeSerModificadaFichaRapida(arma, ficha)) {
+      const modificacoes = catalogos.modificacoesArmas.filter(item =>
+        modificacaoCompativelComArmaFichaRapida(arma, item)
+      );
+      aplicarModificacoesFichaRapida(
+        armaFicha,
+        modificacoes,
+        cargaUsada,
+        ficha.carga_maxima,
+        "arma"
+      );
+    }
+    ficha.armas.push(armaFicha);
+    cargaUsada += armaFicha.espaco;
+  }
+
+  if (Math.random() < 0.5) {
+    const protecao = sortearFichaRapida(catalogos.protecoes.filter(item =>
+      espacoFichaRapida(item.espaco) <= ficha.carga_maxima - cargaUsada &&
+      protecaoPodeSerUsadaFichaRapida(item, ficha)
+    ));
+    if (protecao) {
+      const protecaoFicha = {
+        nome: protecao.nome,
+        tipo: protecao.tipo || "Proteção",
+        bonus_defesa: protecao.bonus_defesa || "",
+        espaco: espacoFichaRapida(protecao.espaco),
+        resistencia_dano: protecao.resistencia_dano || "",
+        penalidade: protecao.penalidade || "",
+        empunhadura: protecao.empunhadura || "",
+        regras_especiais: protecao.regras_especiais || "",
+        descricao: protecao.descricao || "",
+        modificacoes: [],
+        maldicoes: [],
+        personalizada: false
+      };
+      if (grauPericiaFichaRapida(ficha, "Fortitude") >= 1) {
+        const modificacoes = catalogos.modificacoesProtecoes.filter(item =>
+          modificacaoCompativelComProtecaoFichaRapida(protecao, item)
+        );
+        aplicarModificacoesFichaRapida(
+          protecaoFicha,
+          modificacoes,
+          cargaUsada,
+          ficha.carga_maxima,
+          "protecao"
+        );
+      }
+
+      const bonusDefesa = String(protecao.bonus_defesa || "").match(/-?\d+/g) || [];
+      let bonusProtecao = bonusDefesa.reduce((total, valor) => total + Number(valor), 0);
+      if (protecaoFicha.modificacoes.some(nome =>
+        normalizarTextoFichaRapida(nome) === "reforcada"
+      )) {
+        bonusProtecao += 1;
+        protecaoFicha.bonus_defesa = `${bonusProtecao >= 0 ? "+" : ""}${bonusProtecao}`;
+      }
+      if (protecaoFicha.modificacoes.some(nome =>
+        normalizarTextoFichaRapida(nome) === "blindada"
+      )) {
+        protecaoFicha.resistencia_dano = protecaoFicha.resistencia_dano.replace(
+          /\bRD\s*\d+/i,
+          "RD 5"
+        );
+      }
+      ficha.protecoes.push(protecaoFicha);
+      cargaUsada += protecaoFicha.espaco;
+      ficha.bonus_protecoes += bonusProtecao;
+    }
+  }
+  ficha.defesa_atual = 5 + valoresAtributos.agilidade + ficha.bonus_protecoes;
+
+  const opcoesItens = catalogos.itens.flatMap(item => {
+    const espaco = espacoFichaRapida(item.espaco);
+    if (espaco > ficha.carga_maxima) return [];
+    const descricao = Object.entries(item)
+      .filter(([campo, valor]) => campo !== "nome" && campo !== "espaco" && valor !== "" && valor !== null)
+      .map(([campo, valor]) =>
+        `${campo.replaceAll("_", " ")}: ${Array.isArray(valor) ? valor.join(", ") : String(valor)}`
+      )
+      .join(" | ");
+    return [{ nome: item.nome, espaco, descricao }];
+  });
+  const espacoRestante = Math.max(0, ficha.carga_maxima - cargaUsada);
+  const quantidadeItens = espacoRestante > 0
+    ? 1 + Math.floor(Math.random() * Math.min(4, Math.floor(espacoRestante)))
+    : 0;
+  for (const item of sortearVariosFichaRapida(opcoesItens, opcoesItens.length)) {
+    if (ficha.inventario.length >= quantidadeItens) break;
+    if (item.espaco <= ficha.carga_maxima - cargaUsada) {
+      ficha.inventario.push(item);
+      cargaUsada += item.espaco;
+    }
+  }
+
+  return ficha;
+}
+
+async function obterCatalogosFichaRapida() {
+  const categorias = [
+    "operacionais",
+    "acessorios",
+    "explosivos",
+    "amaldiçoados",
+    "paranormais",
+    "medicamentos",
+    "municoes"
+  ];
+  const carregar = async caminho => {
+    const { response, data } = await apiRequest(caminho);
+    if (!response.ok) throw new Error(data.detail || `Não foi possível carregar ${caminho}.`);
+    if (!Array.isArray(data)) throw new Error(`O catálogo ${caminho} está em formato inválido.`);
+    return data;
+  };
+  const [
+    habilidades,
+    poderes,
+    rituais,
+    armas,
+    protecoes,
+    modificacoesArmas,
+    modificacoesProtecoes,
+    ...itens
+  ] = await Promise.all([
+    carregar("/api/catalogo/habilidades"),
+    carregar("/api/poderes-paranormais"),
+    carregar("/api/catalogo/rituais"),
+    carregar("/api/catalogo/armas"),
+    carregar("/api/catalogo/protecoes"),
+    carregar("/api/catalogo/modificacoes"),
+    carregar("/api/catalogo/modificacoes-protecoes"),
+    ...categorias.map(categoria =>
+      carregar(`/api/catalogo/inventario/${encodeURIComponent(categoria)}`)
+    )
+  ]);
+  return {
+    habilidades,
+    poderes,
+    rituais,
+    armas,
+    protecoes,
+    modificacoesArmas,
+    modificacoesProtecoes,
+    itens: itens.flat(),
+    origens: Object.values(origensPorNome),
+    perfis: Object.values(perfisPorNome)
+  };
+}
+
+document.getElementById("quick-character-button").addEventListener("click", async event => {
+  const nivelInformado = window.prompt("Qual será o nível da ficha rápida? (1 a 20)", "1");
+  if (nivelInformado === null) return;
+  const nivel = Number(nivelInformado.trim());
+  const status = document.getElementById("dashboard-message");
+  const botao = event.currentTarget;
+  if (!Number.isInteger(nivel) || nivel < 1 || nivel > 20) {
+    status.textContent = "Informe um nível inteiro entre 1 e 20.";
+    return;
+  }
+
+  botao.disabled = true;
+  status.textContent = "Sorteando e validando a ficha...";
+  try {
+    if (!progressaoNiveis.length || !Object.keys(origensPorNome).length ||
+        !Object.keys(perfisPorNome).length) {
+      throw new Error("Os catálogos de origem, perfil ou progressão ainda não foram carregados.");
+    }
+    const ficha = construirFichaRapida(nivel, await obterCatalogosFichaRapida());
+    let dadosCriacao;
+    if (modoLocal) {
+      const id = gerarIdLocal();
+      ficha.id = id;
+      await guardarFichaLocal(id, ficha);
+      dadosCriacao = { id };
+    } else {
+      const { response, data } = await apiRequest("/api/personagem", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(ficha)
+      });
+      if (!response.ok) throw new Error(data.detail || "Não foi possível criar a ficha rápida.");
+      dadosCriacao = data;
+    }
+    await carregarListaPersonagens();
+    status.textContent = "";
+    await abrirFicha(dadosCriacao.id);
+    if (document.body.classList.contains("editing")) {
+      document.getElementById("api_status_msg").textContent =
+        "Ficha rápida pronta. Revise os detalhes e escolha um nome quando quiser.";
+    }
+  } catch (error) {
+    console.error("Erro ao gerar ficha rápida:", error);
+    status.textContent = `Não foi possível gerar a ficha rápida: ${error.message}`;
+  } finally {
+    botao.disabled = false;
   }
 });
 
@@ -4688,13 +5647,9 @@ function selecionarRitualPorIndice(index, elementoEscolhido) {
         prereq: '',
         custo: item.custo || '',
         alcance: item.alcance || '',
+        execucao: item.execucao || '',
         elemento: elementoEscolhido || normalizarElementoPoder(item.elemento) || '',
-        efeito: [
-            item.elemento ? `Elemento: ${item.elemento}` : '',
-            item.execucao ? `Execução: ${item.execucao}` : '',
-            item.resistencia && item.resistencia !== 'Nenhuma' ? `Resistência: ${item.resistencia}` : '',
-            item.efeito || ''
-        ].filter(Boolean).join('\n')
+        efeito: item.efeito || ''
     };
     // Ritual multi-elemento: refletir a escolha no efeito
     if (elementoEscolhido && ritualEhMultiElemento(item)) {
@@ -5342,6 +6297,7 @@ function salvarRitualModal() {
         prereq: '',
         custo: document.getElementById('rit-man-custo').value.trim(),
         alcance: document.getElementById('rit-man-alcance').value.trim(),
+        execucao: document.getElementById('rit-man-execucao').value,
         elemento: normalizarElementoPoder(document.getElementById('rit-man-elemento').value),
         efeito: document.getElementById('rit-man-efeito').value.trim()
     });

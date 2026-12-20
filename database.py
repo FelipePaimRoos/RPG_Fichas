@@ -67,6 +67,10 @@ def ensure_schema():
             connection.execute(text(
                 "ALTER TABLE rituais ADD COLUMN elemento VARCHAR DEFAULT ''"
             ))
+        if "execucao" not in ritual_columns:
+            connection.execute(text(
+                "ALTER TABLE rituais ADD COLUMN execucao VARCHAR DEFAULT ''"
+            ))
 
     with engine.begin() as connection:
         connection.execute(text(
